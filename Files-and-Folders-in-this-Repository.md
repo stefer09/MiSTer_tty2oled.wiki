@@ -1,5 +1,3 @@
-### Files and Folders in this Repository
-  
 | File/Folder | Description |
 | :--- | :--- |
 | S60tty2oled | Starter Script, must be placed on **MiSTer** in folder `/etc/init.d/`  |
