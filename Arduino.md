@@ -9,5 +9,7 @@ You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kr
 **SD Card**  
 The SD Card can be used in SPI or SD-Bus Mode.  
 The TTGO-T8 supports SPI and the 1-Bit SD-Bus Mode.  
-One weird thing is that you need to run the `SD_MMC.begin("/sdcard", true)` Command twice to get it working.  
+One weird thing is that you need to run the `SD_MMC.begin("/sdcard", true)` command twice to get it working.  
 The first command reports an error back, the second one is working fine.  
+This is reported on some websites.  
+The 4-Bit SD-Bus Mode, which is not supported by the TTGO-T8, doesn't have this weird thing.  
