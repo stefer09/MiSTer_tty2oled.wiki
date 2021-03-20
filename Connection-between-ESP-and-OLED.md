@@ -19,3 +19,5 @@
 | 14 | 25 | OLED DC |
 | 15 | 27 | OLED RST |
 | 16 | 26 | OLED CS |
+
+See also https://forum.arduino.cc/index.php?topic=500292.msg3414630#msg3414630
