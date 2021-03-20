@@ -5,10 +5,6 @@ Software Add-On for the [MiSTer FPGA](https://github.com/MiSTer-devel) showing T
  
 ![Case with OLED](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Case_with_OLED_small.jpg?raw=true)
   
-**Updates**  
-See https://github.com/venice1200/MiSTer_tty2oled/blob/main/Updates.md  
-  
-  
 ![tty2oled connection](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/OLED_Connection.jpg?raw=true)
   
 ### The Idea
