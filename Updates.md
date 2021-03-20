@@ -1,6 +1,5 @@
 2021-01-22/23  
-Release of the MiSTer Scripts  
-Release of "Standard" (Non SD) Version  
+Release of the MiSTer Scripts & the "Standard" (Non SD) Version  
   
 2021-02-07  
 Release of SD Version  
