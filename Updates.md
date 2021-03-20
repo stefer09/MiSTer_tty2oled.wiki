@@ -36,9 +36,9 @@ This makes the system more reactive as the scripts waits for an Core change inst
 **SD & Standard Version:** Update Menu Particle Effect, works correctly now  
   
 2021-02-07  
-Release of SD Version  
+**Release** of SD Version  
 **tty2oled & Standard Version:** Update to Serial Speed 57600baud  
   
 2021-01-22/23  
-Release of the MiSTer Scripts & the "Standard" (Non SD) Version  
+**Release** of the MiSTer Scripts & the "Standard" (Non SD) Version  
  
