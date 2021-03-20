@@ -1,0 +1,1 @@
+See https://github.com/venice1200/MiSTer_tty2oled/blob/main/translation_picture_core.md
