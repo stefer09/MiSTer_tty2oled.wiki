@@ -1,5 +1,6 @@
 [Start here](https://github.com/venice1200/MiSTer_tty2oled/wiki)  
 [Important Notes](https://github.com/venice1200/MiSTer_tty2oled/wiki/Important-Notes)  
+[How does it work](https://github.com/venice1200/MiSTer_tty2oled/wiki/How-does-it-work)  
 [Electrical](https://github.com/venice1200/MiSTer_tty2oled/wiki/Electrical)  
 [Arduino-Settings](https://github.com/venice1200/MiSTer_tty2oled/wiki/Arduino-Settings)  
 [Testing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Testing)  
