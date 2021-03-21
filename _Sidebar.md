@@ -1,4 +1,4 @@
-[Start here](https://github.com/venice1200/MiSTer_tty2oled/wiki)  
+[>>Start here<<](https://github.com/venice1200/MiSTer_tty2oled/wiki)  
 [Important Notes](https://github.com/venice1200/MiSTer_tty2oled/wiki/Important-Notes)  
 [Realizing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Realizing)  
 [How does it work](https://github.com/venice1200/MiSTer_tty2oled/wiki/How-does-it-work)  
