@@ -3,3 +3,4 @@
 [Electrical](https://github.com/venice1200/MiSTer_tty2oled/wiki/Electrical)  
 [Updates](https://github.com/venice1200/MiSTer_tty2oled/wiki/Updates)  
 [Credits](https://github.com/venice1200/MiSTer_tty2oled/wiki/Credits)  
+[Links](https://github.com/venice1200/MiSTer_tty2oled/wiki/Links)  
