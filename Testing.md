@@ -1,0 +1,13 @@
+You can easily test your Display by sending text from the Arduino's Serial console.  
+Set the Console to ~~9600~~ 57600 baud with LineFeed `\n` activated.  
+  
+Just type in the Core's name like llander, C64 or SNES or one of the specials below and send it.  
+  
+The following Text-Commands have special functions:  
+| Text | Function |
+| :--- | :--- |
+| cls | Clear Display |
+| sorg | Show Display's Power-On Text |
+| bye | Show Sorgelig's Icon :smile:|
+| MENU | Show MiSTer Logo with randomly picked Effect |
+| MENU0..MENU11 | Show the MiSTer Logo with some Effect |
