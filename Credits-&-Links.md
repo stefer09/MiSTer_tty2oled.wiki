@@ -1,6 +1,6 @@
 **Credits**  
 sorgelig for his MiSTer  
-https://github.com/MiSTer-devel?q=con&type=&language=
+https://github.com/MiSTer-devel
   
 olikraus for his U8g2 Library  
 https://github.com/olikraus/U8g2_Arduino
