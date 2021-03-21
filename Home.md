@@ -101,20 +101,6 @@ The SD Version uses an dedicated SPI Interface because of issues using an OLED a
 
 **Core shown by name**  
 ![Astrocade](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Astrocade.jpg?raw=true)
-
-
-### Testing
-You can easily test your Display by sending text from the Arduino's Serial console  
-set to ~~9600~~ 57600 baud with LineFeed `\n` activated.  
-  
-The following Text-Commands have special functions:  
-| Text | Function |
-| :--- | :--- |
-| cls | Clear Display |
-| sorg | Show Display's Power-On Text |
-| bye | Show Sorgelig's Icon :smile:|
-| MENU | Show MiSTer Logo with randomly picked Effect |
-| MENU0..MENU11 | Show the MiSTer Logo with some Effect |
   
 ### Ideas
 Use an second serial port to free up the MCU's programmer port.  
