@@ -26,7 +26,7 @@ The used font for the Text can be changed within the Arduino Code.
 See the [list of fonts](https://github.com/olikraus/u8g2/wiki/fntlistall) for all in the Library included fonts.  
 **To prevent Display flickering the Text or Picture is only updated if the received Corename has changed.**  
 
-**Known Corenames** (non SD Version)  
+**Known Corenames** (non SD Version) **_-Outdated-_**  
 The following Corenames are (currently) identified and an dedicated or generic Picture is shown.  
 **Arcade:** llander, mooncrgx ,mpatrol  
 **Computers:** AO486, APPLE-I, Apple-II, AtariST, C64, Minimig, PET2001, VIC20  
