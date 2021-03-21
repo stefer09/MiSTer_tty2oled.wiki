@@ -27,11 +27,12 @@ See the [list of fonts](https://github.com/olikraus/u8g2/wiki/fntlistall) for al
 **To prevent Display flickering the Text or Picture is only updated if the received Corename has changed.**  
 
 **Known Corenames** (non SD Version) **_-Outdated-_**  
-The following Corenames are (currently) identified and an dedicated or generic Picture is shown.  
+The following Corenames are identified and an dedicated or generic Picture is shown.  
 **Arcade:** llander, mooncrgx ,mpatrol  
 **Computers:** AO486, APPLE-I, Apple-II, AtariST, C64, Minimig, PET2001, VIC20  
 **Console:** ATARI2600, Genesis, NEOGEO, NES, SMS, SNES, TGFX16  
 **Other:** MEMTEST, MENU (shows the MiSTer Logo fading in with an particle effect), QWERTZ (does nothing, it's **first transmission**).  
+**Tip:** Check the Arduino Code of the Standard Version for Supported Corenames.  
   
 ### Arduino (SD Version)
 The SD Version supports the **live** download of Pictures from SD Card. No need to keep the Pictures in Code.  
@@ -48,12 +49,13 @@ The Arduino receives the transferred Corename and checks the SD Card for an corr
 If the file is found it's loaded and shown on the Display.  
 If the file **or** the SD card is not found just the Corename is shown as Text.  
 With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
+**Tip:** Just get all files from [XBM_SD Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM_SD) and copy them to your SD Card.  
 
-**Technical Note:**  
-The SD Version uses an dedicated SPI Interface because of issues using an OLED and an SD Card together on one ESP32 SPI Interface.  
-  
 **Core with Picture**  
 ![TGFX16](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/TGFX16.jpg?raw=true)
 
 **Core shown by name**  
-![Astrocade](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Astrocade.jpg?raw=true)
+![Astrocade](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Astrocade.jpg?raw=true)  
+  
+**Technical Note:**  
+~The SD Version uses an dedicated SPI Interface because of issues using an OLED and an SD Card together on one ESP32 SPI Interface.~  
