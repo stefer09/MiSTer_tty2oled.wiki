@@ -2,8 +2,10 @@
 [Important Notes](https://github.com/venice1200/MiSTer_tty2oled/wiki/Important-Notes)  
 [Electrical](https://github.com/venice1200/MiSTer_tty2oled/wiki/Electrical)  
 [Arduino-Settings](https://github.com/venice1200/MiSTer_tty2oled/wiki/Arduino-Settings)  
+[Testing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Testing)  
 [Files and Folders in this Repository](https://github.com/venice1200/MiSTer_tty2oled/wiki/Files-and-Folders-in-this-Repository)  
-[Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/wiki/Translation-List-Picture-to-Core)  
 [Updates](https://github.com/venice1200/MiSTer_tty2oled/wiki/Updates)  
 [Credits](https://github.com/venice1200/MiSTer_tty2oled/wiki/Credits)  
 [Links](https://github.com/venice1200/MiSTer_tty2oled/wiki/Links)  
+  
+[Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/wiki/Translation-List-Picture-to-Core)  
