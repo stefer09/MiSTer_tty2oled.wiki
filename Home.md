@@ -1,18 +1,18 @@
-Welcome to the MiSTer_tty2oled wiki!
-  
-## tty2oled [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+# tty2oled [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 Software Add-On for the [MiSTer FPGA](https://github.com/MiSTer-devel) showing Text or Pictures based on the running core on a (OLED) Display.  
 The Display is driven by an Arduino which is connected via USB to the MiSTer.  
  
-![Case with OLED](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Case_with_OLED_small.jpg?raw=true)
-  
-![tty2oled connection](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/OLED_Connection.jpg?raw=true)
+![Case with OLED](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Case_with_OLED_small.jpg?raw=true)  
+Final Case  
+
+![tty2oled connection](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/OLED_Connection.jpg?raw=true)  
+Testing  
   
 ### The Idea
 At first I had the idea to add an Display which shows only the MiSTer Logo.  
 After a bit of searching I found the possibilty to get information about the actual loaded Core out of the file `/tmp/CORENAME`.  
 I tried `tail -F /tmp/CORENAME` which results in error messages so I choose `cat /tmp/CORENAME` in a timed loop.  
-Later the timed loop was replaced by an **inotifywait -e modify "/tmp/CORENAME"** which makes the system more reactive.  
+Later the timed loop was replaced by an `inotifywait -e modify "/tmp/CORENAME"` which makes the system more reactive.  
   
 ### Possible Enhancements
 Use an second serial port to free up the MCU's programmer port.  
