@@ -41,67 +41,6 @@ After copying the two scripts to the MiSTer make them executable using **chmod +
 Video Part 1: https://imgur.com/a/JOnaKPq  
 Video Part 2: https://imgur.com/gallery/Ek9oFN1  
   
-### How does it work?
-### MiSTer
-When the MiSTer boots up the script `/etc/init.d/S60tty2oled` is called.  
-This script does nothing more than calling the script `/usr/bin/tty2oled` and sent it to the background,  
-but only if `/usr/bin/tty2oled` is found and is executable.  
-The script `/usr/bin/tty2oled` checks at first the system for the device `/dev/ttyUSB0`.  
-If the device is not found the scripts ends here.  
-If the device is found the tty-device parameter are set with the [`stty`](https://man7.org/linux/man-pages/man1/stty.1.html) command.  
-Now the script sends an **First Transmission**.  
-*First Transmission?*  
-During my tests I got sometimes weird display startup behavior when the MiSTer's was powerred on.  
-Sometimes the text **MENU** was written instead of the MiSTer Picture shown.  
-*Maybe some sleeping bits in the serial channel :smirk:*.  
-After I added the **First Transmission** to the script the problem was gone :smile:.  
-Now the main loop is started and checks the existence of the file `/tmp/CORENAME`.  
-If the file doesn't exist the script tries again and again and ...  
-If the file exists, the file's content is read using `cat /tmp/CORENAME`,  
-stored into the variable `newcore` and send to the tty Device.  
-At the end of the main loop the script waits for the next change and re-starts the loop.  
-Every loop the Corename is checked **but the data are sent only if the Corename has changed**.  
-  
-### Arduino (non SD Version)
-The Arduino receives the transferred Corename.  
-If the Corename is within a list of known Names the corresponding picture is shown.  
-If the Corename is unknown just the Corename is shown.  
-The used font for the Text can be changed within the Arduino Code.  
-See the [list of fonts](https://github.com/olikraus/u8g2/wiki/fntlistall) for all in the Library included fonts.  
-**To prevent Display flickering the Text or Picture is only updated if the received Corename has changed.**  
-
-**Known Corenames** (non SD Version)  
-The following Corenames are (currently) identified and an dedicated or generic Picture is shown.  
-**Arcade:** llander, mooncrgx ,mpatrol  
-**Computers:** AO486, APPLE-I, Apple-II, AtariST, C64, Minimig, PET2001, VIC20  
-**Console:** ATARI2600, Genesis, NEOGEO, NES, SMS, SNES, TGFX16  
-**Other:** MEMTEST, MENU (shows the MiSTer Logo fading in with an particle effect), QWERTZ (does nothing, it's **first transmission**).  
-  
-### Arduino (SD Version)
-The SD Version supports the **live** download of Pictures from SD Card. No need to keep the Pictures in Code.  
-You need an Arduino compatible Hardware plus/with an SD Slot/Breakout.  
-I use an ESP32 TTGO-T8 v1.7.1 with an integrated SD Slot.  
-The SD Card must be formatted with FAT or FAT32.  
-If the SD Card was found an SD-Card Icon is shown on the Startup Screen.  
-The Arduino Sketch searches for the XBM converted pictures in the root folder of the SD Card.  
-The Pictures must have the size of 256x64 Pixel for the used SSD1322 Display.  
-The filename must be the **name of the core** with **.xbm** as extension.  
-**Example:** The Arcade Lunar Lander has the corename `llander` means the filename needs to be `llander.xbm`.  
-See https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/xbm_sd for examples.  
-The Arduino receives the transferred Corename and checks the SD Card for an corresponding file.  
-If the file is found it's loaded and shown on the Display.  
-If the file **or** the SD card is not found just the Corename is shown as Text.  
-With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
-
-**Technical Note:**  
-The SD Version uses an dedicated SPI Interface because of issues using an OLED and an SD Card together on one ESP32 SPI Interface.  
-  
-**Core with Picture**  
-![TGFX16](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/TGFX16.jpg?raw=true)
-
-**Core shown by name**  
-![Astrocade](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Astrocade.jpg?raw=true)
-  
 ### Ideas
 Use an second serial port to free up the MCU's programmer port.  
 ~~Use an ESP32 with an SD Micro Slot for the Pictures~~ **DONE**.  
