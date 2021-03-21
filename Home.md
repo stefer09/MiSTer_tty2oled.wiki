@@ -14,7 +14,7 @@ After a bit of searching I found the possibilty to get information about the act
 I tried `tail -F /tmp/CORENAME` which results in error messages so I choose `cat /tmp/CORENAME` in a timed loop.  
 Later the timed loop was replaced by an **inotifywait -e modify "/tmp/CORENAME"** which makes the system more reactive.  
   
-### Ideas
+### Possible Enhancements
 Use an second serial port to free up the MCU's programmer port.  
 ~~Use an ESP32 with an SD Micro Slot for the Pictures~~ **DONE**.  
 Webserver for Logo Upload  
