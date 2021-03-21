@@ -7,7 +7,6 @@
 [Testing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Testing)  
 [Files and Folders in this Repository](https://github.com/venice1200/MiSTer_tty2oled/wiki/Files-and-Folders-in-this-Repository)  
 [Updates](https://github.com/venice1200/MiSTer_tty2oled/wiki/Updates)  
-[Credits](https://github.com/venice1200/MiSTer_tty2oled/wiki/Credits)  
-[Links](https://github.com/venice1200/MiSTer_tty2oled/wiki/Links)  
+[Credits & Links](https://github.com/venice1200/MiSTer_tty2oled/wiki/Credits-&-Links)  
   
 [Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/wiki/Translation-List-Picture-to-Core)  
