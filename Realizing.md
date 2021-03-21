@@ -3,7 +3,8 @@ as this is an standard communication feature on Arduino's and easy to use.
 And USB Ports are available for most of the MiSTer users is some way.  
 My ATMega 1284 with an FTDI Serial Adapter was sucessfully detected as `/dev/ttyUSB0` by the MiSTer.  
 Later I used an ESP32 with an CP21xx Chip because of storage and speed.  
-My actual Display is an 2.8" SSD1322-OLED with 256x64 Pixel connected via SPI to the TTGO-T8 v1.7.1 ESP32 MCU.  
+My actual Display is an 2.8" SSD1322-OLED with 256x64 Pixel  
+connected via SPI to the TTGO-T8 v1.7.1 ESP32 MCU.  
   
 **Arduino**  
 For the Arduino Code you need to add this Library https://github.com/olikraus/u8g2 to your Arduino System.  
