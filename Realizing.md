@@ -21,8 +21,4 @@ The Arduino Code can be easily adapted to other Displays, Display-Libraries or A
 On the MiSTer you need two scripts.  
 The first script `/etc/init.d/S60tty2oled` is an starter script for the second script `/usr/bin/tty2oled`  
 which handles the communication to the Arduino via the USB-Serial tty device.  
-After copying the two scripts to the MiSTer make them executable using **chmod +x [scriptname]**.
-  
-### Demo Videos
-Video Part 1: https://imgur.com/a/JOnaKPq  
-Video Part 2: https://imgur.com/gallery/Ek9oFN1  
+After copying the two scripts to the MiSTer make them executable using **chmod +x [scriptname]**.  
