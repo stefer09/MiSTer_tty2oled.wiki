@@ -18,7 +18,7 @@ stored into the variable `newcore` and send to the tty Device.
 At the end of the main loop the script waits for the next change and re-starts the loop.  
 Every loop the Corename is checked **but the data are sent only if the Corename has changed**.  
   
-### Arduino (non SD Version)
+### Arduino (Standard Version)
 The Arduino receives the transferred Corename.  
 If the Corename is within a list of known Names the corresponding picture is shown.  
 If the Corename is unknown just the Corename is shown.  
@@ -26,7 +26,7 @@ The used font for the Text can be changed within the Arduino Code.
 See the [list of fonts](https://github.com/olikraus/u8g2/wiki/fntlistall) for all in the Library included fonts.  
 **To prevent Display flickering the Text or Picture is only updated if the received Corename has changed.**  
 
-**Known Corenames** (Standard Version)  
+**Known Corenames**  
 The following Corenames are identified and an dedicated or generic Picture is shown.  
 **Arcade:**  
 asteroid, atetris, atetrisc, centiped, centiped3, dkong, dkongdks, dkong3, dkong3b, frogger,  
