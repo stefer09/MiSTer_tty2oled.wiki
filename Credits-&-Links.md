@@ -6,8 +6,10 @@ olikraus for his U8g2 Library
 https://github.com/olikraus/U8g2_Arduino
   
 lbernstone for his code to load XBM from Filesystem  
-https://github.com/lbernstone/eyes
+https://github.com/lbernstone/eyes  
   
+**Picture Contributors**  
+ojaksch, Jukk@M  
   
 **Links**  
 MiSTer on Github: https://github.com/MiSTer-devel  
