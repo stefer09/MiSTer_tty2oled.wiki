@@ -3,7 +3,7 @@
 [Realizing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Realizing)  
 [How does it work](https://github.com/venice1200/MiSTer_tty2oled/wiki/How-does-it-work)  
 [Electrical](https://github.com/venice1200/MiSTer_tty2oled/wiki/Electrical)  
-[Arduino-Settings](https://github.com/venice1200/MiSTer_tty2oled/wiki/Arduino-Settings)  
+[Arduino IDE Settings](https://github.com/venice1200/MiSTer_tty2oled/wiki/Arduino-Settings)  
 [Testing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Testing)  
 [Files and Folders in this Repository](https://github.com/venice1200/MiSTer_tty2oled/wiki/Files-and-Folders-in-this-Repository)  
 [Updates](https://github.com/venice1200/MiSTer_tty2oled/wiki/Updates)  
