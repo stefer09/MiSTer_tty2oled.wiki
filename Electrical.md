@@ -10,13 +10,13 @@ Connection between ESP and OLED
 | 4 | 18 | SPI SCLK |
 | 5 | 23 | SPI MOSI |
 | 6 | NC |  |
-| 7 | GND |  |
-| 8 | GND |  |
-| 9 | GND |  |
-| 10 | GND |  |
-| 11 | GND |  |
-| 12 | GND |  |
-| 13 | GND |  |
+| 7 | | GND |
+| 8 | | GND |
+| 9 | | GND |
+| 10 | | GND |
+| 11 | | GND |
+| 12 | | GND |
+| 13 | | GND |
 | 14 | 25 | OLED DC |
 | 15 | 27 | OLED RST |
 | 16 | 26 | OLED CS |
