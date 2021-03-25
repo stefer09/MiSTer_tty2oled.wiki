@@ -1,5 +1,8 @@
-Adding/Changing Pictures (BMP/XBM) files from time to time.  
-Work in progress... 
+Adding/Changing BMP/XBM Pictures from time to time.  
+Work in progress...  
+  
+2021-03-23  
+Reworked **tty2oled**, thanks to ojaksch  
   
 2021-03-14  
 **SD Version**  
