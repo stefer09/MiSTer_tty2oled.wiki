@@ -6,10 +6,10 @@ Connection between ESP and OLED
 | :---: | :---: | :---: |
 | 1 | GND | GND/VSS|
 | 2 | 3.3V | Power/VDD|
-| 3 | NC |  |
+| 3 | | NC |
 | 4 | 18 | SPI SCLK |
 | 5 | 23 | SPI MOSI |
-| 6 | NC |  |
+| 6 | | NC |
 | 7 | | GND |
 | 8 | | GND |
 | 9 | | GND |
