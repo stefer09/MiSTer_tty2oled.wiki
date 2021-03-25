@@ -26,12 +26,19 @@ The used font for the Text can be changed within the Arduino Code.
 See the [list of fonts](https://github.com/olikraus/u8g2/wiki/fntlistall) for all in the Library included fonts.  
 **To prevent Display flickering the Text or Picture is only updated if the received Corename has changed.**  
 
-**Known Corenames** (non SD Version) **_-Outdated-_**  
+**Known Corenames** (Standard Version)  
 The following Corenames are identified and an dedicated or generic Picture is shown.  
-**Arcade:** llander, mooncrgx ,mpatrol  
-**Computers:** AO486, APPLE-I, Apple-II, AtariST, C64, Minimig, PET2001, VIC20  
-**Console:** ATARI2600, Genesis, NEOGEO, NES, SMS, SNES, TGFX16  
-**Other:** MEMTEST, MENU (shows the MiSTer Logo fading in with an particle effect), QWERTZ (does nothing, it's **first transmission**).  
+**Arcade:**  
+asteroid, atetris, atetrisc, centiped, centiped3, dkong, dkongdks, dkong3, dkong3b, frogger,  
+llander, mooncrgx ,mpatrol, pong, pooyan, popeye, sbrkout, zaxxon  
+**Computers:**  
+AcornAtom, AO486, APPLE-I, Apple-II, ARCHIE, AtariST, ATARI800, C64, Minimig, MSX, PET2001, VIC20  
+**Console:**  
+ATARI2600, ATARI5200, ATARI7800, AtariLynx, Astrocade, ChannelF, Coleco, GAMEBOY, GBA, Genesis,  
+MEGACD, NEOGEO, NES, ODYSSEY, Playstation, SMS, SNES, TGFX16, VECTREX  
+**Other:**  
+CHESS, MEMTEST, MENU (Menu Logo fading in with an particle effect), QWERTZ (**first transmission**).  
+  
 **Tip:** Check the Arduino Code of the Standard Version for Supported Corenames.  
   
 ### Arduino (SD Version)
