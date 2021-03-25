@@ -7,6 +7,8 @@ Later I used an ESP32 with an CP21xx Chip because of storage and speed.
 My actual Display is an 2.8" SSD1322-OLED with 256x64 Pixel  
 connected via SPI to the TTGO-T8 v1.7.1 ESP32 MCU.  
   
+![tty2oled connection](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/OLED_Connection.jpg?raw=true)  
+  
 **Arduino**  
 For the Arduino Code you need to add this Library https://github.com/olikraus/u8g2 to your Arduino System.  
 This Library needs the pictures in [XBM](https://en.wikipedia.org/wiki/X_BitMap) Format.  
