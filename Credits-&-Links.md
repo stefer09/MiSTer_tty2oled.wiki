@@ -9,7 +9,8 @@ lbernstone for his code to load XBM from Filesystem
 https://github.com/lbernstone/eyes  
   
 **Picture Contributors**  
-ojaksch, Jukk@M  
+Github: ojaksch  
+MiSTer Forum: Jukk@M  
   
 **Links**  
 MiSTer on Github: https://github.com/MiSTer-devel  
