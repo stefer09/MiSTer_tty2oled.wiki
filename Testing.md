@@ -1,5 +1,5 @@
 You can easily test your Display by sending text from the Arduino's Serial console.  
-Set the Console to ~~9600 57600~~ 115200 baud with LineFeed `\n` activated.  
+Set the Console to ~~9600~~ ~~57600~~ 115200 baud with LineFeed `\n` activated.  
   
 Just type in the Core's name like llander, C64 or SNES or one of the specials below and send it.  
   
