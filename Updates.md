@@ -25,8 +25,10 @@ Reworked **tty2oled**, thanks to ojaksch
 Update SD Access from SPI to SD Bus Mode (SD_MMC)
 Depending on the used hardware 1 or 4 Bit Bus Mode is possible.  
 Code Cleanup & More Debug Code added  
+  
 **Standard Version**  
 Update by ojaksch: New Pictures added to the Arduino Code  
+   
 **Pictures**  
 2 new Pictures added  
   
