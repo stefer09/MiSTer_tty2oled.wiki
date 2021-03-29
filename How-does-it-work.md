@@ -18,7 +18,7 @@ stored into the variable `newcore` and send to the tty Device.
 At the end of the main loop the script waits for the next change and re-starts the loop.  
 Every loop the Corename is checked **but the data are sent only if the Corename has changed**.  
   
-### Arduino (Standard Version --Deprecated--)
+### Arduino (Standard Version) --Deprecated--
 The Arduino receives the transferred Corename.  
 If the Corename is within a list of known Names the corresponding picture is shown.  
 If the Corename is unknown just the Corename is shown.  
@@ -58,7 +58,7 @@ If the file **or** the SD card is not found just the Corename is shown as Text.
 With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
 **Tip:** Just get all files from [XBM_SD Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM_SD) and copy them to your SD Card.  
   
-### Arduino (USB Version -TESTING-)  
+### Arduino (USB Version)  --NEW-TESTING--
 Short, the MiSTer keep all Picture Files in `/media/fat/tty2oledpics` and send them to the ESP/Display via the USB-Serial connection.  
 Working on...
   
