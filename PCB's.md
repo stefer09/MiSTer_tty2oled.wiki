@@ -1,4 +1,4 @@
-ojaksch created two **untested** PCB Board's which can be used to connect your ESP with your OLED in an easy way.  
+"ojaksch" created two **untested** PCB Board's which can be used to connect your ESP with your OLED in an easy way.  
 You can find the KiCad & Gerber files here: https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases  
   
   
