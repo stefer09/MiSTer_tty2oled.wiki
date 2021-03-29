@@ -72,8 +72,7 @@ The command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` is 
 If no XBM file is found only the Corename is sent.  
 **Tip:** You can use now the MiSTer's SMB Share to copy new Pictures to the MiSTer's Filesystem.  
 No need to modify the code or to remove the SD Card.  
-The requirements for the XBM Pictures are the same as for the SD-Version   
-  
+The requirements for the XBM Pictures are the same as for the SD-Version.  
   
   
 **Core with Picture**  
