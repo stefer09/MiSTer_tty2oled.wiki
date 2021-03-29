@@ -58,9 +58,17 @@ If the file **or** the SD card is not found just the Corename is shown as Text.
 With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
 **Tip:** Just get all files from [XBM_SD Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM_SD) and copy them to your SD Card.  
   
-### Arduino (USB Version)  --NEW-TESTING--
-Short, the MiSTer keep all Picture Files in `/media/fat/tty2oledpics` and send them to the ESP/Display via the USB-Serial connection.  
-Working on...
+### Arduino (USB Version)  --NEW-  
+Github User **ojaksch** created an tty2oled version which send the Picture-Data via USB-Serial from the MiSTer to the ESP.  
+I took the "Magic" out of his Version an added it to the SD Version and the tty2oled Script.  
+**Info:** All SD Stuff was removed.  
+You need to copy the XBM Pictures to the MiSTer into the folder `/media/fat/tty2oledpics`.  
+If the Corename has changed the tty2oled script checks at first the folder `/media/fat/tty2oledpics`.  
+If the folder doesn't exist it's assumed the the SD Version of the Arduino Sketch is used.  
+If the folder exists the script searches for an corresponding XBM file in `/media/fat/tty2oledpics`.  
+If an XBM file is found the command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` is used to sent magically the data to the ESP.  
+If no XBM file is found only the Corename is sent.
+  
   
 **Core with Picture**  
 ![TGFX16](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/TGFX16.jpg?raw=true)
