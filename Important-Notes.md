@@ -1,4 +1,7 @@
 **IMPORTANT NOTES!**  
+2021-03-29  
+The Standard Version will no longer get updates.  
+
 2021-03-19  
 It's likely you need to **copy** the two needed MiSTer Script's **again** to the MiSTer-System **after an MiSTer's OS Update**.  
   
