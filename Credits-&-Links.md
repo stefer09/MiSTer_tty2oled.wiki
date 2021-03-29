@@ -7,6 +7,9 @@ https://github.com/olikraus/U8g2_Arduino
   
 lbernstone for his code to load XBM from Filesystem  
 https://github.com/lbernstone/eyes  
+
+**Code Contributors**  
+Github: ojaksch  
   
 **Picture Contributors**  
 Github: ojaksch  
