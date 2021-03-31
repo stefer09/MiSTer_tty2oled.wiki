@@ -15,7 +15,7 @@ Now the main loop is started and checks the existence of the file `/tmp/CORENAME
 If the file doesn't exist the script tries again and again and ...  
 If the file exists, the file's content is read using `cat /tmp/CORENAME`,  
 stored into the variable `newcore` and send to the tty Device.  
-The new **USB-Version** sends Picture-Data or the Corename to the ESP (see below). 
+The new **USB-Version** sends Picture-Data or the Corename to the ESP (see below).  
 At the end of the main loop the script waits for the next change and re-starts the loop.  
 Every loop the Corename is checked **but the data are sent only if the Corename has changed**.  
   
