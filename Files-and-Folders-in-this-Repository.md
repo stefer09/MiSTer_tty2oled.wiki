@@ -4,9 +4,11 @@
 | tty2oled [1] | Communication Script, must be placed in folder `/usr/bin/` on **MiSTer** |
 | MiSTer_SSD1322 | The Arduino Project containing the `.ino` and `.h` file(s) |
 | MiSTer_SSD1322_SD | The Arduino Project with SD Support containing the `.ino` and `.h` file(s) |
+| MiSTer_SSD1322_USB | The Arduino Project "USB-Version" containing the `.ino` and `.h` file(s) |
 | Pictures | Just Pictures :smile: |
 | Pictures/BMP | Logos/Pictures in BMP or another Format |
 | Pictures/XBM_SD | XBM Logos/Pictures for the SD Version |  
+| PCBs_and_Cases | KiCad & Gerber files for the Adapter PCB's (see subfolders) | 
   
 **Notes:**  
 [1]  
