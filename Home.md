@@ -3,7 +3,7 @@ Software Add-On for the [MiSTer FPGA](https://github.com/MiSTer-devel) showing T
 The Display is driven by an Arduino which is connected via USB to the MiSTer.  
  
 ![Case with OLED](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_video.gif?raw=true)  
-Final Case with OLED (Video)  
+Video  
   
 ### The Idea
 At first I had the idea to add an Display which shows only the MiSTer Logo.  
