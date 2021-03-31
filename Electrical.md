@@ -21,4 +21,8 @@ Connection between ESP and OLED
 | 15 | 27 | OLED RST |
 | 16 | 26 | OLED CS |
 
-See also https://forum.arduino.cc/index.php?topic=500292.msg3414630#msg3414630
+See also https://forum.arduino.cc/index.php?topic=500292.msg3414630#msg3414630  
+  
+![Connection Scheme NodeMCU-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_NodeMCU-SSD1322.jpg)  
+  
+![Connection Scheme DevKitC_V4-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_DevKitC_v4-SSD1322.jpg)  
