@@ -15,6 +15,6 @@ Later the timed loop was replaced by an `inotifywait -e modify "/tmp/CORENAME"` 
 Use an second serial port to free up the MCU's programmer port.  
 ~~Use an ESP32 with an SD Micro Slot for the Pictures~~ **DONE**.  
 ~~Webserver for Logo Upload~~  **No longer needed because of the new USB-Version**  
-Auto-Sync of Logos over Network  
+Auto-Sync of Logos over Network  (Update Script?!)  
   
 ...work in progress  .
