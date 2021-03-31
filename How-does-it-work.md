@@ -66,8 +66,8 @@ You need to copy the XBM Pictures to the MiSTer into the folder `/media/fat/tty2
 If the Corename has changed the tty2oled script checks at first the folder `/media/fat/tty2oledpics`.  
 If the folder doesn't exist it's assumed the the SD-Version of the Arduino Sketch is in use.  
 If the folder exists the script searches for an corresponding XBM file in `/media/fat/tty2oledpics`.  
-If an XBM file is found a short "att" is sent from the tty2oled script to the ESP. This announces the next Command.  
-Now an "CORECHANGE" is sent from tty2oled. This informs the ESP that Picture-Data will be send at next.  
+If an XBM file is found the short text **"att"** is sent from the tty2oled script to the ESP. This announces the next Command.  
+Now the text **"CORECHANGE"** is sent from tty2oled. This informs the ESP that Picture-Data will be send at next.  
 The command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` is used to sent the Magic-Picture-Data to the ESP.  
 If no XBM file is found only the Corename is sent.  
 **Tip:** You can use now the MiSTer's SMB Share to copy new Pictures to the MiSTer's Filesystem.  
