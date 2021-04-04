@@ -1,17 +1,20 @@
 Adding/Changing BMP/XBM Pictures from time to time.  
 Work in progress...  
   
+**2021-03/04**  
+:thumbsup: 55 new Pictures by Forum-User Jukk@M, many Thanks :thumbsup:  
+  
 **2021-03-29**  
 Release of the **USB Version**  
-Picture-Data transfer "Magic" by ojaksch, many thanks  
-Serial speed set to 115200 Baud  
+:thumbsup: Picture-Data transfer "Magic" by ojaksch, many thanks  :thumbsup:  
+:rocket: Serial speed set to 115200 Baud :rocket:  
    
 **SD Version**  
-Serial speed set to 115200 Baud  
+:rocket: Serial speed set to 115200 Baud :rocket:  
   
 **tty2oled**  
 Support of SD and USB Version  
-Serial speed set to 115200 Baud 
+:rocket: Serial speed set to 115200 Baud :rocket: 
 
 **Standard Version - Deprecated**  
 As of the USB Version the "Standard Version" will no longer get updates.  

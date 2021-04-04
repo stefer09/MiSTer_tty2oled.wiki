@@ -8,6 +8,6 @@ The following Text-Commands have special functions:
 | :--- | :--- |
 | cls | Clear Display |
 | sorg | Show Display's Power-On Text |
-| bye | Show Sorgelig's Icon :smile:|
+| bye | Show Sorgelig's Icon :smiley: |
 | MENU | Show MiSTer Logo (with randomly picked Effect, **SD Version only**)  |
 | MENU0..MENU11 | Show the MiSTer Logo with some Effect, **SD Version only** |
