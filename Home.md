@@ -7,7 +7,7 @@ Video
   
 ---
   
-### The Idea
+### The Idea 💡 
 At first I had the idea to add an Display which shows only the MiSTer Logo.  
 After a bit of searching I found the possibilty to get information about the actual loaded Core out of the file `/tmp/CORENAME`.  
 I tried `tail -F /tmp/CORENAME` which results in error messages so I choose `cat /tmp/CORENAME` in a timed loop.  
