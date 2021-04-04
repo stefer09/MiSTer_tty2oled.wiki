@@ -1,7 +1,9 @@
 # tty2oled [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 Software Add-On for the [MiSTer FPGA](https://github.com/MiSTer-devel) showing Text or Pictures based on the running core on a (OLED) Display.  
 The Display is driven by an Arduino which is connected via USB to the MiSTer.  
- 
+  
+![Logo](<img width="280rem" align="right" src="images/mister_logo.svg"/>)  
+  
 ![Case with OLED](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_video.gif?raw=true)  
 Video  
   
