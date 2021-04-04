@@ -9,5 +9,5 @@
 [[Credits and Links|Credits-and-Links]]
   
 ---  
-[Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/wiki/Translation-List-Picture-to-Core)  
+[Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/blob/main/translation_picture_core.md)  
 
