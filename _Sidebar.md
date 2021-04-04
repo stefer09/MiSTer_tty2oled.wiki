@@ -6,7 +6,7 @@
 [Arduino IDE Settings](https://github.com/venice1200/MiSTer_tty2oled/wiki/Arduino-Settings)  
 [Testing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Testing)  
 [Files and Folders in this Repository](https://github.com/venice1200/MiSTer_tty2oled/wiki/Files-and-Folders-in-this-Repository)  
-[Credits & Links](https://github.com/venice1200/MiSTer_tty2oled/wiki/Credits-&-Links)  
+[[Credits and Links|Credits-and-Links]]
   
 ---  
 [Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/wiki/Translation-List-Picture-to-Core)  
