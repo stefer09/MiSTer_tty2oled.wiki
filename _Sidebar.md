@@ -1,13 +1,15 @@
-[>>Start here<<](https://github.com/venice1200/MiSTer_tty2oled/wiki)  
-[[Important Notes|Important-Notes]] / [[Updates|Updates]]  
+🏚️ [>>Start here<<](https://github.com/venice1200/MiSTer_tty2oled/wiki)  
+[[Updates|Updates]]  
 [Realizing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Realizing)  
 [[How does it work|How-does-it-work]]  
+🔔 [[ !NEW! Installation|Installtion]]  
 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Hardware|Tested-Hardware]]  
 [[Arduino IDE Settings|Arduino-Settings]]  
 [[Testing|Testing]]  
 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]  
+[[Important Notes|Important-Notes]]  
 [[Credits and Links|Credits-and-Links]]
   
 ---  
-[Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/blob/main/translation_picture_core.md)  
+📜 [Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/blob/main/translation_picture_core.md)  
 
