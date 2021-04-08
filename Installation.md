@@ -7,9 +7,9 @@
   
 * After the script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an ssh session typing in `/media/fat/Scripts/update_tty2oled.sh`.  
+
+All needed files and pictures are downloaded and the correct permissions are be set.  
   
-❗ Just to be safe, make a backup of your previously used files and folders.  
-  
-All needed files and pictures are downloaded and the correct permissions are be set.
+❗ Just to be safe, make a backup of your previously used files and folders.❗  
   
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).
