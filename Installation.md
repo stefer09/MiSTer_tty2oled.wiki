@@ -8,7 +8,7 @@
 * After the script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an ssh session typing in `/media/fat/Scripts/update_tty2oled.sh`.  
   
-Just to be safe, make a backup of your previously used files and folders.  
+‼️ Just to be safe, make a backup of your previously used files and folders.  
   
 All needed files and pictures should be downloaded and the correct permissions should be set.
   
