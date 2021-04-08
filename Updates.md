@@ -1,25 +1,30 @@
 Adding/Changing BMP/XBM Pictures from time to time.  
 Work in progress...  
   
+**2021-04-08**  
+🚀  **Release of the Installer/Updater** thanks to ojaksch
+
+**USB-Version**  
+Adding Contrast to Code  
+  
 **2021-03/04**  
-:thumbsup: 55 new Pictures by Forum-User Jukk@M, many Thanks :thumbsup:  
+👍  55 new Pictures by Forum-User Jukk@M, many Thanks :thumbsup:  
   
 **2021-03-29**  
 Release of the **USB Version**  
-:thumbsup: Picture-Data transfer "Magic" by ojaksch, many thanks  :thumbsup:  
-:rocket: Serial speed set to 115200 Baud :rocket:  
+👍  Picture-Data transfer "Magic" by ojaksch, many thanks  :thumbsup:  
+🚀  Serial speed set to 115200 Baud :rocket:  
    
 **SD Version**  
-:rocket: Serial speed set to 115200 Baud :rocket:  
+🚀  Serial speed set to 115200 Baud :rocket:  
   
 **tty2oled**  
 Support of SD and USB Version  
-:rocket: Serial speed set to 115200 Baud :rocket: 
+🚀  Serial speed set to 115200 Baud :rocket: 
 
 **Standard Version - Deprecated**  
 As of the USB Version the "Standard Version" will no longer get updates.  
   
-
 **2021-03-23**  
 Reworked **tty2oled**, thanks to ojaksch  
   
