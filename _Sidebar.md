@@ -1,5 +1,5 @@
 🏚️ [>>Start here<<](https://github.com/venice1200/MiSTer_tty2oled/wiki)  
-🔔 [[ !NEW! Installation|Installtion]]  
+🔔 [[ !NEW! Installation|Installation]]  
 [[Updates|Updates]]  
 [Realizing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Realizing)  
 [[How does it work|How-does-it-work]]  
