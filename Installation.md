@@ -1,5 +1,5 @@
-⚡ ojaksch created scripts for installation and updating the tty2oled files and pictures on the MiSTer ⚡  
-
+🤘  ojaksch created scripts for installation and updating the tty2oled files and pictures on the MiSTer 🤘   
+  
 * At first run the command  
   `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/update_tty2oled.sh -O /media/fat/Scripts/update_tty2oled.sh`  
   from the  MiSTer's command line (F9) or from an ssh session, which downloads  
@@ -8,7 +8,7 @@
 * After the script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an ssh session typing in `/media/fat/Scripts/update_tty2oled.sh`.  
   
-‼️ Just to be safe, make a backup of your previously used files and folders.  
+❗ Just to be safe, make a backup of your previously used files and folders.  
   
 All needed files and pictures should be downloaded and the correct permissions should be set.
   
