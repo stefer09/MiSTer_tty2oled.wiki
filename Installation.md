@@ -10,6 +10,6 @@
   
 ❗ Just to be safe, make a backup of your previously used files and folders.  
   
-All needed files and pictures should be downloaded and the correct permissions should be set.
+All needed files and pictures are downloaded and the correct permissions are be set.
   
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).
