@@ -1,8 +1,8 @@
 🏚️ [>>Start here<<](https://github.com/venice1200/MiSTer_tty2oled/wiki)  
+🔔 [[ !NEW! Installation|Installtion]]  
 [[Updates|Updates]]  
 [Realizing](https://github.com/venice1200/MiSTer_tty2oled/wiki/Realizing)  
 [[How does it work|How-does-it-work]]  
-🔔 [[ !NEW! Installation|Installtion]]  
 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Hardware|Tested-Hardware]]  
 [[Arduino IDE Settings|Arduino-Settings]]  
 [[Testing|Testing]]  
