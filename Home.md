@@ -1,4 +1,4 @@
-# tty2oled [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+# tty2oled
 Software Add-On for the [MiSTer FPGA](https://github.com/MiSTer-devel) showing Text or Pictures based on the running core on a (OLED) Display.  
 The Display is driven by an Arduino which is connected via USB to the MiSTer.  
   
