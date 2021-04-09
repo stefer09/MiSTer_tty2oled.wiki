@@ -12,7 +12,7 @@ Adding Contrast to Code
   
 **2021-03-29**  
 Release of the **USB Version**  
-👍  Picture-Data transfer "Magic" by ojaksch, many thanks  :thumbsup:  
+👍  Picture-Data transfer "Magic" by ojaksch, many thanks 👍  
 🚀  Serial speed set to 115200 Baud :rocket:  
    
 **SD Version**  
