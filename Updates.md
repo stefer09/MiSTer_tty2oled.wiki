@@ -5,7 +5,7 @@ Work in progress...
 💥 **Release of the Installer/Updater** many thanks to ojaksch
 
 **USB-Version**  
-Adding Contrast to Code  
+Adding Display Contrast to Code  
   
 **2021-03/04**  
 👍  55 new Pictures by Forum-User Jukk@M, many Thanks 👍  
