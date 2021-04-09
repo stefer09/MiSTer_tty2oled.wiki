@@ -1,5 +1,5 @@
 <img width="200rem" align="right" src="images/mister_logo.svg">  
 
-![tty2oled logo](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_logo_60x23.png?raw=true) is an Software Add-On for the [MiSTer FPGA](https://www.misterfpga.org)  
+👾 ![tty2oled logo](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_logo_60x23.png?raw=true) 👾 is an Software Add-On for the [MiSTer FPGA](https://www.misterfpga.org)  
 showing Text or Pictures based on the running core on a (OLED) Display.  
 The Display is driven by an Arduino which is connected via USB to the MiSTer.
