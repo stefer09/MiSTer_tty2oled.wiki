@@ -6,8 +6,10 @@
   `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/update_tty2oled.sh -O /media/fat/Scripts/update_tty2oled.sh`  
   from the  MiSTer's command line (F9) or from an ssh session, which downloads the main tty2oled update-script to the MiSTer's Script Folder.  
   
-* After the script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
+* After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an ssh session typing in `/media/fat/Scripts/update_tty2oled.sh`.  
+  
+* Run the Updater from time to time to check for new pictures 🖼️     
 
 All needed files and pictures are downloaded and the correct permissions are set.  
   
