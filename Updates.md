@@ -1,5 +1,5 @@
 Adding/Changing BMP/XBM Pictures from time to time.  
-🚧 Work in progress... 🚧  
+🚧 Work in progress 🚧  
   
 **2021-04-08**  
 💥 **Release of the Installer/Updater**, many thanks to ojaksch 💥
