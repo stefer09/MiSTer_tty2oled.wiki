@@ -1,4 +1,4 @@
-**General**  
+### General
 I tested an USB (-Serial) connection between an Arduino and the MiSTer (not MiSTer's [User Port (Serial IO)](https://github.com/MiSTer-devel/Main_MiSTer/wiki/User-Port-(Serial-IO)))  
 as this is an standard communication feature on Arduino's and easy to use.  
 And USB Ports are available for most of the MiSTer users is some way.  
@@ -9,7 +9,7 @@ connected via SPI to the TTGO-T8 v1.7.1 ESP32 MCU.
   
 ![tty2oled connection](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/OLED_Connection.jpg?raw=true)  
   
-**Arduino**  
+### Arduino 
 For the Arduino Code you need to add this Library https://github.com/olikraus/u8g2 to your Arduino System.  
 This Library needs the pictures in [XBM](https://en.wikipedia.org/wiki/X_BitMap) Format.  
 I use [Krita](https://krita.org/) for converting. [Gimp](https://www.gimp.org/) works as well.  
@@ -17,7 +17,7 @@ Just open your **B/W Picture** file and save it as XBM. See the Arduino Code [`l
 The included XBM Pictures are converted to an max Size of 256x64 Pixel.  
 The Arduino Code can be easily adapted to other Displays, Display-Libraries or Arduino's.  
 
-**MiSTer**  
+### MiSTer  
 On the MiSTer you need two scripts.  
 The first script `/etc/init.d/S60tty2oled` is an starter script for the second script `/usr/bin/tty2oled`  
 which handles the communication to the Arduino via the USB-Serial tty device.  
