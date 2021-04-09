@@ -9,7 +9,7 @@
 * After the script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an ssh session typing in `/media/fat/Scripts/update_tty2oled.sh`.  
 
-All needed files and pictures are downloaded and the correct permissions are be set.  
+All needed files and pictures are downloaded and the correct permissions are set.  
   
 ❗ Just to be safe, make a backup of your previously used files and folders. ❗  
   
