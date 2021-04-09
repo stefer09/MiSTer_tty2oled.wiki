@@ -4,8 +4,7 @@
 showing Text or Pictures on a (OLED) Display based on the running core.  
 The Display is driven by an Arduino which is connected via USB to the MiSTer.  
   
-![Case with OLED](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_video.gif?raw=true)  
-Video  
+![Video](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_video.gif?raw=true)  
   
 ---
   
