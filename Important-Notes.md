@@ -4,6 +4,7 @@ The Standard Version will no longer get updates.
 
 2021-03-19  
 It's likely you need to **copy** the two needed MiSTer Script's **again** to the MiSTer-System **after an MiSTer's OS Update**.  
+▶️ If you use the new USB-Version Installer just Re-Run it.  
   
 2021-02-07  
 Both Arduino Versions (SD and Standard) uses the Serial Speed of **57600 baud**.  
