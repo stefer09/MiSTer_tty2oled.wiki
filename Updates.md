@@ -2,13 +2,13 @@ Adding/Changing BMP/XBM Pictures from time to time.
 Work in progress...  
   
 **2021-04-08**  
-🚀  **Release of the Installer/Updater** thanks to ojaksch
+💥 **Release of the Installer/Updater** many thanks to ojaksch
 
 **USB-Version**  
 Adding Contrast to Code  
   
 **2021-03/04**  
-👍  55 new Pictures by Forum-User Jukk@M, many Thanks :thumbsup:  
+👍  55 new Pictures by Forum-User Jukk@M, many Thanks 👍  
   
 **2021-03-29**  
 Release of the **USB Version**  
