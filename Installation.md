@@ -1,3 +1,5 @@
+# 💥 Install & Update Script for the USB-Version 💥  
+  
 🤘  ojaksch created scripts for installation and updating the tty2oled files and pictures for the **USB-Version** on the MiSTer 🤘   
   
 * At first run the command  
