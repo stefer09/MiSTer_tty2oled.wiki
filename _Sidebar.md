@@ -1,12 +1,12 @@
 🏚️ [[>>Start here<<|Home]]  
-🔔 [[ !NEW! Installation & Update Script|Installation]]  
-[[Updates|Updates]]  
-[[Realizing|Realizing]] / [[How does it work|How-does-it-work]]  
-🔌  [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Tested Hardware|Tested-Hardware]]  
-📝[[Arduino IDE Settings|Arduino-Settings]]  
+💥 [[ !NEW! Installation & Update Script|Installation]]  
+➰ [[Updates|Updates]]  
+🎬 [[Realizing|Realizing]] / [[How does it work|How-does-it-work]]  
+🔌 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Tested Hardware|Tested-Hardware]]  
+📝 [[Arduino IDE Settings|Arduino-Settings]]  
 🔨 [[Testing|Testing]]  
 📂 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]  
-❗ [[Important Notes|Important-Notes]]  
+⁉️ [[Important Notes|Important-Notes]]  
 🔗 [[Credits and Links|Credits-and-Links]]
   
 ---  
