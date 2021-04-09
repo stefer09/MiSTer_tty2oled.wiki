@@ -6,6 +6,7 @@ Just type in the Core's name like llander, C64 or SNES or one of the specials be
 The following Text-Commands have special functions:  
 | Text | Function |
 | :--- | :--- |
+| [Corename] | Show Corename or Picture **Standard & SD Version only**|
 | cls | Clear Display |
 | sorg | Show Display's Power-On Text |
 | bye | Show Sorgelig's Icon :smiley: |
