@@ -14,10 +14,10 @@ After I added the **First Transmission** to the script the problem was gone :smi
 Now the main loop is started and checks the existence of the file `/tmp/CORENAME`.  
 If the file doesn't exist the script tries again and again and ...  
 If the file exists, the file's content is read using `cat /tmp/CORENAME`,  
-stored into the variable `newcore` and send to the tty Device.  
-The new **USB-Version** sends Picture-Data or the Corename to the ESP (see below).  
-At the end of the main loop the script waits for the next change and re-starts the loop.  
-Every loop the Corename is checked **but the data are sent only if the Corename has changed**.  
+stored into the variable `newcore` and send to the tty Device (Standard and SD Version).  
+The new **USB-Version** sends the Picture-Data or the Corename to the ESP (see below).  
+At the end of the main loop the script waits for the next change of `/tmp/CORENAME` and re-starts the loop.  
+Every loop the Corename is checked **but data are sent only if the Corename has changed**.  
   
 ### Arduino (Standard Version) --Deprecated--
 The Arduino receives the transferred Corename.  
@@ -57,7 +57,7 @@ The Arduino receives the transferred Corename and checks the SD Card for an corr
 If the file is found it's loaded and shown on the Display.  
 If the file **or** the SD card is not found just the Corename is shown as Text.  
 With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
-**Tip:** Just get all files from [XBM_SD Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM_SD) and copy them to your SD Card.  
+▶️ Just get all files from [XBM_SD Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM_SD) and copy them to your SD Card.  
   
 ### Arduino (USB Version) 
 Github User **ojaksch** created an `tty2oled` version which sends the Picture-Data via USB-Serial from the MiSTer to the ESP.  
@@ -71,8 +71,9 @@ If an XBM file is found the short text **"att"** is sent from the MiSTer to the 
 Now the text **"CORECHANGE"** is sent. This informs the ESP that Picture-Data will be send at next.  
 The command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` is used on the MiSTer to sent the Picture-Data to the ESP.  
 If no XBM file is found only the Corename is sent.  
-**Tip:** You can use now the MiSTer's SMB Share to copy new Pictures to the MiSTer's Filesystem.  
+▶️ You can use now the MiSTer's SMB Share to copy new Pictures to the MiSTer's Filesystem.  
 No need to modify the code or to remove the SD Card.  
+▶️ With the new [USB-Version Installer/Updater](https://github.com/venice1200/MiSTer_tty2oled/wiki/Installation) you can install and update the tty2oled Scripts and Pictures from the MiSTer's Script Menu.  
 The requirements for the XBM Pictures are the same as for the SD-Version.  
   
   
