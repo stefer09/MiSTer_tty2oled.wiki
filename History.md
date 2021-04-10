@@ -18,7 +18,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 Adding Display Contrast to Code  
   
 **2021-03/04**  
-👍  55 new Pictures by Forum-User Jukk@M, many Thanks 👍  
+👍  ~~55~~ A lot new Pictures by Forum-User Jukk@M, many Thanks 👍  
   
 **2021-03-29**  
 Release of the **USB Version**  
