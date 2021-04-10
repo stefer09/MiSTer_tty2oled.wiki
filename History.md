@@ -11,7 +11,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
   
 ***
 
-### Update History
+### Updates
 **2021-04-08**  
 💥 **Release of the Installer/Updater**, many thanks to ojaksch 💥  
 
