@@ -13,6 +13,6 @@
 
 All needed files and pictures are downloaded and the correct permissions are set.  
   
-❗ Just to be safe, make a backup of your previously used files and folders. ❗  
+❗ Just to be safe, make a backup of your previously used files and folders before you run the installer over your setup❗  
   
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).
