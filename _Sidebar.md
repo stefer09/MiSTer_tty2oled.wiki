@@ -1,6 +1,6 @@
 🏚️ [[>>Start here<<|Home]]  
 💥 [[ !NEW! Installation & Update Script|Installation]] 💥  
-➰ [[History (Updates & Notes)|History]]  
+⌚  [[History (Updates & Notes)|History]]  
 🔧 [[Realizing|Realizing]] / [[How does it work|How-does-it-work]]  
 🔌 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Tested Hardware|Tested-Hardware]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
