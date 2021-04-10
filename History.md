@@ -23,7 +23,7 @@ Adding Display Contrast to Code
   
 **2021-03-29**  
 Release of the **USB Version**  
-❗ tty2oled must be updated to Support the USB-Version  
+❗ tty2oled must be updated to Support the USB-Version ❗  
 👍 Picture-Data transfer "Magic" by ojaksch, many thanks 👍  
   
 ▶️ The SD & USB Versions uses the Serial Speed of **115200 baud**.  
