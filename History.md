@@ -1,4 +1,3 @@
-Adding/Changing BMP/XBM Pictures from time to time.  
 🚧 Work in progress 🚧  
   
 ### Notes
@@ -77,4 +76,3 @@ This makes the system more reactive as the scripts waits for an Core change inst
   
 **2021-01-22/23**  
 **Release** of the MiSTer Scripts & the "Standard" (Non SD) Version  
- 
