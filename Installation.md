@@ -9,8 +9,8 @@
 * After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an ssh session typing in `/media/fat/Scripts/update_tty2oled.sh`.  
   
-* Run the Updater from time to time to check for new pictures 🖼️     
-
+* Run the Updater from time to time to check for new pictures 🖼️ and maybe Script Updates  
+  
 All needed files and pictures are downloaded and the correct permissions are set.  
   
 ❗ Just to be safe, make a backup of your previously used files and folders before you run the installer over your setup❗  
