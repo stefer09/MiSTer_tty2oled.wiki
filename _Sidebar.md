@@ -5,7 +5,7 @@
 🔌 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Tested Hardware|Tested-Hardware]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
 🔨 [[Testing|Testing]]  
-🖼️ [Gallery|Gallery]]
+🖼️ [[Gallery|Gallery]]  
 📂 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]    
 🔗 [[Credits and Links|Credits-and-Links]]
   
