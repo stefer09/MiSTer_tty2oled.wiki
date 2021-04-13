@@ -5,5 +5,5 @@ showing Text or Pictures based on the running core on a (OLED) Display.
 The Display is driven by an Arduino which is connected via USB to the MiSTer.  
   
 ![XBMs](https://img.shields.io/static/v1?label=XBM-Files&message=154&color=yellow)  
-![XBMs](https://img.shields.io/badge/Supported_Cores-149-yellow)  
+![XBMs](https://img.shields.io/badge/Supported_Cores-150-yellow)  
 ![XBMs](https://img.shields.io/badge/Cores_Supported-154-lightgrey)  
