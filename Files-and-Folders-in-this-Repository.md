@@ -1,6 +1,6 @@
 | File/Folder | Description |
 | :--- | :--- |
-| 💥 update_tty2oled.sh 💥 | The Main Installer/Updater Script |
+| 💥 update_tty2oled.sh 💥 | The Main Installer/Updater Script must be placed in folder `/media/fat/Scripts` on **MiSTer** |
 | update_tty2oled_script.sh | Second-Phase Install/Update Script which does the Update Magic (downloaded just in time) |
 | S60tty2oled [1] | Starter Script, must be placed in folder `/etc/init.d/` on **MiSTer** |
 | tty2oled [1] | Communication Script, must be placed in folder `/usr/bin/` on **MiSTer** |
