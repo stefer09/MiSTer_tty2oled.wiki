@@ -16,3 +16,13 @@ All needed files and pictures are downloaded and the correct permissions are set
 ❗ Just to be safe, make a backup of your previously used files and folders before you run the installer over your setup❗  
   
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).
+
+---  
+  
+The next version of the Installer/Updater using an INI file with some variables and options.  
+Mainly used for the different scripts to use the same variables for path handling.  
+  
+One User Option is `OVERWRITE` which you can use to decide if newer version of the pictures "overwrites" existing ones or not.  
+If it's set to `no` old pictures will not be overwritten.  
+If it's set to `yes` old pictures will be overwritten.  
+
