@@ -19,7 +19,7 @@ The new version (2021-04-15) of the Installer/Updater using an INI file with som
 Mainly used for the different scripts to use the same variables for path handling.  
 Update your Installer by **re-load** the Main updater.
   
-One User Option is `OVERWRITE` which you can use to decide if newer version of the pictures "overwrites" existing ones or not.  
+One User option is `OVERWRITE` which you can use to decide if new picture versions "overwrites" existing ones or not.  
 If it's set to `no` old pictures will not be overwritten.  
 If it's set to `yes` old pictures will be overwritten.  
   
