@@ -11,11 +11,11 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 ***
 
 ### Updates
-**2021-04-15** (v1.1)  
+**2021-04-15**  
 💥 **Update of the Installer/Updater** 💥  
 ▶️ Re-Load the Main Installer and run the update again.  
   
-**2021-04-08** (v1.0)  
+**2021-04-08**  
 💥 **Release of the Installer/Updater**, many thanks to ojaksch 💥  
 
 **USB-Version**  
