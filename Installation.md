@@ -1,4 +1,4 @@
-# 💥 Install & Update Script for the USB-Version 💥  
+## 💥 Install & Update Script for the USB-Version 💥  
   
 🤘  ojaksch created Scripts for Installation and Updating of the tty2oled files and pictures for the **USB-Version** on the MiSTer 🤘   
   
@@ -23,4 +23,11 @@ One User option is `OVERWRITE` which you can use to decide if new picture versio
 If it's set to `no` old pictures will not be overwritten.  
 If it's set to `yes` old pictures will be overwritten.  
   
+## Problems  
+If you run into Problems try to re-install from scratch.  
+Use the command  
+`rm /etc/init.d/S60tty2oled; rm /usr/bin/tty2oled; rm -R /media/fat/tty2oledpics/; rm /media/fat/Scripts/update_tty2oled.sh; rm /media/fat/Scripts/tty2oled.ini;`  
+to remove any tty2oled related files and folders.  
+  
+## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).
