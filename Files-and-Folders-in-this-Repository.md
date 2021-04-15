@@ -2,6 +2,7 @@
 | :--- | :--- |
 | 💥 update_tty2oled.sh 💥 | The Main Installer/Updater Script must be placed in folder `/media/fat/Scripts` on **MiSTer** |
 | update_tty2oled_script.sh | Second-Phase Install/Update Script which does the Update Magic (downloaded just in time) |
+| tty2oled.ini | INI File with variables and options, must be placed in folder `/media/fat/Scripts` on **MiSTer** |
 | S60tty2oled [1] | Starter Script, must be placed in folder `/etc/init.d/` on **MiSTer** |
 | tty2oled [1] | Communication Script, must be placed in folder `/usr/bin/` on **MiSTer** |
 | MiSTer_SSD1322 [Deprecated] | The Arduino Project containing the `.ino` and `.h` file(s) |
