@@ -15,7 +15,7 @@
 4. All needed files and pictures are downloaded to the right places and the correct permissions are set.  
  
 ## INI File
-The new Version (2021-04-15) of the Installer/Updater use the INI file `/media/fat/Scripts/tty2oled.ini`.  
+The new Version (2021-04-15) of the Installer/Updater use the new INI file `/media/fat/Scripts/tty2oled.ini`.  
 The INI file is downloaded from the new Main Installer Script automatically if you start it for the first time.   
 Update your Installer by **re-downloading** the Main updater (see Installation).
 The file contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
