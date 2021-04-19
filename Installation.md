@@ -20,8 +20,8 @@ The INI file is downloaded from the new Main Installer Script automatically if y
 Update your Installer by **re-downloading** the Main updater (see Installation).
 The file contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
   
-Option `OVERWRITE`
-Set to `no` old pictures will not be overwritten. **<= default setting**  
+Option `OVERWRITE`  
+Set to `no` old pictures will not be overwritten **<= default setting**  
 Set to `yes` old pictures will be overwritten with new ones  
   
 Option `USBMODE` 
