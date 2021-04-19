@@ -24,7 +24,7 @@ The file contains variables and options. Mainly for the different scripts to use
   Set to `yes` old pictures will be overwritten with new ones  
   Set to `no` old pictures will not be overwritten **<= default setting**  
   
-* Option `USBMODE`  
+* Option `USBMODE` (testing version)  
   Set to `yes` for USB Version  
   Set to `os` for SD and Standard Version  
   
