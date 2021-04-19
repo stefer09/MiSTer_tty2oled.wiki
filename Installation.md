@@ -12,7 +12,7 @@
   
 3. Run the Updater from time to time to check for new pictures and maybe Script Updates  
   
-All needed files and pictures are downloaded to the right places and the correct permissions are set.  
+4. All needed files and pictures are downloaded to the right places and the correct permissions are set.  
  
 ## INI File
 The new Version (2021-04-15) of the Installer/Updater use the INI file `/media/fat/Scripts/tty2oled.ini`.  
