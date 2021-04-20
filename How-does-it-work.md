@@ -10,7 +10,7 @@ Now the script sends an **First Transmission**.
 During my tests I got sometimes weird display startup behavior when the MiSTer's was powerred on.  
 Sometimes the text **MENU** was written instead of the MiSTer Picture shown.  
 *Maybe some sleeping bits in the serial channel :smirk:*.  
-After I added the **First Transmission** to the script the problem was gone :smile:.  
+After I added the **First Transmission** to the script the problem was gone 😃.  
 Now the main loop is started and checks the existence of the file `/tmp/CORENAME`.  
 If the file doesn't exist the script tries again and again and ...  
 If the file exists, the file's content is read using `cat /tmp/CORENAME`,  
