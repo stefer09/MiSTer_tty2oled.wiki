@@ -50,7 +50,7 @@ The SD Card must be formatted with FAT or FAT32.
 If the SD Card was found an SD-Card Icon is shown on the Startup Screen.  
 The Arduino Sketch searches for the XBM converted pictures in the root folder of the SD Card.  
 The Pictures must have the size of 256x64 Pixel for the used SSD1322 Display.  
-The filename must be the **name of the core** with **.xbm** as extension.  
+The filename must be the same as the **name of the core** plus **.xbm** as extension.  
 **Example:** The Arcade Lunar Lander has the corename `llander` means the filename needs to be `llander.xbm`.  
 See https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/xbm_sd for examples.  
 The Arduino receives the transferred Corename and checks the SD Card for an corresponding file.  
