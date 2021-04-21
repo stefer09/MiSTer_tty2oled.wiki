@@ -26,7 +26,7 @@ The file contains variables and options. Mainly for the different scripts to use
   
 * Option `USBMODE` (testing version)  
   Set to `yes` for USB Version  
-  Set to `os` for SD and Standard Version  
+  Set to `no` for other Versions (SD/Standard)  
   
 ## Problems  
 If you run into Problems try to re-install from scratch.  
