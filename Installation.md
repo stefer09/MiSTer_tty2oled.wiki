@@ -3,7 +3,7 @@
 🤘  ojaksch created Scripts for Installation and Updating of the tty2oled files and pictures for the **USB-Version** 🤘  
   
 ➡️ But with the new INI File (see below) you can use the Installer also for the SD/Standard Version.   
-But here you have to orgianize the Picture by yourself.  
+But here you have to organize the Pictures by yourself.  
      
 ## Installation  
 1. At first run the command  
