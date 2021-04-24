@@ -15,7 +15,7 @@ I tried `tail -F /tmp/CORENAME` which results in error messages so I choose `cat
 Later the timed loop was replaced by an `inotifywait -e modify "/tmp/CORENAME"` which makes the system more reactive.  
 
 ### What is needed
-* An Arduino Microcontroller with enough I/O's, enough speed for the project and an and usable USB-Serial Interface.  
+* An Arduino Microcontroller with enough I/O's, enough speed for the project and an usable USB-Serial Interface.  
   If you connect the Controller to the MiSTer it should generate an ttyusb [1] device on the MiSTer.  
   I recommend an ESP32 with CP2101 USB-Serial Chip. If you want to use the SD Card I recommend the TTGO T8 v1.7.1.  
 * An SSD1322 Display with SPI Interface
@@ -23,7 +23,8 @@ Later the timed loop was replaced by an `inotifywait -e modify "/tmp/CORENAME"` 
 * An USB Connection cable to connect the Microcontroller with the MiSTer
 * The Arduino IDE or something compatible like Platfrom IO to build the Program for the Microcontroller
 
-[1] Some ESP32 have an USB-Serial CH340 Adapter Chip on Board which is currently (04/2021) not supported from the MiSTer.
+[1]  
+Some ESP32 have an CH340 USB-Serial Adapter Chip on Board which is currently (04/2021) not supported from the MiSTer.  
   
 ### Possible Enhancements
 Use an second serial port to free up the MCU's programmer port.  
