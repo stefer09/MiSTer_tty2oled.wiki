@@ -1,8 +1,7 @@
 ## 💥 MiSTer Install & Update Script for the USB-Version 💥  
   
-🤘  ojaksch created MiSTer Scripts for Installation and Updating of the tty2oled files and pictures for the **USB-Version** 🤘  
-➡️ But with the new INI File (see below) you can use the Installer also for the SD/Standard Version.   
-But here you have to organize the Pictures by yourself.  
+🤘  ojaksch created Scripts for Installation and Updating of the tty2oled files and pictures 🤘  
+➡️ With the new INI File (see below) you can use the Installer for all Versions (USB, SD/Standard).   
      
 ## Installation  
 1. At first run the command  
@@ -27,8 +26,8 @@ The file contains variables and options. Mainly for the different scripts to use
   Set to `no` old pictures will not be overwritten **<= default setting**  
   
 * Option `USBMODE`  
-  Set to `yes` for USB Version  
-  Set to `no` for other Versions (SD/Standard) **<= default setting**  
+  Set to `yes` for USB Version (Pictures are downloaded automatically to the MiSTer)  
+  Set to `no` for other Versions (SD/Standard, Pictures have to be organized by yourself)  **<= default setting**  
   
 ## Problems  
 If you run into Problems try to re-install from scratch.  
