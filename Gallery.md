@@ -1,5 +1,3 @@
-### Gallery
-  
 ![Prototype](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Jukk_at_M_small.jpg)  
  Jukk@M's old digibox (HDTHUNDER HD5521SR)  
   
