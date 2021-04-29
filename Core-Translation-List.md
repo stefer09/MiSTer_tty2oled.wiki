@@ -127,10 +127,56 @@
 ### Computer  
 |XBM/CoreName|System|  
 |:---|:---| 
+| AcornAtom.xbm | Acorn Atom |
+| AliceMC10.xbm | Tandy TRS-80 MC-10 / Matra Alice |
+| AO486.xbm | 486DX33 PC System |
+| APPLE-I.xbm | Apple I Computer System |
+| Apple-II.xbm | Apple IIe Computer System |
+| ARCHIE.xbm | Acorn Archimedes |
+| ATARI800.xbm | Atari 800/800XL/65XE/130XE and Atari 5200 |
+| AtariST.xbm | Atari ST/STe |
+| BBCMicro.xbm | BBC Micro |
+| C16.xbm | Commodore C16 & Plus/4 |
+| C64.xbm | Commodore C64 |
+| C64_alt.xbm | Commodore C64 |
+| CoCo2.xbm | Color Computer 2 and Dragon 32 |
+| Laser.xbm | Laser Color Computer |
+| MACPLUS.xbm | Apple Macintosh Plus |
+| Minimig.xbm | Amiga System (OCS, ECS, AGA) |
+| MSX.xbm | MSX2/Plus/3 Computer Systems |
+| PET2001.xbm | Commodore PET2001 |
+| QL.xbm | Sinclair QL |
+| sharpmz.xbm | Sharp MZ Series Computers |
+| Spectrum.xbm | Sinclair ZX Spektrum |
+| VIC20.xbm | Commodore VIC20 |
+| X68000.xbm | Sharp X68000 |
+| ZX81.xbm | Sinclair ZX 80/81 |
+| ZXNext.xbm | Sinclair ZX Spektrum Next |
 
 ### Consoles  
 |XBM/CoreName|System|  
 |:---|:---| 
+| Astrocade.xbm | Bally Astrocade Console |
+| ATARI2600.xbm | Atari 2600 Console |
+| ATARI5200.xbm | Atari 5200 Console (see ATARI800) |
+| ATARI7800.xbm | Atari 7800 Console |
+| AtariLynx.xbm | Atari Lynx Console |
+| ChannelF.xbm | Fairchild Channel F (in development, see https://github.com/RW-FPGA-devel-Team/Videopac-G7000) |
+| Coleco.xbm | Colecovision and Sega SG-1000 |
+| GAMEBOY.xbm | Gameboy / Gameboy Color |
+| GBA.xbm | Gameboy Advance |
+| Genesis.xbm | SEGA Megadrive/Genesis |
+| MegaCD.xbm | Sega MegaCD |
+| NEOGEO.xbm | SNK NEO GEO/MVS system |
+| NES.xbm | Nintendo Entertainment System |
+| ODYSSEY2.xbm | Magnavox Odyssey2/Videopac G700 |
+| PlayStation.xbm | Sony PlayStation (unreleased) |
+| SG1000.xbm | Alternative for Colecovision and Sega SG-1000 |
+| SMS.xbm | Sega Master System and Game Gear |
+| SNES.xbm | Super Nintendo Entertainment System |
+| TGFX16.xbm | TurboGrafx 16 / PC Engine |
+| VECTREX.xbm | Vectrex |
+| VIDEOPAC.xbm | Alternative Magnavox Odyssey2/Videopac G700 |
 
 ### Other  
 |XBM/CoreName|System|  
