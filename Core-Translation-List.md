@@ -1,4 +1,7 @@
-[[Arcades|Home]]  
+[[Arcades|Core-Translation-List#arcades]]  
+[[Computer|Core-Translation-List#computer]]  
+[[Consoles|Core-Translation-List#consoles]]  
+[[Others|Core-Translation-List#others]]  
 
 ### Arcades  
 |XBM/CoreName|System|  
