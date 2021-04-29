@@ -1,7 +1,4 @@
-[[Arcades|Core-Translation-List#arcades]]  
-[[Computer|Core-Translation-List#computer]]  
-[[Consoles|Core-Translation-List#consoles]]  
-[[Others|Core-Translation-List#others]]  
+[[Arcades|Core-Translation-List#arcades]] [[Computer|Core-Translation-List#computer]] [[Consoles|Core-Translation-List#consoles]] [[Others|Core-Translation-List#others]]  
 
 ### Arcades  
 |XBM/CoreName|System|  
@@ -183,7 +180,7 @@
 | VECTREX.xbm | Vectrex |
 | VIDEOPAC.xbm | Alternative Magnavox Odyssey2/Videopac G700 |
 
-### Other  
+### Others  
 |XBM/CoreName|System|  
 |:---|:---| 
 | Chess.xbm | Chess Game |
