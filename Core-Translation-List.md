@@ -1,3 +1,4 @@
+[[Arcades|Home]]  
 
 ### Arcades  
 |XBM/CoreName|System|  
