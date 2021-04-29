@@ -11,5 +11,5 @@
   
 ---  
 📜 [[Core to Picture Translation List|Core-Translation-List]]  
-📜 [Translation List Picture to Core](https://github.com/venice1200/MiSTer_tty2oled/blob/main/translation_picture_core.md)  
+
 
