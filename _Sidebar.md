@@ -1,3 +1,5 @@
+👾 ![tty2oled logo](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_logo_60x23_blue_black.png?raw=true) 👾  
+  
 🏚️ [[>>Start here<<|Home]]  
 💥 [[ !NEW! Installation & Update Script|Installation]] 💥  
 ⌚ [[History (Updates & Notes)|History]]  
