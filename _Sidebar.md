@@ -10,6 +10,6 @@
 🔗 [[Credits and Links|Credits-and-Links]]
   
 ---  
-📜 [[Core to Picture Translation List|Core-Translation-List]]  
+📜 [[Picture to Core Translation List|Core-Translation-List]]  
 
 
