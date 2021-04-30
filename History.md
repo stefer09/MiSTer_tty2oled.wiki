@@ -14,7 +14,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 **2021-04-21**  
 💥 **Update of the Installer/Updater** 💥  
 ▶️ Re-Load the Main Installer and run the update again.  
-▶️ New INI File Option "USBMODE"  
+▶️ New INI File Option "USBMODE" (see Installation)  
   
 **2021-04-15**  
 💥 **Update of the Installer/Updater** 💥  
