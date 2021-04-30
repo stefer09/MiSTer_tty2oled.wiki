@@ -3,124 +3,124 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Computer|Core-Translation-L
 ### Arcades  
 |XBM/CoreName|System|  
 |:---|:---|  
-| 1941.xbm | 1941CounterAttack(World) |
-| 4dwarrio.xbm | 4DWarrior |
-| A.ARKANOID.xbm | Arkanoid(UnlimitedLives) |
-| a.astdelux.xbm | AsteroidsDeluxe |
-| a.pacman.xbm | PacManicMinerMan |
-| alibaba.xbm | Alibaba40Thieves |
-| alienaru.xbm | AlienArena |
+| 1941.xbm | 1941 Counter Attack (World) |
+| 4dwarrio.xbm | 4D Warrior |
+| A.ARKANOID.xbm | Arkanoid (UnlimitedLives) |
+| a.astdelux.xbm | Asteroids Deluxe |
+| a.pacman.xbm | Pac Manic Miner Man |
+| alibaba.xbm | Alibaba 40 Thieves |
+| alienaru.xbm | Alien Arena |
 | anteater.xbm | Anteater |
-| arkanoid.xbm | Arkanoid(World) |
-| arkanoidj.xbm | Arkanoid(Japan) |
-| arkanoiduo.xbm | Arkanoid(US) |
+| arkanoid.xbm | Arkanoid (World) |
+| arkanoidj.xbm | Arkanoid (Japan) |
+| arkanoiduo.xbm | Arkanoid (US) |
 | asteroid.xbm | Asteroids |
 | atetris.xbm | AtariTetris |
-| attackfc.xbm | AttackForce |
-| azurian.xbm | AzurianAttack |
+| attackfc.xbm | Attack Force |
+| azurian.xbm | Azurian Attack |
 | bagman.xbm | Bagman |
-| battroad.xbm | TheBattleRoad |
+| battroad.xbm | The Battle Road |
 | bionicc.xbm | Bionic Commando |
 | blktiger.xbm | Black Tiger |
-| blockgal.xbm | BlockGal |
-| blueshrk.xbm | BlueShark |
-| bombjack.xbm | BompJack |
-| boothill.xbm | BootHill |
+| blockgal.xbm | Block Gal |
+| blueshrk.xbm | Blue Shark |
+| bombjack.xbm | Bomb Jack |
+| boothill.xbm | Boot Hill |
 | botanic.xbm | Botanic |
 | bublbobl.xbm | Bubble Bobble (Japen) |
-| bullfgt.xbm | BullFight |
-| cavenger.xbm | CosmicAvenger |
+| bullfgt.xbm | Bull Fight |
+| cavenger.xbm | Cosmic Avenger |
 | cawing.xbm | Carrier Airwing |
-| centiped.xbm | Centipede(revision4) |
+| centiped.xbm | Centipede (Revision4) |
 | centiped3.xbm | Centipede |
-| ckong.xbm | CrazyKong |
-| ckongpt2.xbm | CrazyKongPartII |
-| Clean.xbm | CleanSweep |
-| clubpacm.xbm | Pac-ManClub |
+| ckong.xbm | Crazy Kong |
+| ckongpt2.xbm | Crazy Kong Part II |
+| Clean.xbm | Clean Sweep |
+| clubpacm.xbm | Pac-Man Club |
 | combatsc.xbm | Combat School |
 | commando.xbm | Commando |
 | contrae.xbm | Contra |
-| crbaloon.xbm | CrazyBalloon |
+| crbaloon.xbm | Crazy Balloon |
 | defender.xbm | Defender |
 | dino.xbm | Cadillacs and Dinosaurs |
-| dkong.xbm | DonkeyKong |
-| dkong3.xbm | DonkeyKong3 |
-| dkongjr.xbm | DonkeyKongJunior |
-| domino.xbm | DominoMan |
+| dkong.xbm | Donkey Kong |
+| dkong3.xbm | Donkey Kong 3 |
+| dkongjr.xbm | Donkey Kong Junior |
+| domino.xbm | Domino Man |
 | dynwar.xbm | Dynasty Wars |
 | eeekkp.xbm | Eeekk! |
 | eyes.xbm | Eyes |
 | flicky.xbm | Flicky |
 | frenzy.xbm | Frenzy |
 | frogger.xbm | Frogger |
-| galxwars.xbm | GalaxyWars |
+| galxwars.xbm | Galaxy Wars |
 | gaplus.xbm | Gaplus |
 | gaunt2.xbm | Gauntlet2 |
 | gauntlet.xbm | Gauntlet |
-| gberet.xbm | GreenBeret |
-| gemini.xbm | GeminiWing |
-| gng.xbm | Ghost'nGoblins |
+| gberet.xbm | Green Beret |
+| gemini.xbm | Gemini Wing |
+| gng.xbm | Ghost'n Goblins |
 | gravitar.xbm | Gravitar |
-| gunfight.xbm | GunFight |
-| higemaru.xbm | PirateShipHigemaru |
-| higemaru_alt.xbm | PirateShipHigemaru(Alternative) |
-| imsorry.xbm | I'amSorry |
+| gunfight.xbm | Gun Fight |
+| higemaru.xbm | Pirate Ship Higemaru |
+| higemaru_alt.xbm | Pirate Ship Higemaru (Alternative) |
+| imsorry.xbm | I'am Sorry |
 | journey.xbm | Journey |
 | joust.xbm | Joust |
-| jumpshot.xbm | JumpShot |
-| kingball.xbm | KingAndBalloon |
-| kungfum.xbm | Kung-FuMaster |
-| ladybug.xbm | LadyBug |
-| ldrun.xbm | LodeRunner |
-| ldrun2.xbm | LodeRunnerII |
-| ldrun3.xbm | LodeRunnerIII |
-| ldrun4.xbm | LodeRunnerIV |
-| llander.xbm | LunarLander |
-| llander_alt.xbm | LunarLander(Alternative) |
+| jumpshot.xbm | Jump Shot |
+| kingball.xbm | King and Balloon |
+| kungfum.xbm | Kung-Fu Master |
+| ladybug.xbm | Lady Bug |
+| ldrun.xbm | Lode Runner |
+| ldrun2.xbm | Lode Runner II |
+| ldrun3.xbm | Lode Runner III |
+| ldrun4.xbm | Lode Runner IV |
+| llander.xbm | Lunar Lander |
+| llander_alt.xbm | Lunar Lander (Alternative) |
 | mappy.xbm | Mappy |
-| mario.xbm | MarioBros. |
-| maxrpm.xbm | MaxRPM |
-| maze.xbm | AmazingMaze |
-| mooncrgx.xbm | MoonCresta |
+| mario.xbm | Mario Bros. |
+| maxrpm.xbm | Max RPM |
+| maze.xbm | Amazing Maze |
+| mooncrgx.xbm | Moon Cresta |
 | moonwar.xbm | Moonwar |
 | motos.xbm | Motos |
-| mpatrol.xbm | MoonPatrol |
-| mpatrol_alt.xbm | MoonPatrol(Alternative) |
+| mpatrol.xbm | Moon Patrol |
+| mpatrol_alt.xbm | Moon Patrol (Alternative) |
 | mrtnt.xbm | Mr.TNT |
-| mrviking.xbm | MisterViking |
+| mrviking.xbm | Mister Viking |
 | mspacman.xbm | Ms.Pac-Man |
-| myhero.xbm | MyHero |
-| nrallyx.xbm | NewRally-X |
+| myhero.xbm | My Hero |
+| nrallyx.xbm | New Rally-X |
 | orbitron.xbm | Orbitron |
 | pacman.xbm | Pac-Man |
-| pacplus.xbm | Pac-ManPlus |
+| pacplus.xbm | Pac-Man Plus |
 | pengo.xbm | Pengo |
 | pickin.xbm | Pickin' |
-| pitfall2.xbm | PitfallII |
-| pleiadce.xbm | Pleiads(Centuri) |
+| pitfall2.xbm | Pitfall II |
+| pleiadce.xbm | Pleiads (Centuri) |
 | pleiads.xbm | Pleiads |
 | Poly.xbm | PolyPlay |
 | pong.xbm | Pong |
 | ponpoko.xbm | Ponpoko |
 | pooyan.xbm | Pooyan |
-| pooyan_alt.xbm | Pooyan(Alternative) |
+| pooyan_alt.xbm | Pooyan (Alternative) |
 | popeye.xbm | Popeye |
-| powerdrv.xbm | PowerDrive |
-| puckman.xbm | PuckMan |
-| qbert.xbm | QBert |
-| sbagman.xbm | SuperBagman |
-| sbrkout.xbm | SuperBreakout |
-| seawolf2.xbm | SeaWolfII |
-| seganinj.xbm | Ninja(Sega) |
-| silkworm.xbm | SilkWorm |
-| solarfox.xbm | SolarFox |
-| spcenctr.xbm | SpaceEncounters |
+| powerdrv.xbm | Power Drive |
+| puckman.xbm | Puck Man |
+| qbert.xbm | Q-Bert |
+| sbagman.xbm | Super Bagman |
+| sbrkout.xbm | Super Breakout |
+| seawolf2.xbm | Sea Wolf II |
+| seganinj.xbm | Ninja (Sega) |
+| silkworm.xbm | Silk Worm |
+| solarfox.xbm | Solar Fox |
+| spcenctr.xbm | Space Encounters |
 | squaitsa.xbm | Squash |
 | tapper.xbm | Tapper |
 | timber.xbm | Timber |
-| ultratnk.xbm | UltraTank |
-| upndown.xbm | Up'nDown |
-| wmatch.xbm | WaterMatch |
+| ultratnk.xbm | Ultra Tank |
+| upndown.xbm | Up'n Down |
+| wmatch.xbm | Water Match |
 | xevious.xbm | Xevious |
 | youjyudn.xbm | Youjyuden |
 | zaxxon.xbm | Zaxxon |
@@ -140,7 +140,7 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Computer|Core-Translation-L
 | BBCMicro.xbm | BBC Micro |
 | C16.xbm | Commodore C16 & Plus/4 |
 | C64.xbm | Commodore C64 |
-| C64_alt.xbm | Commodore C64 |
+| C64_alt.xbm | Commodore C64 (Alternative) |
 | CoCo2.xbm | Color Computer 2 and Dragon 32 |
 | Laser.xbm | Laser Color Computer |
 | MACPLUS.xbm | Apple Macintosh Plus |
@@ -178,7 +178,7 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Computer|Core-Translation-L
 | SNES.xbm | Super Nintendo Entertainment System |
 | TGFX16.xbm | TurboGrafx 16 / PC Engine |
 | VECTREX.xbm | Vectrex |
-| VIDEOPAC.xbm | Alternative Magnavox Odyssey2/Videopac G700 |
+| VIDEOPAC.xbm | Magnavox Odyssey2/Videopac G700 (Alternative) |
 
 ### Others  
 |XBM/CoreName|System|  
