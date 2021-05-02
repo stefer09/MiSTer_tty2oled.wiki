@@ -12,6 +12,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 
 ### Updates
 **2021-05-02**  
+💥 **Update of the Installer/Updater** 💥  
 ▶️ New INI File Option "USETEXTPICTURE" (see Installation)  
 ▶️ Run the Update to get the new Option to your system.  
   
