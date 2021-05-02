@@ -9,7 +9,7 @@
 | MiSTer_SSD1322_SD | The Arduino Project with SD Support containing the `.ino` and `.h` file(s) |
 | MiSTer_SSD1322_USB | The Arduino Project "USB-Version" containing the `.ino` and `.h` file(s) |
 | Pictures | Just Pictures :smiley: |
-| Pictures/BMP | Logos/Pictures in BMP or another Format |
+| Pictures/BMP | Template-Pictures |
 | Pictures/XBM | XBM Logos/Pictures (changed from XBM_SD) |  
 | Pictures/XBM_Text | XBM Logos/Pictures Text-Based |  
 | PCBs_and_Cases | KiCad & Gerber files for the Adapter PCB's (see subfolders) | 
