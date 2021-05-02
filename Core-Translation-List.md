@@ -126,8 +126,6 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Pixture
 | zaxxon.xbm | Zaxxon |
 | zigzagb.xbm | ZigZag |
   
-Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Pixtures)|Core-Translation-List#arcades-text-based]] - [[Computer|Core-Translation-List#computer]] - [[Consoles|Core-Translation-List#consoles]] - [[Others|Core-Translation-List#others]]  
-  
 ### Arcades (Text-Based)  
 |XBM/CoreName|System|  
 |:---|:---|  
@@ -225,8 +223,6 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Pixture
 | Vortex.xbm |  |
 | wow.xbm |  |
 
-Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Pixtures)|Core-Translation-List#arcades-text-based]] - [[Computer|Core-Translation-List#computer]] - [[Consoles|Core-Translation-List#consoles]] - [[Others|Core-Translation-List#others]]  
-  
 ### Computer  
 |XBM/CoreName|System|  
 |:---|:---| 
@@ -256,8 +252,6 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Pixture
 | ZX81.xbm | Sinclair ZX 80/81 |
 | ZXNext.xbm | Sinclair ZX Spektrum Next |
 
-Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Pixtures)|Core-Translation-List#arcades-text-based]] - [[Computer|Core-Translation-List#computer]] - [[Consoles|Core-Translation-List#consoles]] - [[Others|Core-Translation-List#others]]  
-  
 ### Consoles  
 |XBM/CoreName|System|  
 |:---|:---| 
