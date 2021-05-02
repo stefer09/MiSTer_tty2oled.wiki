@@ -52,12 +52,12 @@ The Arduino Sketch searches for the XBM converted pictures in the root folder of
 The Pictures must have the size of 256x64 Pixel for the used SSD1322 Display.  
 The filename must be the same as the **name of the core** plus **.xbm** as extension.  
 **Example:** The Arcade Lunar Lander has the corename `llander` means the filename needs to be `llander.xbm`.  
-See https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/xbm_sd for examples.  
+See https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/xbm for examples.  
 The Arduino receives the transferred Corename and checks the SD Card for an corresponding file.  
 If the file is found it's loaded and shown on the Display.  
 If the file **or** the SD card is not found just the Corename is shown as Text.  
 With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
-▶️ Just get all files from [XBM_SD Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM_SD) and copy them to your SD Card.  
+▶️ Just get all files from [XBM Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM) and copy them to your SD Card.  
   
 ### Arduino (USB Version) 
 Github User **ojaksch** created an `tty2oled` version which sends the Picture-Data via USB-Serial from the MiSTer to the ESP.  
