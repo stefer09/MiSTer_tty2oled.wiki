@@ -126,6 +126,101 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Computer|Core-Translation-L
 | zaxxon.xbm | Zaxxon |
 | zigzagb.xbm | ZigZag |
 
+### Arcades (Text-Based)
+| 280zzzap.xbm | 280-ZZZZAP |
+| A.ASTROCADE.xbm | GORF |
+| A.CCLIMB.xbm | Crazy Climber |
+| A.COMSPC.xbm |  |
+| A.GALAXN.xbm |  |
+| amidars.xbm |  |
+| armorcar.xbm |  |
+| atlantis2.xbm |  |
+| ballbomb.xbm |  |
+| beastfp.xbm |  |
+| berzerk.xbm |  |
+| bigkong.xbm |  |
+| Billiard.xbm |  |
+| birdiy.xbm |  |
+| blkhole.xbm |  |
+| breakout.xbm |  |
+| brubber.xbm |  |
+| btime.xbm |  |
+| bubbles.xbm |  |
+| bwidow.xbm |  |
+| calipso.xbm |  |
+| canyon.xbm |  |
+| captcomm.xbm |  |
+| catacomb.xbm |  |
+| cclimber.xbm |  |
+| clowns.xbm |  |
+| colony7.xbm |  |
+| cosmo.xbm |  |
+| crater.xbm |  |
+| crush2.xbm |  |
+| darkplnt.xbm |  |
+| ddonpach.xbm |  |
+| ddragon.xbm |  |
+| ddragon2.xbm |  |
+| demoderm.xbm |  |
+| devilfsg.xbm |  |
+| digdug.xbm |  |
+| digdug2.xbm |  |
+| dominos.xbm |  |
+| dorodon.xbm |  |
+| dotron.xbm |  |
+| dremshpr.xbm |  |
+| ebases.xbm |  |
+| eggor.xbm |  |
+| foodf.xbm |  |
+| futurespy.xbm |  |
+| galaga3.xbm |  |
+| galagamw.xbm |  |
+| galaxian.xbm |  |
+| gorf.xbm |  |
+| gorkans.xbm |  |
+| Gorodki.xbm |  |
+| horizon.xbm |  |
+| invad2ct.xbm |  |
+| invadpt2.xbm |  |
+| jin.xbm |  |
+| kick.xbm |  |
+| kickman.xbm |  |
+| kidniki.xbm |  |
+| Konek.xbm |  |
+| Kot-Rybolov.xbm |  |
+| kroozr.xbm |  |
+| lagunar.xbm |  |
+| lizwiz.xbm |  |
+| losttomb.xbm |  |
+| lrescue.xbm |  |
+| luctoday.xbm |  |
+| lunarbat.xbm |  |
+| lupin3a.xbm |  |
+| mars.xbm |  |
+| mayday.xbm |  |
+| mimonscr.xbm |  |
+| minefld.xbm |  |
+| mrdo.xbm |  |
+| ninjakun.xbm |  |
+| omegab.xbm |  |
+| pestplce.xbm |  |
+| phoenix.xbm |  |
+| pisces.xbm |  |
+| playball.xbm |  |
+| robby.xbm |  |
+| S.O.S..xbm |  |
+| seawolf.xbm |  |
+| shollow.xbm |  |
+| spacezap.xbm |  |
+| spelunk2.xbm |  |
+| spelunkr.xbm |  |
+| theend.xbm |  |
+| timeplt.xbm |  |
+| todruaga.xbm |  |
+| tp84.xbm |  |
+| Vortex.xbm |  |
+| wow.xbm |  |
+
 ### Computer  
 |XBM/CoreName|System|  
 |:---|:---| 
