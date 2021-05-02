@@ -126,7 +126,9 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Computer|Core-Translation-L
 | zaxxon.xbm | Zaxxon |
 | zigzagb.xbm | ZigZag |
 
-### Arcades (Text-Based)
+### Arcades (Text-Based)  
+|XBM/CoreName|System|  
+|:---|:---|  
 | 280zzzap.xbm | 280-ZZZZAP |
 | A.ASTROCADE.xbm | GORF |
 | A.CCLIMB.xbm | Crazy Climber |
