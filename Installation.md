@@ -25,6 +25,10 @@ The file contains variables and options. Mainly for the different scripts to use
   Set to `yes` old pictures will be overwritten with new ones  
   Set to `no` old pictures will not be overwritten **<= default setting**  
   
+* Option `USETEXTPICTURE`  
+  Set to `yes` for downloading Text-Based Pictures
+  Set to `no` for skipping the download of Text-Based Pictures **<= default setting**  
+ 
 * Option `USBMODE`  
   Set to `yes` for USB Version (Pictures are downloaded automatically to the MiSTer)  
   Set to `no` for other Versions (SD/Standard, Pictures have to be organized by yourself)  **<= default setting**  
