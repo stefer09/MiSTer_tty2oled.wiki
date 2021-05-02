@@ -26,7 +26,7 @@ The file contains variables and options. Mainly for the different scripts to use
   Set to `no` old pictures will not be overwritten **<= default**  
   
 * Option `USETEXTPICTURE`  
-  Set to `yes` for downloading Text-Based Pictures
+  Set to `yes` for downloading Text-Based Pictures  
   Set to `no` for skipping the download of Text-Based Pictures **<= default**  
  
 * Option `USBMODE`  
