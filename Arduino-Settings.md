@@ -1,4 +1,4 @@
-I am using actually (03/2021) Arduino v1.8.13 with the ESP32 Package v1.0.5.  
+I am using actually (03/2021) Arduino v1.8.13 with the ESP32 Package ~~v1.0.5~~ v1.0.6.  
   
 ### My Arduino IDE Settings for the TTGO-T8 v1.7.1 with 16MB Flash  
 ![TTGO-T8 Settings](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_TTGO-T8_v1.7.1_Settings.jpg)
