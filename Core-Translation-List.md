@@ -130,47 +130,47 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Picture
 |XBM/CoreName|System|  
 |:---|:---|  
 | 280zzzap.xbm | 280-ZZZZAP |
-| A.ASTROCADE.xbm | GORF |
+| A.ASTROCADE.xbm | GORF ? |
 | A.CCLIMB.xbm | Crazy Climber |
-| A.COMSPC.xbm |  |
-| A.GALAXN.xbm |  |
-| amidars.xbm |  |
-| armorcar.xbm |  |
-| atlantis2.xbm |  |
-| ballbomb.xbm |  |
-| beastfp.xbm |  |
-| berzerk.xbm |  |
-| bigkong.xbm |  |
-| Billiard.xbm |  |
-| birdiy.xbm |  |
-| blkhole.xbm |  |
-| breakout.xbm |  |
-| brubber.xbm |  |
-| btime.xbm |  |
-| bubbles.xbm |  |
-| bwidow.xbm |  |
-| calipso.xbm |  |
-| canyon.xbm |  |
-| captcomm.xbm |  |
-| catacomb.xbm |  |
-| cclimber.xbm |  |
-| clowns.xbm |  |
-| colony7.xbm |  |
-| cosmo.xbm |  |
-| crater.xbm |  |
-| crush2.xbm |  |
-| darkplnt.xbm |  |
-| ddonpach.xbm |  |
-| ddragon.xbm |  |
-| ddragon2.xbm |  |
-| demoderm.xbm |  |
-| devilfsg.xbm |  |
-| digdug.xbm |  |
-| digdug2.xbm |  |
-| dominos.xbm |  |
-| dorodon.xbm |  |
-| dotron.xbm |  |
-| dremshpr.xbm |  |
+| A.COMSPC.xbm | Computer Space |
+| A.GALAXN.xbm | Mr.Do's Nightmare ? |
+| amidars.xbm | Amidar |
+| armorcar.xbm | Arcmored Car |
+| atlantis2.xbm | Battle of Atlantis |
+| ballbomb.xbm | Ballon Bomber |
+| beastfp.xbm | Beastie Feastie |
+| berzerk.xbm | Berzerk |
+| bigkong.xbm | Big Kong |
+| Billiard.xbm | Billiard |
+| birdiy.xbm | Birdiy |
+| blkhole.xbm | Black Hole |
+| breakout.xbm | Breakout |
+| brubber.xbm | Burnin Rubber |
+| btime.xbm | Burger Time |
+| bubbles.xbm | Bubbles |
+| bwidow.xbm | Black Widow |
+| calipso.xbm | Calipso |
+| canyon.xbm | Canyon Bomber |
+| captcomm.xbm | Captain Commando |
+| catacomb.xbm | Catacomb |
+| cclimber.xbm | Crazy Climber |
+| clowns.xbm | Clowns |
+| colony7.xbm | Colony 7 |
+| cosmo.xbm | Cosmo |
+| crater.xbm | Crater Raider |
+| crush2.xbm | Crush Roller |
+| darkplnt.xbm | Dark Planet |
+| ddonpach.xbm | DoDonPachi |
+| ddragon.xbm | Double Dragon |
+| ddragon2.xbm | Double Dragon II |
+| demoderm.xbm | Demolition Derby |
+| devilfsg.xbm | Devil Fish |
+| digdug.xbm | Dig Dug |
+| digdug2.xbm | Dig Dug II |
+| dominos.xbm | Dominos |
+| dorodon.xbm | Dorodon |
+| dotron.xbm | Discs of Tron |
+| dremshpr.xbm | Dream Shopper |
 | ebases.xbm |  |
 | eggor.xbm |  |
 | foodf.xbm |  |
