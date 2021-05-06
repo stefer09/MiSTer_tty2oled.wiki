@@ -22,11 +22,12 @@
   See https://github.com/venice1200/MiSTer_tty2oled/wiki/Arduino-Settings for some details.
  
 ## INI File
-The new Version (2021-04-15) of the Installer/Updater Scripts using the INI file `/media/fat/Scripts/tty2oled.ini`.  
-The INI file is downloaded from the new Main Installer Script automatically if you start it for the first time.   
+The new Version (2021-04-15) of the Installer/Updater Scripts using the INI File `/media/fat/Scripts/tty2oled.ini`.  
+The INI File is downloaded from the new Main Installer Script automatically if you start it for the first time.   
 Update your Installer by **re-downloading** the Main updater (see Installation).
-The file contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
+The File contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
   
+INI File User Options:  
 * Option `OVERWRITE`  
   Set to `yes` old pictures will be overwritten with new ones  
   Set to `no` old pictures will not be overwritten **<= default**  
