@@ -41,7 +41,7 @@ INI File User Options:
   Set to `no` for other Versions (SD/Standard, Pictures have to be organized by yourself)  **<= default**  
   
 * Option `CONTRAST` (INI v1.2)  
-  Set your Display's Contrast Value from "0..255" for USB and SD Version (200 is actually Sketch default)
+  Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default = 200**  
   
 ## Problems  
 If you run into Problems try to re-install from scratch.  
