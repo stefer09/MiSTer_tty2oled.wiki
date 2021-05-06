@@ -8,12 +8,12 @@ See here [Installation instructions using Arduino IDE Boards Manager](https://gi
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.
   
 ### SD Card  
-SD Cards can be used in SPI or SD-Bus Mode.  
+SD Cards can be used in SPI or SD-Bus Mode with the ESP32.  
 The TTGO-T8 supports SPI and the 1-Bit SD-Bus Mode.  
 One weird thing is that you need to run the `SD_MMC.begin("/sdcard", true)` command twice to get it working.  
 The first command reports an error back, the second one is working fine.  
 This issue is reported on some websites and be hopefully fixed in newer Releases of the ESP32 Package.  
-The 4-Bit SD-Bus Mode, which is not supported by the TTGO-T8, doesn't have this weird thing.  
+The 4-Bit SD-Bus Mode, which is not supported by the TTGO-T8, doesn't show this weird issue.  
  
 ### Arduino IDE Settings for an Wemos Lolin32  
 ![Wemos Lolin32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_Lolin32_Settings.jpg)  
