@@ -7,13 +7,19 @@
 1. At first run the command  
   `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/update_tty2oled.sh -O /media/fat/Scripts/update_tty2oled.sh`  
   from the  MiSTer's command line (F9) or from an ssh session to download the Main tty2oled update Script to the MiSTer's Script Folder.  
-  
+    
 2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an ssh session using the command `/media/fat/Scripts/update_tty2oled.sh`.  
   
-3. Run the Updater from time to time to check for new pictures and maybe Script Updates  
+3. After the content was downloaded set your INI Options (see below) in `/media/fat/Scripts/tty2oled.ini`  
+  and maybe run the installer again if you like Pictures to be downloaded.
   
-4. All needed files and pictures are downloaded to the right places and the correct permissions are set.  
+4. Run the Updater from time to time to check for new pictures and maybe Script Updates  
+  
+5. All needed files and pictures are downloaded to the right places and the correct permissions are set.  
+  
+6. Setup your ESP  
+  See https://github.com/venice1200/MiSTer_tty2oled/wiki/Arduino-Settings for some details.
  
 ## INI File
 The new Version (2021-04-15) of the Installer/Updater use the new INI file `/media/fat/Scripts/tty2oled.ini`.  
@@ -32,6 +38,9 @@ The file contains variables and options. Mainly for the different scripts to use
 * Option `USBMODE`  
   Set to `yes` for USB Version (Pictures are downloaded automatically to the MiSTer)  
   Set to `no` for other Versions (SD/Standard, Pictures have to be organized by yourself)  **<= default**  
+  
+* Option `CONTRAST` **Will ne Released soon**  
+  Set your Display's Contrast Value from "0..255" for USB and SD Version (200 is actually Sketch default)
   
 ## Problems  
 If you run into Problems try to re-install from scratch.  
