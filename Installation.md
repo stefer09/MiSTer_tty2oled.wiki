@@ -19,7 +19,7 @@
 5. All needed files and pictures are downloaded to the right places and the correct permissions are set.  
   
 6. Setup your ESP  
-  See https://github.com/venice1200/MiSTer_tty2oled/wiki/Arduino-Settings for some details.
+  See [[Arduino IDE Settings|Arduino-Settings]] for some details.
  
 ## INI File
 The new Version (2021-04-15) of the Installer/Updater Scripts using the INI File `/media/fat/Scripts/tty2oled.ini`.  
