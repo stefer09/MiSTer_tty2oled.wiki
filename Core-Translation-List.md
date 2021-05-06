@@ -171,58 +171,58 @@ Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Picture
 | dorodon.xbm | Dorodon |
 | dotron.xbm | Discs of Tron |
 | dremshpr.xbm | Dream Shopper |
-| ebases.xbm |  |
-| eggor.xbm |  |
-| foodf.xbm |  |
-| futurespy.xbm |  |
-| galaga3.xbm |  |
-| galagamw.xbm |  |
-| galaxian.xbm |  |
-| gorf.xbm |  |
-| gorkans.xbm |  |
-| Gorodki.xbm |  |
-| horizon.xbm |  |
-| invad2ct.xbm |  |
-| invadpt2.xbm |  |
-| jin.xbm |  |
-| kick.xbm |  |
-| kickman.xbm |  |
-| kidniki.xbm |  |
-| Konek.xbm |  |
-| Kot-Rybolov.xbm |  |
-| kroozr.xbm |  |
-| lagunar.xbm |  |
-| lizwiz.xbm |  |
-| losttomb.xbm |  |
-| lrescue.xbm |  |
-| luctoday.xbm |  |
-| lunarbat.xbm |  |
-| lupin3a.xbm |  |
-| mars.xbm |  |
-| mayday.xbm |  |
-| mimonscr.xbm |  |
-| minefld.xbm |  |
-| mrdo.xbm |  |
-| ninjakun.xbm |  |
-| omegab.xbm |  |
-| pestplce.xbm |  |
-| phoenix.xbm |  |
-| pisces.xbm |  |
-| playball.xbm |  |
-| robby.xbm |  |
-| S.O.S..xbm |  |
-| seawolf.xbm |  |
-| shollow.xbm |  |
-| spacezap.xbm |  |
-| spelunk2.xbm |  |
-| spelunkr.xbm |  |
-| theend.xbm |  |
-| timeplt.xbm |  |
-| todruaga.xbm |  |
-| tp84.xbm |  |
-| Vortex.xbm |  |
-| wow.xbm |  |
-
+| ebases.xbm | Extra Bases |
+| eggor.xbm | Eggor |
+| foodf.xbm | Food Fight |
+| futurespy.xbm | Future Spy |
+| galaga3.xbm | Galaga 3 |
+| galagamw.xbm | Galaga |
+| galaxian.xbm | Galaxian |
+| gorf.xbm | Gorf |
+| gorkans.xbm | Gorkans |
+| Gorodki.xbm | Gorodki |
+| horizon.xbm | Horizon |
+| invad2ct.xbm | Space Invaders II |
+| invadpt2.xbm | Space Invaders Part II |
+| jin.xbm | Jin |
+| kick.xbm | Kick |
+| kickman.xbm | Kick-Man |
+| kidniki.xbm | Kid Niki Radical Ninja |
+| Konek.xbm | Konek Gorbunok |
+| Kot-Rybolov.xbm | Kot-Rybolov |
+| kroozr.xbm | Kozmik Krooze'r |
+| lagunar.xbm | Laguna Racer |
+| lizwiz.xbm | Lizard Wizard |
+| losttomb.xbm | Lost Tomb |
+| lrescue.xbm | Lunar Rescue |
+| luctoday.xbm | Lucky Today |
+| lunarbat.xbm | Lunar Battle |
+| lupin3a.xbm | Lupin III |
+| mars.xbm | Mars |
+| mayday.xbm | Mayday |
+| mimonscr.xbm | Mighty Monkey |
+| minefld.xbm | Minefield |
+| mrdo.xbm | Mr.Do! |
+| ninjakun.xbm | Ninjakun |
+| omegab.xbm | Omega |
+| pestplce.xbm | Pest Place |
+| phoenix.xbm | Phoenix |
+| pisces.xbm | Pisces |
+| playball.xbm | Playball |
+| robby.xbm | The Adventures of Roby Roto! |
+| S.O.S..xbm | S.O.S. |
+| seawolf.xbm | Sea Wolf |
+| shollow.xbm | Satan's Hollow |
+| spacezap.xbm | Space Zap |
+| spelunk2.xbm | Spelunker II |
+| spelunkr.xbm | Spelunker |
+| theend.xbm | The End |
+| timeplt.xbm | Time Pilot |
+| todruaga.xbm | Druaga |
+| tp84.xbm | Time Pilot 84 |
+| Vortex.xbm | Vortex |
+| wow.xbm | Wizard of Wor |
+  
 ### Computer  
 |XBM/CoreName|System|  
 |:---|:---| 
