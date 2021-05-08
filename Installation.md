@@ -12,14 +12,15 @@
   or an ssh session using the command `/media/fat/Scripts/update_tty2oled.sh`.  
   
 3. After the content was downloaded set your INI Options (see below) in `/media/fat/Scripts/tty2oled.ini`  
-  and run the installer again if you like to downloaded the pictures.  
+  and run the installer again if you like to downloaded the Pictures.  
   
-4. Run the Updater from time to time to check for new pictures and maybe Script Updates  
+4. All needed Files and Pictures are downloaded to the right places and the correct permissions are set.  
   
-5. All needed files and pictures are downloaded to the right places and the correct permissions are set.  
-  
-6. Setup your ESP  
+5. Setup your ESP  
   See [[Arduino IDE Settings|Arduino-Settings]] & [[Electrical|Electrical]] for more details.
+
+6. Run the Updater from time to time to check for new Pictures and Script Updates  
+  
  
 ## INI File
 The new Version (2021-04-15) of the Installer/Updater Scripts using the INI File `/media/fat/Scripts/tty2oled.ini`.  
