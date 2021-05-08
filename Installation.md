@@ -7,12 +7,12 @@
 1. At first run the command  
   `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/update_tty2oled.sh -O /media/fat/Scripts/update_tty2oled.sh`  
   from the  MiSTer's command line (F9) or from an ssh session to download the Main tty2oled update Script to the MiSTer's Script Folder.  
-    
+  
 2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an ssh session using the command `/media/fat/Scripts/update_tty2oled.sh`.  
   
 3. After the content was downloaded set your INI Options (see below) in `/media/fat/Scripts/tty2oled.ini`  
-  and run the installer again if you like Pictures to be downloaded.
+  and run the installer again if you like to downloaded the pictures.  
   
 4. Run the Updater from time to time to check for new pictures and maybe Script Updates  
   
