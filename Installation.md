@@ -17,8 +17,9 @@
 4. All needed Files and Pictures are downloaded to the right places and the correct permissions are set.  
   
 5. Setup your ESP  
-  See [[Arduino IDE Settings|Arduino-Settings]] & [[Electrical|Electrical]] for more details.
-
+  See [[Arduino IDE Settings|Arduino-Settings]] & [[Electrical|Electrical]] for more details.  
+  See [[Testing|Testing]] for an "HowTo" test your Display from the Arduino IDE.    
+  
 6. Run the Updater from time to time to check for new Pictures and Script Updates  
   
  
