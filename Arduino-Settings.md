@@ -6,7 +6,7 @@ You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kr
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for u8g2.  
   
 ### Boards  
-Important, uncomment only one Board  
+Important, uncomment only **Your** Board     
 ![Supported ESP32 Boards](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Uncomment_Only_One_Board.png)
   
 ### Arduino IDE Settings for an TTGO-T8 v1.7.1 with 16MB Flash  
