@@ -31,16 +31,16 @@ The File contains variables and options. Mainly for the different scripts to use
   
 INI File User Options:  
 * Option `OVERWRITE`  
-  Set to `yes` old pictures will be overwritten with new ones  
-  Set to `no` old pictures will not be overwritten **<= default**  
+  Set to `yes` and old pictures will be overwritten with new ones  
+  Set to `no` and old pictures will not be overwritten **<= default**  
   
 * Option `USETEXTPICTURE`(INI v1.1)  
   Set to `yes` for downloading Text-Based Pictures  
   Set to `no` for skipping the download of Text-Based Pictures **<= default**  
  
 * Option `USBMODE`  
-  Set to `yes` for USB Version (Pictures are downloaded automatically to the MiSTer)  
-  Set to `no` for other Versions (SD/Standard, Pictures have to be organized by yourself)  **<= default**  
+  Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer)  
+  Set to `no` for all other Versions (SD/Standard, Pictures have to be organized by yourself)  **<= default**  
   
 * Option `CONTRAST` (INI v1.2)  
   Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default: 200**  
