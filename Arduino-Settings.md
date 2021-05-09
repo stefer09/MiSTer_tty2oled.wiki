@@ -1,5 +1,5 @@
 I am using actually (05/2021) the Arduino IDE v1.8.13 with the ESP32 Package v1.0.5/v1.0.6.  
-See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE  
+See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE.  
 
 ### Additional Device Libraries  
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.  
@@ -26,10 +26,11 @@ Uncomment ***#define USE_LOLIN32D***
 Uncomment ***#define USE_NODEMCU***  
 ![ESP8266-NodeMCU v3](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_ESP8266-NodeMCU_v3_Settings.png)  
   
-### SD Card  
-SD Cards can be used in SPI or SD-Bus Mode with the ESP32.  
+### SD Card information  
+Format your SD Card with FAT16 (FAT) or FAT32.
+SD Cards can be used in SPI or SD-Bus Mode with the ESP32 with Arduino & ESP's.  
 The TTGO-T8 supports SPI and the 1-Bit SD-Bus Mode.  
 One weird thing is that you need to run the `SD_MMC.begin("/sdcard", true)` command twice to get it working.  
 The first command reports an error back, the second one is working fine.  
 This issue is reported on some websites and be hopefully fixed in newer Releases of the ESP32 Package.  
-The 4-Bit SD-Bus Mode, which is not supported by the TTGO-T8, doesn't show this weird issue.  
+The 4-Bit SD-Bus Mode, which is not supported by the TTGO-T8's SD Slot, doesn't show this weird issue.  
