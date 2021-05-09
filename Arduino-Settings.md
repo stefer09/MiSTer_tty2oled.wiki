@@ -1,5 +1,5 @@
 I am using actually (05/2021) the Arduino IDE v1.8.13 with the ESP32 Package v1.0.5/v1.0.6.  
-See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) how add ESP32 Support to your Arduino IDE  
+See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE  
 
 ### Additional Device Libraries  
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.  
