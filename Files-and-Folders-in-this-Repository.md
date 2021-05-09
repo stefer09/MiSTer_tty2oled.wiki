@@ -6,7 +6,7 @@
 | S60tty2oled [1] | Starter Script, must be placed in folder `/etc/init.d/` on **MiSTer** |
 | tty2oled [1] | Communication Script, must be placed in folder `/usr/bin/` on **MiSTer** |
 | MiSTer_SSD1322 | [**Deprecated**] The Standard Arduino Project containing the `.ino` and `.h` file(s) |
-| MiSTer_SSD1322_SD | The Arduino Project with SD Support containing the `.ino` and `.h` file(s) |
+| MiSTer_SSD1322_SD | The Arduino Project "SD-Version" containing the `.ino` and `.h` file(s) |
 | MiSTer_SSD1322_USB | The Arduino Project "USB-Version" containing the `.ino` and `.h` file(s) |
 | Pictures | Just Pictures :smiley: |
 | Pictures/BMP | Template-Pictures |
