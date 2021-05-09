@@ -12,8 +12,8 @@
 | Pictures/BMP | Template-Pictures |
 | Pictures/XBM | XBM Logos/Pictures (Foldername changed from XBM_SD) |  
 | Pictures/XBM_Text | XBM Logos/Pictures Text-Based |  
-| PCBs_and_Cases | KiCad & Gerber files for the Adapter PCB's (see subfolders) | 
-| translation_picture_core.md | List to see which Picture is used for which Core |
+| PCBs_and_Cases | KiCad & Gerber files for the PCB's (see subfolders) | 
+| translation_picture_core.md | **File deleted**, but content moved to the Wiki |
   
 **Notes:**  
 [1]  
