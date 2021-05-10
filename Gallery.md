@@ -1,4 +1,8 @@
-dave18's case with an 128x64 Pixel Oled  
+gojira54 uses the TTGO-T8 PCB  
+![gojira54](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/gojira54_small.jpg)  
+  
+  
+dave18's case with an 128x64 Pixel OLED  
 ![dave18](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/dave18_small.jpg)  
   
   
