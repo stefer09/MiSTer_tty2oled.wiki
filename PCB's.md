@@ -1,5 +1,5 @@
 "ojaksch" created some **untested** PCB Board's which can be used to connect your ESP with your OLED in an easy way.  
-You can find the KiCad & Gerber files here: https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases  
+You can grab the KiCad & Gerber files here: https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases  
   
   
 ESP32 TTGO-T8 v1.7.1  
