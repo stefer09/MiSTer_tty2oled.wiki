@@ -11,6 +11,9 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 ***
 
 ### Updates  
+**2021-05-14**  
+▶️ tty2oled got command line parameter foir easy testing  
+  
 **2021-05-06**  
 ▶️ Contrast Update for SD & USB Version  
 ▶️ New Contrast INI Option => INI File Update (v1.2)  
