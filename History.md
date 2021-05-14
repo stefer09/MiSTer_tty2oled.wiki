@@ -12,7 +12,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 
 ### Updates  
 **2021-05-14**  
-▶️ tty2oled got [[Command Line Parameter|Testing#test-with-tty2oled-command-line-parameter]] for easy testing  
+▶️ tty2oled got [[Command Line Parameter|Testing#test-tty2oled-with-command-line-parameter]] for easy testing  
   
 **2021-05-06**  
 ▶️ Contrast Update for SD & USB Version  
