@@ -17,7 +17,7 @@ The following Text-Commands have special functions:
 ![Open Serial Monitor](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/SerialMonitor_Open.png)  
 ![Use Serial Monitor](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/SerialMonitor_1.png)  
   
-### Test with tty2oled Command Line Parameter   
+### Test tty2oled with Command Line Parameter   
 * Parameter 1: /dev/ttyUSBx Device 
 * Parameter 1: SD or USB Mode 
 * Parameter 3: Baudrate  
