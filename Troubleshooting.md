@@ -10,7 +10,7 @@ If you run dmesg on the MiSTer's command line (cli, ssh) you should see output s
 `[    1.119909] cp210x 1-1.1:1.0: cp210x converter detected`  
 `[    1.122272] usb 1-1.1: cp210x converter now attached to ttyUSB0`  
   
-The last line shows the ttyUSBx Interface which is connected to your ESP  
+The last line shows the MiSTer's `ttyUSBx` Interface which is connected to your ESP  
 The **CP2104 USB to UART Bridge** is the USB-Serial Chip on the ESP (TTGO-T8 here).  
-Other **UART Bridge** possibilities depending on your Hardware are **FTDI** or **CH340**.
+Other **UART Bridge** possibilities, depending on your Hardware, are **FTDI** or **CH340**.
 Important: The **CH340** is currently (05/2021) not supported by the MISTer.
