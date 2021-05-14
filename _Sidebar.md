@@ -6,7 +6,7 @@
 🔧 [[Realizing|Realizing]] / [[How does it work|How-does-it-work]]  
 🔌 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Tested Hardware|Tested-Hardware]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
-🔨 [[Testing|Testing]]  
+🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
 🖼️ [[Gallery|Gallery]]  
 📂 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]    
 🔗 [[Credits and Links|Credits-and-Links]]
