@@ -1,3 +1,5 @@
+  
+  
 ### ttyUSBx Serial Port  
 
 If you run dmesg on the MiSTer's command line (cli, ssh) you should see output similar to the below:
