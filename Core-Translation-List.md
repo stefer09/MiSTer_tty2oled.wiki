@@ -131,7 +131,7 @@
 | zaxxon.xbm | Zaxxon |
 | zigzagb.xbm | ZigZag |
   
-[[Top|Core-Translation-List#lists]]
+[[Top|Core-Translation-List#lists]]  
 ### Arcades (Text-Based)  
 |XBM/CoreName|System|  
 |:---|:---|  
@@ -229,6 +229,7 @@
 | Vortex.xbm | Vortex |
 | wow.xbm | Wizard of Wor |
   
+[[Top|Core-Translation-List#lists]]  
 ### Computer  
 |XBM/CoreName|System|  
 |:---|:---| 
@@ -257,7 +258,8 @@
 | X68000.xbm | Sharp X68000 |
 | ZX81.xbm | Sinclair ZX 80/81 |
 | ZXNext.xbm | Sinclair ZX Spektrum Next |
-
+  
+[[Top|Core-Translation-List#lists]]  
 ### Consoles  
 |XBM/CoreName|System|  
 |:---|:---| 
@@ -282,7 +284,8 @@
 | TGFX16.xbm | TurboGrafx 16 / PC Engine |
 | VECTREX.xbm | Vectrex |
 | VIDEOPAC.xbm | Magnavox Odyssey2/Videopac G700 (Alternative) |
-
+  
+[[Top|Core-Translation-List#lists]]  
 ### Others  
 |XBM/CoreName|System|  
 |:---|:---| 
