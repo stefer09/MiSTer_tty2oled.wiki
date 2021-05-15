@@ -1,6 +1,6 @@
 Content:
-* [[Troubleshooting#ttyusbx-serial-port|Troubleshooting#ttyusbx-serial-port]]
-* [[Troubleshooting#oled-solder-points|Troubleshooting#oled-solder-points]]  
+* [[ttyUSBx Serial Port|Troubleshooting#ttyusbx-serial-port]]
+* [[OLED Pin 1 GND|Troubleshooting#oled-solder-points]]  
   
 ### ttyUSBx Serial Port  
 
