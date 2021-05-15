@@ -22,5 +22,5 @@ Other **UART Bridge** possibilities, depending on your Hardware, are **FTDI232**
 ❗**NOTE**❗ The **CH340** is currently (05/2021) not supported by the MISTer.  
   
 ### OLED Solder Points  
-Make sure you solder OLED Pin 1 with GND 😉  
+Make sure you solder OLED Pin 1 😉 to GND
   
