@@ -15,4 +15,8 @@ the last line shows the MiSTer's `ttyUSBx` Interface which is connected to your 
   
 The **CP2104 USB to UART Bridge** is the USB-Serial Chip on the ESP (TTGO-T8 here).  
 Other **UART Bridge** possibilities, depending on your Hardware, are **FTDI232** or **CH340**.  
-❗**NOTE**❗ The **CH340** is currently (05/2021) not supported by the MISTer.
+❗**NOTE**❗ The **CH340** is currently (05/2021) not supported by the MISTer.  
+  
+### OLED Solder Points  
+Make sure you solder OLED Pin 1 with GND 😉  
+  
