@@ -131,6 +131,7 @@
 | zaxxon.xbm | Zaxxon |
 | zigzagb.xbm | ZigZag |
   
+[[Top|Core-Translation-List#lists]]
 ### Arcades (Text-Based)  
 |XBM/CoreName|System|  
 |:---|:---|  
