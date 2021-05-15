@@ -1,4 +1,9 @@
-Lists: [[Arcades|Core-Translation-List#arcades]] - [[Arcades (Text Based Pictures)|Core-Translation-List#arcades-text-based]] - [[Computer|Core-Translation-List#computer]] - [[Consoles|Core-Translation-List#consoles]] - [[Others|Core-Translation-List#others]]  
+Lists
+* [[Arcades|Core-Translation-List#arcades]] 
+* [[Arcades (Text Based Pictures)|Core-Translation-List#arcades-text-based]] 
+* [[Computer|Core-Translation-List#computer]] 
+* [[Consoles|Core-Translation-List#consoles]] 
+* [[Others|Core-Translation-List#others]]  
 
 ### Arcades  
 |XBM/CoreName|System|  
