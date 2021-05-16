@@ -1,8 +1,9 @@
 **An ESPxx is using up to ~200mA of current, the SSD1322 up to ~150mA. This all depends on the quality of used boards, workload, shown pixels and so on.**
 **Please keep this in mind when connecting all this stuff to MiSTer's USB port, especially when using passive USB hubs in connection with other devices, like keyboards, mices, joysticks ... A single _originating_ USB port delivers a current of 500mA maximum.**
   
-Most of the SSD1322 Display can handle more Communication Interfaces (3SPI/4SPI/80xx/68xx).  
+Most of the SSD1322 Displays can handle more Communication Interfaces (3SPI/4SPI/80xx/68xx).  
 Make sure your Display supports the 4-SPI Mode or can be modified for this.  
+Normally you just need to re-solder some 0 Ohm resitors (see R5/R6 below).     
   
 Connection Scheme between ESP and OLED  
   
