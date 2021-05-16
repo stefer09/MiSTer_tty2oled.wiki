@@ -1,9 +1,11 @@
 I am using actually (05/2021) the Arduino IDE v1.8.13 with the ESP32 Package v1.0.5/v1.0.6.  
 See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE.  
 
-### Additional Device Libraries  
+### U8g2 Display Library  
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.  
-Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for u8g2.  
+Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for U8g2.  
+**Important**, you need to Uncomment **// Enable U8G2_16BIT** in `u8g2.h` to enable 16 Bit calculations.  
+See [16-Bit-Mode](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#16-bit-mode) for more details.  
   
 ### Choose your Board in the Arduino Sketch  
 **!! Important !!**  
