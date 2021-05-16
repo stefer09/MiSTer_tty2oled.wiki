@@ -29,7 +29,7 @@ Uncomment ***#define USE_NODEMCU***
 ![ESP8266-NodeMCU v3](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_ESP8266-NodeMCU_v3_Settings.png)  
   
 ### SD Card information  
-Format your SD Card with FAT16 (FAT) or FAT32.
+Format your SD Card with FAT16 (FAT) or FAT32.  
 SD Cards can be used in SPI or SD-Bus Mode with the ESP32 with Arduino & ESP's.  
 The TTGO-T8 supports SPI and the 1-Bit SD-Bus Mode.  
 One weird thing is that you need to run the `SD_MMC.begin("/sdcard", true)` command twice to get it working.  
