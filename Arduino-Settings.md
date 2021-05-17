@@ -4,8 +4,9 @@ See here [Installation instructions using Arduino IDE Boards Manager](https://gi
 ### U8g2 Display Library  
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.  
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for U8g2.  
-**Important:** As we use an Display with a Pixel width of 256 we need to uncomment `// Enable U8G2_16BIT` in `u8g2.h`.  
-See [16-Bit-Mode](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#16-bit-mode) for more details.  
+~~**Important:** As we use an Display with a Pixel width of 256 we need to uncomment `// Enable U8G2_16BIT` in `u8g2.h`.  
+See [16-Bit-Mode](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#16-bit-mode) for more details.~~  
+It looks like the 16-Bit-Mode is automatically enabled if you use an ESP Device. No need to enable it manually.  
   
 ### Choose your Board in the Arduino Sketch  
 **!! Important !!**  
