@@ -2,12 +2,13 @@
   
 If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].   
   
-### Some Infos:  
-Used OS: Windows 10 20H2   
+### Some Infos/Conventions:  
 Sketch = Arduino Code/Programm  
+Used OS: Windows 10 20H2   
+Project Base folder: `C:\Users\testuser\Desktop`  
   
 ### On Windows  
-Create Project Directories. I have chosen `C:\Users\testuser\Desktop` as base folder.  
+Create Project Directories.    
 Project Base folder: `C:\Users\testuser\Desktop\tty2oled`  
 Project Sketch folder: `C:\Users\testuser\Desktop\tty2oled\sketch`  
 Project Sketch Library folder: `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`  
