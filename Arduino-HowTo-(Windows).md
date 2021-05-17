@@ -94,7 +94,7 @@ Choose the one you like, here **"MiSTer_SSD1322_USB"**.
   
 ![Sketch Opened](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_06_sketch_02_opened.png)  
   
-Go to Line **87** (currently) and uncomment the **"USE_xxx"** for your Board by removing the **"//"** in front of, here "USE_TTGOT8".  
+Go to Line **87** (currently) and uncomment the **"USE_xxx"** for your Board by removing the leading **"//"**, here **"USE_TTGOT8"**.  
 Make sure **ONLY ONE "USE_xxx" is uncommented**.  
   
 ![Uncomment Board](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_07_sketch_01_uncomment_board.png)  
