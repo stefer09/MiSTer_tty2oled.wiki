@@ -47,7 +47,7 @@ Open Arduino-IDE Menu **"Tools -> Board -> Boards Manager..."**.
 ![Board Menu](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_03_board_01_menu.png)  
   
 Type **"ESP32"** into the search field and after a while you should see the package to install.  
-Choose latest Version (1.0.6 in May 2021) and click **"Install"**.  
+Choose latest Version (1.0.6 in 05/2021) and click **"Install"**.  
   
 ![Board ESP32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_03_board_02_ESP32.png)  
   
@@ -60,7 +60,7 @@ Open Arduino-IDE Menu **"Sketch -> Include Library -> Manage Libraries..."**.
 ![Lib Menu](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_04_library_01_menu.png)  
   
 Type **"U8g2"** into the search field and after a while you should see the Library to install.  
-Choose latest Version (Version 2.28.10 in May 2021) and click **"Install"**.  
+Choose latest Version (Version 2.28.10 in 05/2021) and click **"Install"**.  
   
 ![Lib U8g2](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_04_library_02_u8g2.png)  
   
@@ -68,34 +68,61 @@ Wait until it's finished and **"Close"** the Window.
 The Library is installed into `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.  
   
 ### Download tty2oled Code
-Download tty2oled Github content from  
-`https://github.com/venice1200/MiSTer_tty2oled/archive/refs/heads/main.zip`  
+Download tty2oled Github content from `https://github.com/venice1200/MiSTer_tty2oled/archive/refs/heads/main.zip`.  
 Open the ZIP, open the Root Folder **"MiSTer_tty2oled-main"** and  
 extract the Sketch folder you like to `C:\Users\testuser\Desktop\tty2oled\sketch`.  
+  
+![Extract Sketch](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_05_sketch_01_extract.png)  
   
 Start or Restart Arduino again.  
 
 ### Uncomment Board settings in Sketch
 Open Arduino-IDE Menu **"File -> Sketchbook"**, you should see the extracted Sketches in the Menu.  
+  
+![Open Sketch](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_06_sketch_01_open.png)  
+  
 Choose the one you like to use, here **"MiSTer_SSD1322_USB"**.  
-Go to Line **87** and uncomment one **"USE_xxx"** for your Board by removing the **"//"** in front of, here "USE_TTGOT8".  
+  
+![Sketch Opened](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_06_sketch_02_opened.png)  
+  
+Go to Line **87** (currently) and uncomment one **"USE_xxx"** for your Board by removing the **"//"** in front of, here "USE_TTGOT8".  
 Make sure **ONLY ONE "USE_xxx" is uncommented**.  
+  
+![Uncomment Board](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_07_sketch_01_uncomment_board.png)  
+  
 This setting is for the correct SPI Display connection settings.  
 
 ### Choose Target Board in Arduino  
-Open Arduino-IDE Menu **"Tools -> Board -> ESP32** and chosse **ESP32 Dev Module"** if you use an **TTGO T8**.  
+Open Arduino-IDE Menu **"Tools -> Board -> ESP32** and choose **ESP32 Dev Module"** if you use an **TTGO T8**.  
+  
+![Choose ESP](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_01_choose_ESP.png)  
+  
 Choose another Entry from the List if you use a different Device.   
 At the bottom of the Arduino Window you should see which device was selected.  
-Open Arduino-IDE Menu **"Tools"** and double check the Device and the Devices **"Capabilities"**.  
-My TTGO-T8 has 16MB Flash so I change "Flash Size" from 4MB to 16MB.  
   
-As I use for this HowTo an Lolin32 ESP32 I switched to "Wemos Lolin 32".  
+![ESP Selected](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_02_selected_ESP.png)  
+  
+Open Arduino-IDE Menu **"Tools"** and double check the Device and the Devices **"Capabilities"**.  
+**My** TTGO-T8 has 16MB Flash so I change "Flash Size" from 4MB to 16MB.  
+  
+![ESP check](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_02_check_ESP.png)  
+  
+As I use an Lolin32 ESP32 for this HowTo I switched to "Wemos Lolin 32".  
 
 ### Verfify Sketch  
 Click on **"Verify"**.  
+  
+![Verify](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_01_verify.png)  
+  
 You should see "Compiling Sketch" with a lot output...  
+  
+![Compiling](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_02_compiling.png)  
+  
 If you see "Done compiling" you are ready for the Upload.  
-If there are errors double check the HowTo.  
+  
+![Compiled](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_03_compiled.png)  
+  
+**If there are Errors double check the HowTo.**  
   
 ### Upload
 Now you can connect your ESP.  
