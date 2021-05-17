@@ -27,5 +27,4 @@ See [[Electrical-Connection|Electrical#connection-scheme-ttgo-t8-and-ssd1322-ole
   
 ### 4SPI  
 Make sure your Display supports the 4-SPI Mode.  
-See[[Electrical-4SPI|Electrical#4spi]].
-  
+See [[Electrical-4SPI|Electrical#4spi]].  
