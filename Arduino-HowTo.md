@@ -84,18 +84,18 @@ If there are errors double check the HowTo.
 ### Upload
 Now you can connect your ESP.  
 Your Windows Device Manager should show an COM Device called "Silicon Labs CP210x USB to UART Bridge"  
-with the COM Port No. in Brackets, here COM15.  
-If the ESP is not identified go to `https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers` .  
+with the COM Port No. in Brackets, here **COM15**.  
+If the ESP is not correctly identified go to `https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers`.  
 Under **"Downloads"** download the **CP210x Universal Windows Driver (v10.1.10)** ZIP file.  
 Direct Link: `https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip`.  
 Install the drivers for the Device (not explained here).  
   
-Open Arduino-IDE Menu **"Tools -> Port"** and select the Device's serial Port, here COM15.  
+Open Arduino-IDE Menu **"Tools -> Port"** and select the Device's serial Port, here **COM15**.  
 The selected Port should be shown now the bottom of the Arduino Window.  
   
-Click on "Upload"  
-You should see "Compiling Sketch" with a lot output...  
-After "Compiling..." you should the "Uploading..." and hopefully "Done uploading".  
+Click on **"Upload"**  
+You should see **"Compiling Sketch"** with a lot output...  
+After **"Compiling..."** you should the **"Uploading..."** and hopefully **"Done uploading"**.  
   
-If your Display shows "MiSTer FPGA by Sorgelig" with an SD or USB Icon in the right/upper corner   
-you can open the Serial Monitor and test your Display.
+If your Display shows **"MiSTer FPGA by Sorgelig"** with an **SD** or **USB** Icon in the right/upper corner   
+you can open the Serial Monitor and test your Display.  
