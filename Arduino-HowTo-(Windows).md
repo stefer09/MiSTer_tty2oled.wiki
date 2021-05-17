@@ -137,7 +137,7 @@ with the COM Port No. in Brackets, here **(COM15)**.
 
 ❗ If the ESP is not correctly identified go to `https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers`.  
 Under **"Downloads"** download the **CP210x Universal Windows Driver (v10.1.10)** ZIP file.  
-Direct Link: `https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip`.  
+Direct Link: https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip .  
   
 ![Download Driver](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_10_windows_02_driver.png)  
   
