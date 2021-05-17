@@ -177,6 +177,4 @@ You can open now the [[Serial Monitor and test|Testing]] your Display.
   
 ![Serial Monitor Button](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_13_sketch_01_serial-monitor.png)  
   
-  
-  
-❗ If you Display shows nothing check the connection and check [[Electrical|Electrical]] as well ❗ 
+❗ If your Display shows nothing, check all the cables and check [[Electrical|Electrical]] as well for 4SPI ❗ 
