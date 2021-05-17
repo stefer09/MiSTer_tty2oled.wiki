@@ -2,15 +2,15 @@
   
 If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].  
   
-The HowTo should be used, slightly modified, for Linux as well (I think).  
+I think the HowTo can be used, slightly modified, for Linux as well.  
   
 ### Some Infos/Conventions:  
 Sketch = Arduino Code/Programm  
 Used OS: Windows 10 20H2   
-Users Desktop folder: `C:\Users\testuser\Desktop`  
+User's Desktop folder: `C:\Users\testuser\Desktop`  
   
 ### On Windows  
-Create Project Directories.    
+Create the Project Directories.    
 Project Base folder: `C:\Users\testuser\Desktop\tty2oled`  
 Project Sketch folder: `C:\Users\testuser\Desktop\tty2oled\sketch`  
 Project Sketch Library folder: `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`  
@@ -27,9 +27,9 @@ Unzip all including **arduino-1.8.15** to Project Base folder `C:\Users\testuser
 ### Start Arduino  
 Start **"arduino.exe"** from `C:\Users\testuser\Desktop\tty2oled\arduino-1.8.15`  
   
-Aknowledge Windows Firewall Request if appears.  
+Acknowledge the Windows Firewall Request if it appears.  
   
-### Arduino Preferences  
+### Set the Arduino Preferences  
 Open Arduino-IDE Menu **"File->Preferences"**  
 The default Sketchbook Folder is `C:\Users\testuser\Documents\Arduino` for my **"testuser"**.  
 Change it to the Project Sketch folder `C:\Users\testuser\Desktop\tty2oled\sketch`.  
@@ -44,7 +44,7 @@ Click **"OK"**.
   
 ![Preferences](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_02_preferences.png)  
   
-Just to be safe, Restart Arduino once and check the settings again.  
+Just to be safe, Restart Arduino and check the settings again.  
   
 ### Adding Board and Library  
 Adding the **ESP32** Board to Arduino  
@@ -57,9 +57,9 @@ Choose latest Version (1.0.6 in 05/2021) and click **"Install"**.
   
 ![Board ESP32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_03_board_02_ESP32.png)  
   
-Wait until it's finished and **"Close"** the Window.  
+Wait until the board installation is finished and **"Close"** the Window.  
 The **"Board-Package"** is installed into `C:\Users\testuser\AppData\Local\Arduino15`.  
-❗ If the Board is not listed check the **"Arduino Prefernces"**.  
+❗ If the Board is not listed check the **"Arduino Preferences"**.  
   
 Adding the **U8g2** Library to Arduino  
 Open Arduino-IDE Menu **"Sketch -> Include Library -> Manage Libraries..."**.  
@@ -67,17 +67,19 @@ Open Arduino-IDE Menu **"Sketch -> Include Library -> Manage Libraries..."**.
 ![Lib Menu](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_04_library_01_menu.png)  
   
 Type **"U8g2"** into the search field and after a while you should see the Library to install.  
+Maybe you need to scroll down a bit.  
 Choose latest Version (Version 2.28.10 in 05/2021) and click **"Install"**.  
   
 ![Lib U8g2](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_04_library_02_u8g2.png)  
   
-Wait until it's finished and **"Close"** the Window.  
+Wait until the library installation is finished and **"Close"** the Window.  
 The Library is installed into `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.  
   
 ### Download tty2oled Code
-Download tty2oled Github content from `https://github.com/venice1200/MiSTer_tty2oled/archive/refs/heads/main.zip`.  
-Open the ZIP, open the Root Folder **"MiSTer_tty2oled-main"** and  
-extract the Sketch folder you like to `C:\Users\testuser\Desktop\tty2oled\sketch`.  
+Download the **tty2oled** content from Github here 😉  
+Direct Link: https://github.com/venice1200/MiSTer_tty2oled/archive/refs/heads/main.zip .  
+Open the ZIP and the Folder **"MiSTer_tty2oled-main"** within the ZIP.
+Extract your preferred Sketch folder to `C:\Users\testuser\Desktop\tty2oled\sketch`.  
   
 ![Extract Sketch](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_05_sketch_01_extract.png)  
   
@@ -88,18 +90,18 @@ Open Arduino-IDE Menu **"File -> Sketchbook"**, you should see the extracted Ske
   
 ![Open Sketch](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_06_sketch_01_open.png)  
   
-Choose the one you like to use, here **"MiSTer_SSD1322_USB"**.  
+Choose the one you like, here **"MiSTer_SSD1322_USB"**.  
   
 ![Sketch Opened](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_06_sketch_02_opened.png)  
   
-Go to Line **87** (currently) and uncomment one **"USE_xxx"** for your Board by removing the **"//"** in front of, here "USE_TTGOT8".  
+Go to Line **87** (currently) and uncomment the **"USE_xxx"** for your Board by removing the **"//"** in front of, here "USE_TTGOT8".  
 Make sure **ONLY ONE "USE_xxx" is uncommented**.  
   
 ![Uncomment Board](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_07_sketch_01_uncomment_board.png)  
   
-This setting is for the correct SPI Display connection settings.  
+This setting is for the correct SPI Display connection setup.  
 
-### Choose Target Board in Arduino  
+### Choose Target Device/Board in Arduino  
 Open Arduino-IDE Menu **"Tools -> Board -> ESP32** and choose **ESP32 Dev Module"** if you use an **TTGO T8**.  
   
 ![Choose ESP](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_01_choose_ESP.png)  
@@ -109,8 +111,8 @@ Choose another Entry from the List if you use a different Device.
   
 ![ESP Selected](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_02_selected_ESP.png)  
   
-Open Arduino-IDE Menu **"Tools"** and double check the Device and the Devices **"Capabilities"**.  
-**My** TTGO-T8 has 16MB Flash so I change "Flash Size" from 4MB to 16MB.  
+Open Arduino-IDE Menu **"Tools"** and double check the Device and the Device **"Capabilities"**.  
+Example: **My** TTGO-T8 has 16MB Flash so I change "Flash Size" from 4MB to 16MB.  
   
 ![ESP check](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_02_check_ESP.png)  
   
@@ -121,7 +123,7 @@ Click on **"Verify"**.
   
 ![Verify](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_01_verify.png)  
   
-You should see **"Compiling Sketch"** with a lot output...  
+You should see **"Compiling Sketch"** and a lot output below.  
   
 ![Compiling](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_02_compiling.png)  
   
@@ -129,11 +131,11 @@ If you see **"Done compiling"** you are ready for the Upload.
   
 ![Compiled](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_03_compiled.png)  
   
-❗ **If there are Errors double check the HowTo.**  
+❗ **If there are Errors double check the HowTo** ❗  
   
-### Upload
-Now you can connect your ESP.  
-Your Windows Device Manager should show an COM Device called **"Silicon Labs CP210x USB to UART Bridge"**  
+### Upload Sketch  
+If **Verify** was successful you can connect your ESP.  
+After the ESP is connected your Windows Device Manager should show an COM Device named **"Silicon Labs CP210x USB to UART Bridge"**  
 with the COM Port No. in Brackets, here **(COM15)**.  
   
 ![Windows Device](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_10_windows_01_device.png)  
@@ -160,7 +162,7 @@ Click on **"Upload"**
 ![Upload Button](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_12_sketch_01_upload.png)  
   
 You should see **"Compiling Sketch"** with a lot output...  
-After **"Compiling..."** you should the **"Uploading..."**  
+After **"Compiling..."** you should see **"Uploading..."**,  
   
 ![Uploading Sketch](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_12_sketch_02_uploading.png)  
   
