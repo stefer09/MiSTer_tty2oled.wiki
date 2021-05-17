@@ -118,7 +118,7 @@ Example: **My** TTGO-T8 has 16MB Flash so I change "Flash Size" from 4MB to 16MB
   
 ℹ️ As I use an Lolin32 ESP32 for this HowTo I switched to "Wemos Lolin 32".  
 
-### Verfify Sketch  
+### Verify Sketch  
 Click on **"Verify"**.  
   
 ![Verify](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_01_verify.png)  
