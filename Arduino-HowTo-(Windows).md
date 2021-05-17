@@ -2,14 +2,15 @@
   
 If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].   
   
-### Conventions:  
-Sketch = Arduino Code/Programm  
+### Some Infos:  
+Used OS: Windows 10 20H2  
+Sketch: Arduino Code/Programm  
   
 ### On Windows  
 Create Project Directories. I have chosen `C:\Users\testuser\Desktop` as base folder.  
-`C:\Users\testuser\Desktop\tty2oled`  
-`C:\Users\testuser\Desktop\tty2oled\sketch`  
-`C:\Users\testuser\Desktop\tty2oled\sketch\libraries`  
+Project Base folder: `C:\Users\testuser\Desktop\tty2oled`  
+Project Sketch folder: `C:\Users\testuser\Desktop\tty2oled\sketch`  
+Project Sketch Library folder: `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`  
   
 Download the Arduino IDE from https://www.arduino.cc/en/software.  
 Actual is **v1.8.15** (05/2021). I chose the ZIP format.  
@@ -27,8 +28,8 @@ Aknowledge Windows Firewall Request if appears.
   
 ### Arduino Preferences  
 Open Arduino-IDE Menu **"File->Preferences"**  
-The default Sketchbook Folder is `C:\Users\testuser\Documents\Arduino`.  
-Replace it with `C:\Users\testuser\Desktop\tty2oled\sketch`.  
+The default Sketchbook Folder should be `C:\Users\testuser\Documents\Arduino`.  
+Replace it with the Project Sketch folder `C:\Users\testuser\Desktop\tty2oled\sketch`.  
   
 Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`  
 to **"Additional Boards Manager URL's"**  
