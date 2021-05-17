@@ -2,7 +2,7 @@
   
 If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].  
   
-The HowTo should be used slightly modified for Linux as well (I think).  
+The HowTo should be used, slightly modified, for Linux as well (I think).  
   
 ### Some Infos/Conventions:  
 Sketch = Arduino Code/Programm  
