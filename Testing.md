@@ -1,3 +1,14 @@
+### Using tty2oled with Command Line Parameter   
+* Parameter 1: **/dev/ttyUSBx** Device 
+* Parameter 2: **SD** or **USB** Mode 
+* Parameter 3: Baudrate (Standard 115200)  
+    
+Examples: 
+* /usr/bin/tty2oled /dev/ttyUSB1 
+* /usr/bin/tty2oled /dev/ttyUSB0 SD 
+* /usr/bin/tty2oled /dev/ttyUSB2 USB 921600  
+  
+  
 ### Test Display with Arduino' Serial Console
 You can easily test your Display by sending text from the Arduino's Serial console to the connected Display.  
 Set the Console to ~~9600~~ ~~57600~~ 115200 baud with LineFeed (Newline) `\n` activated.  
@@ -16,14 +27,3 @@ The following Text-Commands have special functions:
   
 ![Open Serial Monitor](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/SerialMonitor_Open.png)  
 ![Use Serial Monitor](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/SerialMonitor_1.png)  
-  
-  
-### Using tty2oled with Command Line Parameter   
-* Parameter 1: **/dev/ttyUSBx** Device 
-* Parameter 2: **SD** or **USB** Mode 
-* Parameter 3: Baudrate (Standard 115200)  
-  
-Examples: 
-* /usr/bin/tty2oled /dev/ttyUSB1 
-* /usr/bin/tty2oled /dev/ttyUSB0 SD 
-* /usr/bin/tty2oled /dev/ttyUSB2 USB 921600
