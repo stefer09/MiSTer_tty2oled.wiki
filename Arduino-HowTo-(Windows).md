@@ -56,7 +56,7 @@ Choose latest Version (1.0.6 in 05/2021) and click **"Install"**.
   
 Wait until it's finished and **"Close"** the Window.  
 The **"Board-Package"** is installed into `C:\Users\testuser\AppData\Local\Arduino15`.  
-If the Board is not listed check the **"Arduino Prefernces"**.  
+❗ If the Board is not listed check the **"Arduino Prefernces"**.  
   
 Adding the **U8g2** Library to Arduino  
 Open Arduino-IDE Menu **"Sketch -> Include Library -> Manage Libraries..."**.  
@@ -102,7 +102,7 @@ Open Arduino-IDE Menu **"Tools -> Board -> ESP32** and choose **ESP32 Dev Module
 ![Choose ESP](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_01_choose_ESP.png)  
   
 Choose another Entry from the List if you use a different Device.   
-At the bottom of the Arduino Window you should see which device was selected.  
+ℹ️ At the bottom of the Arduino Window you should see which device was selected.  
   
 ![ESP Selected](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_02_selected_ESP.png)  
   
@@ -111,31 +111,31 @@ Open Arduino-IDE Menu **"Tools"** and double check the Device and the Devices **
   
 ![ESP check](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_08_sketch_02_check_ESP.png)  
   
-As I use an Lolin32 ESP32 for this HowTo I switched to "Wemos Lolin 32".  
+ℹ️ As I use an Lolin32 ESP32 for this HowTo I switched to "Wemos Lolin 32".  
 
 ### Verfify Sketch  
 Click on **"Verify"**.  
   
 ![Verify](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_01_verify.png)  
   
-You should see "Compiling Sketch" with a lot output...  
+You should see **"Compiling Sketch"** with a lot output...  
   
 ![Compiling](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_02_compiling.png)  
   
-If you see "Done compiling" you are ready for the Upload.  
+If you see **"Done compiling"** you are ready for the Upload.  
   
 ![Compiled](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_09_sketch_03_compiled.png)  
   
-**If there are Errors double check the HowTo.**  
+❗ **If there are Errors double check the HowTo.**  
   
 ### Upload
 Now you can connect your ESP.  
-Your Windows Device Manager should show an COM Device called "Silicon Labs CP210x USB to UART Bridge"  
-with the COM Port No. in Brackets, here **COM15**.  
+Your Windows Device Manager should show an COM Device called **"Silicon Labs CP210x USB to UART Bridge"**  
+with the COM Port No. in Brackets, here **(COM15)**.  
   
 ![Windows Device](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_10_windows_01_device.png)  
 
-If the ESP is not correctly identified go to `https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers`.  
+❗ If the ESP is not correctly identified go to `https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers`.  
 Under **"Downloads"** download the **CP210x Universal Windows Driver (v10.1.10)** ZIP file.  
 Direct Link: `https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip`.  
   
@@ -147,7 +147,7 @@ Open Arduino-IDE Menu **"Tools -> Port"** and select the Device's serial Port, h
   
 ![Arduino Port](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_11_sketch_01_port.png)  
   
-The selected Port should be shown now at the bottom of the Arduino Window.  
+ℹ️ The selected Port should be shown now at the bottom of the Arduino Window.  
   
 ![Arduino Port selected](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_11_sketch_02_port_selected.png)  
   
