@@ -5,6 +5,7 @@
 ⌚ [[History (Updates & Notes)|History]]  
 🔧 [[Realizing|Realizing]] / [[How does it work|How-does-it-work]]  
 🔌 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Tested Hardware|Tested-Hardware]]  
+📝 [[Arduino Windows HowTo|Arduino HowTo (Windows)]]
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
 🖼️ [[Gallery|Gallery]]  
