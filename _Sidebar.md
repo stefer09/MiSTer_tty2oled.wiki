@@ -1,11 +1,11 @@
 👾 ![tty2oled logo](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_logo_60x23_blue_black.png?raw=true) 👾  
   
 🏚️ [[>>Start here<<|Home]]  
-💥 [[ !NEW! Installation & Update Script|Installation]] 💥  
+💥 [[Installation & Update Script|Installation]] 💥  
 ⌚ [[History (Updates & Notes)|History]]  
 🔧 [[Realizing|Realizing]] / [[How does it work|How-does-it-work]]  
 🔌 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Tested Hardware|Tested-Hardware]]  
-✏️ [[Arduino Windows HowTo|Arduino HowTo (Windows)]]  
+✏️ [[ !NEW! Arduino Windows HowTo|Arduino HowTo (Windows)]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
 🖼️ [[Gallery|Gallery]]  
