@@ -171,7 +171,11 @@ and hopefully **"Done uploading"**.
 ![Sketch uploaded](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_12_sketch_03_uploaded.png)  
   
   
-If your Display shows **"MiSTer FPGA by Sorgelig"** with an **SD** or **USB** Icon in the right/upper corner   
-you can open the [[Serial Monitor and test|Testing]] your Display.  
+If your Display shows **"MiSTer FPGA by Sorgelig"** with an **SD** or **USB** Icon in the right/upper corner **Congratulations**.  
+You can open now the [[Serial Monitor and test|Testing]] your Display.  
+  
   
 ![Serial Monitor Button](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_13_sketch_01_serial-monitor.png)  
+  
+  
+❗ If you Display shows nothing check the connection and check [[Electrical|Electrical]] as well
