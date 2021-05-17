@@ -34,7 +34,7 @@ Replace it with the Project Sketch folder `C:\Users\testuser\Desktop\tty2oled\sk
 Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`  
 to **"Additional Boards Manager URL's"**  
   
-Enable on **"Show verbose output during:"* the options **"compilation"** and **"upload"**.  
+Enable at "Show verbose output during:" the options **"compilation"** and **"upload"**.  
 Enable **"Display Line Numbers"**  
   
 Click **"OK"**.  
