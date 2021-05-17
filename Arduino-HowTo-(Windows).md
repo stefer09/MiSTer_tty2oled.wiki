@@ -1,8 +1,8 @@
-# HowTo Build the Arduino Program under Windows  
+# HowTo Build the tty2oled Arduino Program under Windows  
   
 If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].  
   
-I think the HowTo can be used, slightly modified, for Linux as well.  
+I think the HowTo can be used, slightly adjusted, for Linux as well.  
   
 ### Some Infos/Conventions:  
 Sketch = Arduino Code/Programm  
