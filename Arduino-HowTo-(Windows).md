@@ -5,7 +5,7 @@ If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Se
 ### Some Infos/Conventions:  
 Sketch = Arduino Code/Programm  
 Used OS: Windows 10 20H2   
-Project Base folder: `C:\Users\testuser\Desktop`  
+Users Desktop folder: `C:\Users\testuser\Desktop`  
   
 ### On Windows  
 Create Project Directories.    
