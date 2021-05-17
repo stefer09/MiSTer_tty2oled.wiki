@@ -3,7 +3,7 @@
   
 Most of the SSD1322 Displays can handle more Communication Interfaces (3SPI/4SPI/80xx/68xx).  
 Make sure your Display supports the 4-SPI Mode or can be modified for this.  
-Normally you just need to re-solder some 0 Ohm resitors (see R5/R6 below).     
+Normally you just need to re-solder some 0 Ohm resitors (see R5/R6 below).  
   
 Connection Scheme between ESP and OLED  
   
