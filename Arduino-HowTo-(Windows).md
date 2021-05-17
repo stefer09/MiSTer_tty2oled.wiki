@@ -3,8 +3,7 @@
 If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].   
   
 ### Some Infos:  
-Used OS: Windows 10 20H2  
-Used User: testuser  
+Used OS: Windows 10 20H2   
 Sketch = Arduino Code/Programm  
   
 ### On Windows  
@@ -29,7 +28,7 @@ Aknowledge Windows Firewall Request if appears.
   
 ### Arduino Preferences  
 Open Arduino-IDE Menu **"File->Preferences"**  
-The default Sketchbook Folder should be `C:\Users\testuser\Documents\Arduino`.  
+The default Sketchbook Folder is `C:\Users\testuser\Documents\Arduino` for my **"testuser"**.  
 Replace it with the Project Sketch folder `C:\Users\testuser\Desktop\tty2oled\sketch`.  
   
 Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`  
@@ -56,7 +55,8 @@ Choose latest Version (1.0.6 in 05/2021) and click **"Install"**.
 ![Board ESP32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_03_board_02_ESP32.png)  
   
 Wait until it's finished and **"Close"** the Window.  
-The **"Package"** is installed into `C:\Users\testuser\AppData\Local\Arduino15`.  
+The **"Board-Package"** is installed into `C:\Users\testuser\AppData\Local\Arduino15`.  
+If the Board is not listed check the **"Arduino Prefernces"**.  
   
 Adding the **U8g2** Library to Arduino  
 Open Arduino-IDE Menu **"Sketch -> Include Library -> Manage Libraries..."**.  
