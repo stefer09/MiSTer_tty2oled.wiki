@@ -128,17 +128,39 @@ If you see "Done compiling" you are ready for the Upload.
 Now you can connect your ESP.  
 Your Windows Device Manager should show an COM Device called "Silicon Labs CP210x USB to UART Bridge"  
 with the COM Port No. in Brackets, here **COM15**.  
+  
+![Windows Device](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_10_windows_01_device.png)  
+
 If the ESP is not correctly identified go to `https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers`.  
 Under **"Downloads"** download the **CP210x Universal Windows Driver (v10.1.10)** ZIP file.  
 Direct Link: `https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip`.  
+  
+![Download Driver](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_10_windows_02_driver.png)  
+  
 Install the drivers for the Device (not explained here).  
   
 Open Arduino-IDE Menu **"Tools -> Port"** and select the Device's serial Port, here **COM15**.  
-The selected Port should be shown now the bottom of the Arduino Window.  
+  
+![Arduino Port](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_11_sketch_01_port.png)  
+  
+The selected Port should be shown now at the bottom of the Arduino Window.  
+  
+![Arduino Port selected](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_11_sketch_02_port_selected.png)  
+  
   
 Click on **"Upload"**  
+  
+![Upload Button](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_12_sketch_01_upload.png)  
+  
 You should see **"Compiling Sketch"** with a lot output...  
-After **"Compiling..."** you should the **"Uploading..."** and hopefully **"Done uploading"**.  
+After **"Compiling..."** you should the **"Uploading..."**  
+  
+![Uploading Sketch](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_12_sketch_02_uploading.png)  
+  
+and hopefully **"Done uploading"**.  
+  
+![Sketch uploaded](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_12_sketch_03_uploaded.png)  
+  
   
 If your Display shows **"MiSTer FPGA by Sorgelig"** with an **SD** or **USB** Icon in the right/upper corner   
 you can open the Serial Monitor and test your Display.  
