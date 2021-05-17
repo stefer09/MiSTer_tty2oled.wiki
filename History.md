@@ -15,7 +15,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 ▶️ The **USB-Version** got an update to enable the Transition Effects for the NodeMCU ESP8266.  
   
 **2021-05-14**  
-▶️ tty2oled got [[Command Line Parameter|Testing#test-tty2oled-with-command-line-parameter]] for easy testing  
+▶️ tty2oled got [[Command Line Parameter|Testing#using-tty2oled-with-command-line-parameter]] for easy testing  
   
 **2021-05-06**  
 ▶️ Contrast Update for SD & USB Version  
