@@ -1,5 +1,7 @@
 # HowTo Build the Arduino Program  
   
+If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]]   
+  
 ### Conventions:  
 Sketch = Arduino Code/Programm  
   
