@@ -1,6 +1,8 @@
-# HowTo Build the Arduino Program  
+# HowTo Build the Arduino Program under Windows  
   
-If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].   
+If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].  
+  
+The HowTo should ne easily ammendet for Linux.  
   
 ### Some Infos/Conventions:  
 Sketch = Arduino Code/Programm  
