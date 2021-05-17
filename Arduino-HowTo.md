@@ -13,17 +13,19 @@ Download the Arduino IDE from https://www.arduino.cc/en/software.
 Actual is **v1.8.15** (05/2021). I chose the ZIP format.  
 https://downloads.arduino.cc/arduino-1.8.15-windows.zip  
   
-Unzip all including root folder **arduino-1.8.15** to Project base folder  
-`C:\Users\testuser\Desktop\tty2oled`  
+Unzip all including root folder **arduino-1.8.15** to Project base folder `C:\Users\testuser\Desktop\tty2oled`  
+  
+![Project Folders](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_01_folders.png)  
+  
   
 ### Start Arduino  
 Start "arduino.exe" from `C:\Users\testuser\Desktop\tty2oled\arduino-1.8.15`  
   
 Aknowledge Windows Firewall Request if appears.  
   
-### Arduino Settings  
+### Arduino Preferences  
 Open Arduino-IDE Menu **"File->Preferences"**  
-Your default Sketchbook Folder is currently `C:\Users\testuser\Documents\Arduino`.  
+The default Sketchbook Folder is `C:\Users\testuser\Documents\Arduino`.  
 Replace it with `C:\Users\testuser\Desktop\tty2oled\sketch`.  
   
 Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`  
@@ -34,20 +36,34 @@ Enable **"Display Line Numbers"**
   
 Click **"OK"**.  
   
+![Preferences](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_02_preferences.png)  
+  
 Just to be safe, Restart Arduino once and check the settings again.  
   
 ### Adding Board and Library  
 Adding the **ESP32** Board to Arduino  
 Open Arduino-IDE Menu **"Tools -> Board -> Boards Manager..."**.  
+  
+![Board Menu](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_03_board_01_menu.png)  
+  
 Type **"ESP32"** into the search field and after a while you should see the package to install.  
 Choose latest Version (1.0.6 in May 2021) and click **"Install"**.  
+  
+![Board ESP32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_03_board_02_ESP32.png)  
+  
 Wait until it's finished and **"Close"** the Window.  
 The **"Package"** is installed into `C:\Users\testuser\AppData\Local\Arduino15`.  
   
 Adding the **U8g2** Library to Arduino  
 Open Arduino-IDE Menu **"Sketch -> Include Library -> Manage Libraries..."**.  
+  
+![Lib Menu](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_04_library_01_menu.png)  
+  
 Type **"U8g2"** into the search field and after a while you should see the Library to install.  
 Choose latest Version (Version 2.28.10 in May 2021) and click **"Install"**.  
+  
+![Lib U8g2](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_04_library_02_u8g2.png)  
+  
 Wait until it's finished and **"Close"** the Window.  
 The Library is installed into `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.  
   
