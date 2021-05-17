@@ -4,7 +4,7 @@
 Sketch = Arduino Code/Programm  
   
 ### On Windows  
-Create Project Directories, I have chosen "Desktop".  
+Create Project Directories. I have chosen `C:\Users\testuser\Desktop` as base folder.  
 `C:\Users\testuser\Desktop\tty2oled`  
 `C:\Users\testuser\Desktop\tty2oled\sketch`  
 `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`  
