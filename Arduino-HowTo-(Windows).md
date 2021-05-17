@@ -4,7 +4,7 @@ If you know how to use the Arduino IDE you can jump directly to [[Arduino IDE Se
   
 ### Some Infos:  
 Used OS: Windows 10 20H2  
-Sketch: Arduino Code/Programm  
+Sketch = Arduino Code/Programm  
   
 ### On Windows  
 Create Project Directories. I have chosen `C:\Users\testuser\Desktop` as base folder.  
@@ -16,7 +16,7 @@ Download the Arduino IDE from https://www.arduino.cc/en/software.
 Actual is **v1.8.15** (05/2021). I chose the ZIP format.  
 https://downloads.arduino.cc/arduino-1.8.15-windows.zip  
   
-Unzip all including root folder **arduino-1.8.15** to Project base folder `C:\Users\testuser\Desktop\tty2oled`  
+Unzip all including **arduino-1.8.15** to Project base folder `C:\Users\testuser\Desktop\tty2oled`  
   
 ![Project Folders](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_01_folders.png)  
   
