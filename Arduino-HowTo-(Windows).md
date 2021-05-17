@@ -14,7 +14,7 @@ Project Sketch Library folder: `C:\Users\testuser\Desktop\tty2oled\sketch\librar
   
 Download the Arduino IDE from https://www.arduino.cc/en/software.  
 Actual is **v1.8.15** (05/2021). I chose the ZIP format.  
-https://downloads.arduino.cc/arduino-1.8.15-windows.zip  
+Direct link https://downloads.arduino.cc/arduino-1.8.15-windows.zip  
   
 Unzip all including **arduino-1.8.15** to Project base folder `C:\Users\testuser\Desktop\tty2oled`  
   
