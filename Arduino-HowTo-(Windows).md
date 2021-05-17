@@ -22,7 +22,7 @@ Unzip all including **arduino-1.8.15** to Project base folder `C:\Users\testuser
   
   
 ### Start Arduino  
-Start "arduino.exe" from `C:\Users\testuser\Desktop\tty2oled\arduino-1.8.15`  
+Start **"arduino.exe"** from `C:\Users\testuser\Desktop\tty2oled\arduino-1.8.15`  
   
 Aknowledge Windows Firewall Request if appears.  
   
