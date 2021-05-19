@@ -13,7 +13,7 @@
 | Pictures/XBM | XBM Logos/Pictures (Foldername changed from XBM_SD) |  
 | Pictures/XBM_Text | XBM Logos/Pictures Text-Based |  
 | Pictures/XBM_Packs | XBM Logos/Pictures Alternative Versions/Special Editions |  
-| PCBs_and_Cases | KiCad & Gerber files for the PCB's (see subfolders) | 
+| PCBs_and_Cases | KiCad & Gerber files for PCB's and STL/OpenSCAD files for Case(s) (see subfolders) | 
 | translation_picture_core.md | **File deleted**, but content moved to the Wiki |
   
 **Notes:**  
