@@ -10,10 +10,11 @@ Used OS: Windows 10 20H2
 User's Desktop folder: `C:\Users\testuser\Desktop`  
   
 ### On Windows  
-Create the Project Directories. The **Project Base** is just an example.    
+Create the Project Directories.    
 Project Base folder: `C:\Users\testuser\Desktop\tty2oled`  
 Project Sketch folder: `C:\Users\testuser\Desktop\tty2oled\sketch`  
 Project Sketch Library folder: `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`  
+All folder Names, except **"libraries"**, are just examples.  
   
 Download the Arduino IDE from https://www.arduino.cc/en/software.  
 Actual is **v1.8.15** (05/2021). I use the ZIP Version.  
