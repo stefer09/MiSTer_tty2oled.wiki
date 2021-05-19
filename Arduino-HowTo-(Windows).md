@@ -15,6 +15,7 @@ Project Base folder: `C:\Users\testuser\Desktop\tty2oled`
 Project Sketch folder: `C:\Users\testuser\Desktop\tty2oled\sketch`  
 Project Sketch Library folder: `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`  
 All folder Names, except **"libraries"**, are just examples.  
+**"libraries"** must be a Subfolder of your **"Sketch"** folder.  
   
 Download the Arduino IDE from https://www.arduino.cc/en/software.  
 Actual is **v1.8.15** (05/2021). I use the ZIP Version.  
