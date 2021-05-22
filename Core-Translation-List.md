@@ -243,6 +243,8 @@
 |:---|:---| 
 | AcornAtom.xbm | Acorn Atom |
 | AliceMC10.xbm | Tandy TRS-80 MC-10 / Matra Alice |
+| Altair8800.xbm | Altair 8800 Computer |
+| Amstrad.xbm | Amstrad Computer |
 | AO486.xbm | 486DX33 PC System |
 | APPLE-I.xbm | Apple I Computer System |
 | Apple-II.xbm | Apple IIe Computer System |
@@ -292,6 +294,7 @@
 | TGFX16.xbm | TurboGrafx 16 / PC Engine |
 | VECTREX.xbm | Vectrex |
 | VIDEOPAC.xbm | Magnavox Odyssey2/Videopac G700 (Alternative) |
+| WONDERSWAN.xbm | WonderSwan Color |
   
 [[Top|Core-Translation-List#lists]]  
 ### Others  
