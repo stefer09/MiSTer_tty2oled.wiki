@@ -254,6 +254,7 @@
 | ATARI800.xbm | Atari 800/800XL/65XE/130XE and Atari 5200 |
 | AtariST.xbm | Atari ST/STe |
 | BBCMicro.xbm | BBC Micro |
+| BK0011M.xbm | BK0011M (Popular USSR home computer) |
 | C16.xbm | Commodore C16 & Plus/4 |
 | C64.xbm | Commodore C64 |
 | C64_alt.xbm | Commodore C64 (Alternative) |
