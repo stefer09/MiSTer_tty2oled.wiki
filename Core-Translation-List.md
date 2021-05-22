@@ -55,6 +55,7 @@
 | dynwar.xbm | Dynasty Wars |
 | eeekkp.xbm | Eeekk! |
 | eyes.xbm | Eyes |
+| ffight.xbm | Final Fight |
 | flicky.xbm | Flicky |
 | frenzy.xbm | Frenzy |
 | frogger.xbm | Frogger |
@@ -111,16 +112,23 @@
 | pooyan_alt.xbm | Pooyan (Alternative) |
 | popeye.xbm | Popeye |
 | powerdrv.xbm | Power Drive |
+| progear.xbm | PROGEAR |
 | puckman.xbm | Puck Man |
+| punisher.xbm | The Punisher |
 | qbert.xbm | Q-Bert |
 | sbagman.xbm | Super Bagman |
 | sbrkout.xbm | Super Breakout |
 | seawolf2.xbm | Sea Wolf II |
 | seganinj.xbm | Ninja (Sega) |
+| sf2.xbm | Street Fighter 2 |
+| sf2t.xbm | Street Fighter 2 Turbo |
 | silkworm.xbm | Silk Worm |
 | solarfox.xbm | Solar Fox |
+| solomon.xbm | Solomons Key |
+| solomonj.xbm | Solomons Key (Japan) |
 | spcenctr.xbm | Space Encounters |
 | squaitsa.xbm | Squash |
+| ssf2t.xbm | Super Street Fighter 2 Turbo |
 | tapper.xbm | Tapper |
 | timber.xbm | Timber |
 | ultratnk.xbm | Ultra Tank |
