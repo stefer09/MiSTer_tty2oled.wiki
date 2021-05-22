@@ -246,8 +246,10 @@
 | Altair8800.xbm | Altair 8800 Computer |
 | Amstrad.xbm | Amstrad Computer |
 | AO486.xbm | 486DX33 PC System |
+| APOGEE.xbm | Apogee BK-01 (Radio-86RK clone) |
 | APPLE-I.xbm | Apple I Computer System |
 | Apple-II.xbm | Apple IIe Computer System |
+| AQUARIUS.xpm | Mattel Aquarius |
 | ARCHIE.xbm | Acorn Archimedes |
 | ATARI800.xbm | Atari 800/800XL/65XE/130XE and Atari 5200 |
 | AtariST.xbm | Atari ST/STe |
