@@ -13,7 +13,7 @@ Github: ojaksch
   
 **Picture Contributors**  
 Github: ojaksch  
-MiSTer Forum: Jukk@M  
+MiSTer Forum: Jukk@M, jawler, gojira54  
   
 **Links**  
 MiSTer on Github: https://github.com/MiSTer-devel  
