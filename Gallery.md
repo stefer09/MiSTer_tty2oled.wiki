@@ -1,4 +1,4 @@
-RealLarry's Set-Top Case for an 3.12" OLED  
+RealLarry's external Set-Top Case for an 3.12" OLED, see [Cases](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/Cases/ssd1322-high-version)  
 ![SetTop](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/ExtCase312_small.jpg)  
   
 gojira54 uses the TTGO-T8 [[PCB|PCB's]]  
