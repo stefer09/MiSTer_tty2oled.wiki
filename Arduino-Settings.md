@@ -21,13 +21,14 @@ Uncomment ***#define USE_TTGOT8***
 Uncomment ***#define USE_LOLIN32W***  
 ![Wemos Lolin32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_Lolin32_Settings.jpg)  
   
-### Arduino IDE Settings for an DevKitC v4  
-Uncomment ***#define USE_LOLIN32D***  
-![DevKitC_v4](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_ESP32_DevKitC_v4_Settings.png)  
-  
 ### Arduino IDE Settings for an ESP8266-NodeMCU v3  
 Uncomment ***#define USE_NODEMCU***  
 ![ESP8266-NodeMCU v3](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_ESP8266-NodeMCU_v3_Settings.png)  
+  
+### Arduino IDE Settings for an DevKitC v4  
+**The Devkitc V4 is actually not working properly, don't use or buy it.**
+Uncomment ***#define USE_LOLIN32D***  
+![DevKitC_v4](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_ESP32_DevKitC_v4_Settings.png)  
   
 ### SD Card information  
 Format your SD Card with FAT16 (FAT) or FAT32.  
