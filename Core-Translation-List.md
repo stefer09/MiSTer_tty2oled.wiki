@@ -259,6 +259,8 @@
 | C64.xbm | Commodore C64 |
 | C64_alt.xbm | Commodore C64 (Alternative) |
 | CoCo2.xbm | Color Computer 2 and Dragon 32 |
+| EDSAC.xbm | Electronic Delay Storage Automatic Calculator |
+| Galaksija.xbm | Galaksija - Ex-Yu computer from the 1980s |
 | Laser.xbm | Laser Color Computer |
 | MACPLUS.xbm | Apple Macintosh Plus |
 | Minimig.xbm | Amiga System (OCS, ECS, AGA) |
