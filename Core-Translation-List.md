@@ -265,6 +265,7 @@
 | MACPLUS.xbm | Apple Macintosh Plus |
 | Minimig.xbm | Amiga System (OCS, ECS, AGA) |
 | MSX.xbm | MSX2/Plus/3 Computer Systems |
+| ORAO.xbm | Orao, old Croatian computer from the 1980s |
 | PET2001.xbm | Commodore PET2001 |
 | QL.xbm | Sinclair QL |
 | sharpmz.xbm | Sharp MZ Series Computers |
