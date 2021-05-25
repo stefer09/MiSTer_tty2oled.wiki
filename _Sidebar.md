@@ -9,8 +9,9 @@
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
 🖼️ [[Gallery|Gallery]]  
-📂 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]    
-🔗 [[Credits and Links|Credits-and-Links]]
+📂 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]  
+🔗 [[Credits and Links|Credits-and-Links]]  
+  
 ---  
 📜 [[Picture to Core Translation List|Core-Translation-List]]  
 
