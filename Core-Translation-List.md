@@ -275,8 +275,12 @@
 | SAMCOUPE.xbm | SAM Coupe, fully functional |
 | sharpmz.xbm | Sharp MZ Series Computers (VGA only) |
 | Spectrum.xbm | Sinclair ZX Spektrum |
+| SPMX.xbm | Work in Progress… |
 | SVI328.xbm | Spectravideo SV-328 |
 | TI-99-4A.xbm | Texas Instruments TI-99/4A |
+| TRS-80.xbm | Radio Shack TRS-80 |
+| TSConf.xbm | Improved ZX Evolution / ZX Spektrum clone |
+| VECTOR06.xbm | K580VM80A (i8080) Verilog model |
 | VIC20.xbm | Commodore VIC20 |
 | X68000.xbm | Sharp X68000 |
 | ZX81.xbm | Sinclair ZX 80/81 |
