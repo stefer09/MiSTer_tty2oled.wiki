@@ -277,7 +277,7 @@
 | Spectrum.xbm | Sinclair ZX Spektrum |
 | SPMX.xbm | Work in Progress… |
 | SVI328.xbm | Spectravideo SV-328 |
-| TI-99-4A.xbm | Texas Instruments TI-99/4A |
+| TI-99_4A.xbm | Texas Instruments TI-99/4A |
 | TRS-80.xbm | Radio Shack TRS-80 |
 | TSConf.xbm | Improved ZX Evolution / ZX Spektrum clone |
 | VECTOR06.xbm | K580VM80A (i8080) Verilog model |
