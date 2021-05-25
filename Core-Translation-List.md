@@ -261,11 +261,14 @@
 | CoCo2.xbm | Color Computer 2 and Dragon 32 |
 | EDSAC.xbm | Electronic Delay Storage Automatic Calculator |
 | Galaksija.xbm | Galaksija - Ex-Yu computer from the 1980s |
+| Jupiter.xbm | Jupiter ACE |
 | Laser.xbm | Laser Color Computer |
 | MACPLUS.xbm | Apple Macintosh Plus |
 | Minimig.xbm | Amiga System (OCS, ECS, AGA) |
 | MSX.xbm | MSX2/Plus/3 Computer Systems |
+| MultiComp.xbm | Z80/6502/6809 MultiComp |
 | ORAO.xbm | Orao, old Croatian computer from the 1980s |
+| Oric.xbm | Oric-1 / Oric Atmos |
 | PET2001.xbm | Commodore PET2001 |
 | QL.xbm | Sinclair QL |
 | sharpmz.xbm | Sharp MZ Series Computers |
