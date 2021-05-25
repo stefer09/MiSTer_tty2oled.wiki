@@ -269,10 +269,14 @@
 | MultiComp.xbm | Z80/6502/6809 MultiComp |
 | ORAO.xbm | Orao, old Croatian computer from the 1980s |
 | Oric.xbm | Oric-1 / Oric Atmos |
+| PDP1.xbm | DEC PDP-1 from 1959 |
 | PET2001.xbm | Commodore PET2001 |
 | QL.xbm | Sinclair QL |
-| sharpmz.xbm | Sharp MZ Series Computers |
+| SAMCOUPE.xbm | SAM Coupe, fully functional |
+| sharpmz.xbm | Sharp MZ Series Computers (VGA only) |
 | Spectrum.xbm | Sinclair ZX Spektrum |
+| SVI328.xbm | Spectravideo SV-328 |
+| TI-99-4A.xbm | Texas Instruments TI-99/4A |
 | VIC20.xbm | Commodore VIC20 |
 | X68000.xbm | Sharp X68000 |
 | ZX81.xbm | Sinclair ZX 80/81 |
