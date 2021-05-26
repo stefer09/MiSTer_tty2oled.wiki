@@ -295,6 +295,7 @@
 | ATARI5200.xbm | Atari 5200 Console (see ATARI800) |
 | ATARI7800.xbm | Atari 7800 Console |
 | AtariLynx.xbm | Atari Lynx Console |
+| AY-3-8500.xbm | Pong on a Chip (Tennis, Hokey, Soccer, Squash, Basketball, Gridball) |
 | ChannelF.xbm | Fairchild Channel F (in development, see https://github.com/RW-FPGA-devel-Team/Videopac-G7000) |
 | Coleco.xbm | Colecovision and Sega SG-1000 |
 | GAMEBOY.xbm | Gameboy / Gameboy Color |
