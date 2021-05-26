@@ -318,7 +318,7 @@
 ### Others  
 |XBM/CoreName|System|  
 |:---|:---| 
-| Arduboy.xbm | Arduboy Console |
+| Arduboy.xbm | Great DIY Console |
 | Chess.xbm | Chess Game |
 | MEMTEST.xbm | SD Ram Test |
 | MENU.xbm | Picture for the Menu Core |
