@@ -87,21 +87,10 @@ Extract your preferred Sketch folder to `C:\Users\testuser\Desktop\tty2oled\sket
   
 Start or Restart Arduino again.  
 
-### Uncomment Board settings in Sketch
-Open Arduino-IDE Menu **"File -> Sketchbook"**, you should see the extracted Sketches in the Menu.  
-  
-![Open Sketch](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_06_sketch_01_open.png)  
-  
-Choose the one you like, here **"MiSTer_SSD1322_USB"**.  
-  
-![Sketch Opened](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_06_sketch_02_opened.png)  
-  
-Go to Line **87** (currently) and uncomment the **"USE_xxx"** for your Board by removing the leading **"//"**, here **"USE_TTGOT8"**.  
-Make sure **ONLY ONE "USE_xxx" is uncommented**.  
-  
-![Uncomment Board](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_07_sketch_01_uncomment_board.png)  
-  
-This setting is for the correct SPI Display connection setup.  
+### Uncomment Board settings in Sketch (no longer needed)
+ℹ️ Starting with the USB-Version of 2021-05-27 you only need to choose the correct Target Device/Board in the Arduino IDE.  
+The Arduino IDE and the Sketch should detect the chosen Board and enable the needed settings automatically.  
+Functionality tested with Arduino IDE 1.8.13, ESP32 Package 1.0.6, ESP8266 Package 3.0.0.  
 
 ### Choose Target Device/Board in Arduino  
 Open Arduino-IDE Menu **"Tools -> Board -> ESP32** and choose **ESP32 Dev Module"** if you use an **TTGO T8**.  
