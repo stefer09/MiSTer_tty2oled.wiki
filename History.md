@@ -11,6 +11,11 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 ***
 
 ### Updates  
+**2021-05-27**  
+▶️ USB Sketch Update, Autodetection of Board Type in Sketch when using the Arduino IDE  
+▶️ Added new (untested) PCB for Wemos Lolin32 v1.0.0/Lolin32 (with Solder Bridges)  
+◀️ Removed Stuff related to ESP32 Devkitc v4 (doesn't work correctly)
+  
 **2021-05-15**  
 ▶️ The **USB-Version** got an update to enable the Transition Effects for the NodeMCU ESP8266.  
   
