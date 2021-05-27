@@ -14,6 +14,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 **2021-05-27**  
 ▶️ USB-Version Update, Autodetection of Board Type in Sketch when using the Arduino IDE  
 ▶️ Added new (untested) PCB for Wemos Lolin32 v1.0.0/Lolin32 (with Solder Bridges)  
+▶️ New Pictures added. We should have pictures now for each Console and Computer core!  
 ◀️ Removed Stuff related to ESP32 Devkitc v4 (doesn't work correctly)
   
 **2021-05-15**  
