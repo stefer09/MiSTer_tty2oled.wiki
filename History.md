@@ -25,7 +25,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
   
 **2021-05-06**  
 ▶️ Contrast Update for SD & USB Version  
-▶️ New Contrast INI Option => INI File Update (v1.2)  
+▶️ New INI File Option "Contrast" => INI File Update (v1.2)  
 ▶️ Updated tty2oled Script for sending Contrast Value from the MiSTer to ESP  
 ▶️ Updated SD & USB Arduino Sketches  
 ▶️ Updated S60tty2oled Script (Minor Update)  
