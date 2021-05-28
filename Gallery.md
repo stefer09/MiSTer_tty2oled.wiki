@@ -17,7 +17,7 @@ My Final?
 ![With Case](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Case_with_OLED_small.jpg)  
 
   
-Testing Hardware (ESP32 Lolin32, ext. Adafruit SD-Breakout, SSD1322)  
+Testing Hardware (ESP32 Wemos Lolin32, ext. Adafruit SD-Breakout, SSD1322)  
 ![Prototype](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Prototype_small.jpg)  
   
   
