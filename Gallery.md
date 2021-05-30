@@ -1,3 +1,5 @@
+You will find more Pictures here https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
+  
 Reg's Checkmate 1500 build  
 ![Reg](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Reg_small.JPG)  
   
