@@ -55,6 +55,7 @@
 | dynwar.xbm | Dynasty Wars |
 | eeekkp.xbm | Eeekk! |
 | eyes.xbm | Eyes |
+| f1dream.xbm | F1 Dream |
 | ffight.xbm | Final Fight |
 | flicky.xbm | Flicky |
 | frenzy.xbm | Frenzy |
@@ -133,7 +134,11 @@
 | timber.xbm | Timber |
 | ultratnk.xbm | Ultra Tank |
 | upndown.xbm | Up'n Down |
+| warofbug.xbm | War of the Bugs |
+| wboy.xbm | Wonder Boy |
+| willow.xbm | Willow |
 | wmatch.xbm | Water Match |
+| wof.xbm | Warriors of Fate |
 | xevious.xbm | Xevious |
 | youjyudn.xbm | Youjyuden |
 | zaxxon.xbm | Zaxxon |
@@ -235,6 +240,7 @@
 | todruaga.xbm | Druaga |
 | tp84.xbm | Time Pilot 84 |
 | Vortex.xbm | Vortex |
+| woodpeck.xbm | Woodpecker |
 | wow.xbm | Wizard of Wor |
   
 [[Top|Core-Translation-List#lists]]  
