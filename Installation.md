@@ -46,11 +46,6 @@ INI File User Options:
 * Option `CONTRAST` (INI v1.2)  
   Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default: 200**  
   
-## Problems  
-If you run into Problems try to re-install from scratch.  
-Use the command  
-`rm /etc/init.d/S60tty2oled; rm /usr/bin/tty2oled; rm -R /media/fat/tty2oledpics/; rm /media/fat/Scripts/update_tty2oled.sh; rm /media/fat/Scripts/tty2oled.ini;`  
-to remove any tty2oled related files and folders.  
   
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
