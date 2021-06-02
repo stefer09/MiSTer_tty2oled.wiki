@@ -32,7 +32,14 @@ Normally you just need to replace one 0 Ohm resitor (see R5/R6 below) or open/cl
 
 See also https://forum.arduino.cc/index.php?topic=500292.msg3414630#msg3414630  
   
-### Connection Scheme NodeMCU and SSD1322  
+### Connection Scheme Lolin32 (Wemos) and SSD1322  
+![Connection Scheme Lolin32 Wemos-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_ESP32-Lolin32-Wemos-SSD1322.jpg)  
   
+### Connection Scheme NodeMCU and SSD1322  
 ![Connection Scheme NodeMCU-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_NodeMCU-SSD1322.jpg)  
-
+  
+### Connection Scheme Devkitc V4 and SSD1322  
+![Connection Scheme Devkitc_v4-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_DevKitC_v4-SSD1322.jpg)  
+  
+### Connection Scheme Lolin32 (Non Wemos) and SSD1322  
+![Connection Scheme Lolin32 Non Wemos-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_ESP32-Lolin32-Non-Wemos-SSD1322.jpg)  
