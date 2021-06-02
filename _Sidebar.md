@@ -10,8 +10,8 @@
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
 🖼️ [[Gallery|Gallery]]  
 📂 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]  
-🔗 [[Credits and Links|Credits-and-Links]]  
 📯 [[Cardware|Cardware]]  
+🔗 [[Credits and Links|Credits-and-Links]]  
   
 📜 [[Picture to Core Translation List|Core-Translation-List]]  
 
