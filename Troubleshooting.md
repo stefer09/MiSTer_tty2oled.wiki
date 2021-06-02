@@ -30,7 +30,7 @@ See [[Electrical-Connection|Electrical#connection-scheme-ttgo-t8-and-ssd1322-ole
 Make sure your Display supports the 4-SPI Mode.  
 See [[Electrical-4SPI|Electrical#4spi]].  
   
-## Installer Problems  
+### Installer Problems  
 If you run into Problems try to re-install from scratch.  
 Use the command  
 `rm /etc/init.d/S60tty2oled; rm /usr/bin/tty2oled; rm -R /media/fat/tty2oledpics/; rm /media/fat/Scripts/update_tty2oled.sh; rm /media/fat/Scripts/tty2oled.ini;`  
