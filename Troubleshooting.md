@@ -1,7 +1,9 @@
 Content:
 * [[ttyUSBx Serial Port|Troubleshooting#ttyusbx-serial-port]]
 * [[OLED Solder Points|Troubleshooting#oled-solder-points]]  
-* [[4-SPI Mode|Troubleshooting#4spi]]
+* [[4-SPI Mode|Troubleshooting#4spi]]  
+* [[Installer Problems|Troubleshooting#installer-problems]]  
+
   
 ### ttyUSBx Serial Port  
 
