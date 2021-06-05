@@ -312,13 +312,13 @@
 | NEOGEO.xbm | SNK NEO GEO/MVS system |
 | NES.xbm | Nintendo Entertainment System |
 | ODYSSEY2.xbm | Magnavox Odyssey2/Videopac G700 |
+| ODYSSEY2_alt.xbm | Magnavox Odyssey2/Videopac G700 (Alternative) |
 | PlayStation.xbm | Sony PlayStation (unreleased) |
 | SG1000.xbm | Alternative for Colecovision and Sega SG-1000 |
 | SMS.xbm | Sega Master System and Game Gear |
 | SNES.xbm | Super Nintendo Entertainment System |
 | TGFX16.xbm | TurboGrafx 16 / PC Engine |
 | VECTREX.xbm | Vectrex |
-| VIDEOPAC.xbm | Magnavox Odyssey2/Videopac G700 (Alternative) |
 | WONDERSWAN.xbm | WonderSwan Color |
   
 [[Top|Core-Translation-List#lists]]  
