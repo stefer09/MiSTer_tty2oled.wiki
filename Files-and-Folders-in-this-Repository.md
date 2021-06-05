@@ -11,6 +11,7 @@
 | Pictures | Just Pictures :smiley: |
 | Pictures/BMP | Template-Pictures |
 | Pictures/XBM | XBM Logos/Pictures (Foldername changed from XBM_SD) |  
+| Pictures/XBM_Alternative | Some Alternative XBM Logos/Pictures |  
 | Pictures/XBM_Text | XBM Logos/Pictures Text-Based |  
 | Pictures/XBM_Packs | XBM Logos/Pictures Alternative Versions/Special Editions |  
 | PCBs_and_Cases | KiCad & Gerber files for PCB's and STL/OpenSCAD files for Case(s) (see subfolders) | 
