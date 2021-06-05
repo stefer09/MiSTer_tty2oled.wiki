@@ -312,6 +312,7 @@
 | NES.xbm | Nintendo Entertainment System |
 | ODYSSEY2.xbm | Magnavox Odyssey2/Videopac G700 |
 | PlayStation.xbm | Sony PlayStation (unreleased) |
+| RX78.xbm | Bandai RX-78 |
 | SG1000.xbm | Alternative for Colecovision and Sega SG-1000 |
 | SMS.xbm | Sega Master System and Game Gear |
 | SNES.xbm | Super Nintendo Entertainment System |
