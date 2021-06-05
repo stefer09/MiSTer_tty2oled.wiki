@@ -278,6 +278,7 @@
 | PDP1.xbm | DEC PDP-1 from 1959 |
 | PET2001.xbm | Commodore PET2001 |
 | QL.xbm | Sinclair QL |
+| RX78.xbm | Bandai RX-78 |
 | SAMCOUPE.xbm | SAM Coupe, fully functional |
 | sharpmz.xbm | Sharp MZ Series Computers (VGA only) |
 | Spectrum.xbm | Sinclair ZX Spektrum |
@@ -312,7 +313,6 @@
 | NES.xbm | Nintendo Entertainment System |
 | ODYSSEY2.xbm | Magnavox Odyssey2/Videopac G700 |
 | PlayStation.xbm | Sony PlayStation (unreleased) |
-| RX78.xbm | Bandai RX-78 |
 | SG1000.xbm | Alternative for Colecovision and Sega SG-1000 |
 | SMS.xbm | Sega Master System and Game Gear |
 | SNES.xbm | Super Nintendo Entertainment System |
