@@ -1,4 +1,4 @@
-### Using tty2oled with Command Line Parameter   
+### Using the tty2oled script with Command Line Parameter   
 * Parameter 1: **/dev/ttyUSBx** Device 
 * Parameter 2: **SD** or **USB** Mode 
 * Parameter 3: Baudrate (Standard 115200)  
