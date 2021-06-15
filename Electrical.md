@@ -42,4 +42,5 @@ See also https://forum.arduino.cc/index.php?topic=500292.msg3414630#msg3414630
 ![Connection Scheme Devkitc_v4-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_DevKitC_v4-SSD1322.jpg)  
   
 ### Connection Scheme Lolin32 (Non Wemos) and SSD1322  
+❗ This MCU uses an CH340 USB-Serial Chip which is currently not supported from the MiSTer.  
 ![Connection Scheme Lolin32 Non Wemos-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_ESP32-Lolin32-Non-Wemos-SSD1322.jpg)  
