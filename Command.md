@@ -2,7 +2,9 @@
 If a value is send to the Display it's normally the **Corename**.  
 To send special Data to the Display we added the "Command Mode".  
 The "Command Mode" can be used outside the tty2oled scripts as well.  
-..work in Progress
+  
+The "Command Mode" starts by sending "att" to the Display.  
+..work in Progress  
   
 Assume Display Interface is **/dev/ttyUSB0**. 
   
