@@ -1,4 +1,7 @@
-The Command Mode:
+### The Command Mode  
+If a value is send to the Display it's normally the **Corename**.
+To send special Data to the Display we added the "Command Mode".
+..work in Progress
   
 Assume Display Interface is **/dev/ttyUSB0**. 
   
