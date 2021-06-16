@@ -3,7 +3,7 @@ The Command Mode:
 **CORECHANGE**  
 `1: echo "att" > /dev/ttyUSB0                 # Is needed`  
 `2: echo "CORECHANGE" > /dev/ttyUSB0          # Enable CORECHNAGE Mode`  
-`3:  > /dev/ttyUSB0                           # Transfer Picture Data
+`3:  > /dev/ttyUSB0                           # Transfer Picture Data`
   
   
 **TEXTOUTXY**  
