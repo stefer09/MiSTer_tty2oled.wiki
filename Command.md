@@ -20,6 +20,7 @@ s   = Text Size (0= 8 Pixel Font (u8g2_font_luBS08_tf), 1=10 , 2=14, 3=18, 4=24)
 `1: echo "att" > /dev/ttyUSB0`                # Is needed  
 `2: echo "TEXTOUTXY" > /dev/ttyUSB0`          # Enable TEXTOUTXY Mode  
 `3: echo "010,10,1,Text Out" > /dev/ttyUSB0`  # Show "Text Out" in Size 1 at Position 10,10.  
+❗ The text starts at the bottom left of the pixel grid coordinates.  
   
 **CONTRAST**  
 Set Display Contrast
