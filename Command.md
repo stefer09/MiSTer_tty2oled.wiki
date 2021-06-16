@@ -26,7 +26,7 @@ s   = Text Size (0= 8 Pixel Font (u8g2_font_luBS08_tf), 1=10 , 2=14, 3=18, 4=24)
 ❗ The text starts at the bottom left of the pixel grid coordinates.  
   
 ### CONTRAST  
-Set Display Contrast
+Set Display Contrast  
 `1: echo "att" > /dev/ttyUSB0`               # Is needed  
 `2: echo "CONTRAST" > /dev/ttyUSB0`          # Enable CONTRAST Mode  
 `3: echo "200" > /dev/ttyUSB0`               # Send Display Contrast Value  
