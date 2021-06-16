@@ -1,9 +1,11 @@
 The Command Mode:
   
+Assume Display Interface is **/dev/ttyUSB0**. 
+  
 **CORECHANGE**  
 `1: echo "att" > /dev/ttyUSB0                 # Is needed`  
 `2: echo "CORECHANGE" > /dev/ttyUSB0          # Enable CORECHNAGE Mode`  
-`3:  > /dev/ttyUSB0                           # Transfer Picture Data`
+`3: tail -n +4 "/path/to/picture.xbm" | xxd -r -p > /dev/ttyUSB0 > /dev/ttyUSB0  # Transfer Picture Data`
   
   
 **TEXTOUTXY**  
