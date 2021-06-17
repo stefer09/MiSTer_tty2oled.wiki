@@ -43,8 +43,7 @@ Show text (without using the tty2oled scripts) at Position X,Y
 | 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, Non-Transparent |
 | 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, Non-Transparent |
 | 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
-| 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Font, Transparent |
-
+  
 ### Command "CONTRAST"  
 Set Display Contrast  
 `1: echo "att" > /dev/ttyUSB0`               # Is needed  
