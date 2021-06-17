@@ -1,34 +1,34 @@
 ## The Command Mode  
-If a value is send to the Display it's normally the **Corename**.  
+If a value is send from the MiSTer to the Display it is normally the **Corename**.  
 To send special Data to the Display we added the "Command Mode".  
-The "Command Mode" can be used outside the tty2oled scripts as well.  
+The "Command Mode" Commands can be used from outside the tty2oled script as well.  
+❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
-The "Command Mode" starts by sending **"att"** to the Display, followed by the **"Command"**.   
-..work in Progress  
+The "Command Mode" starts by sending **"att"** to the Display, followed by the **"Command"** and the **"Command-Parameter"**.   
   
 Assume Display Interface is **/dev/ttyUSB0**. 
   
 ### Command "CORECHANGE"  
-Send Picture Date to the Display  
+Send Picture Data to the Display  
 `1: echo "att" > /dev/ttyUSB0`   # Is needed  
-`2: echo "CORECHANGE" > /dev/ttyUSB0`  # Enable CORECHNAGE Mode  
+`2: echo "CORECHANGE" > /dev/ttyUSB0`  # Enable **CORECHANGE** Mode  
 `3: tail -n +4 "/path/to/picture.xbm" | xxd -r -p > /dev/ttyUSB0`   # Transfer Picture Data  
   
 ### Command "TEXTOUTXY"  
 Show text (without using the tty2oled scripts) at Position X,Y  
 `1: echo "att" > /dev/ttyUSB0`                # Is needed  
-`2: echo "TEXTOUTXY" > /dev/ttyUSB0`          # Enable TEXTOUTXY Mode  
+`2: echo "TEXTOUTXY" > /dev/ttyUSB0`          # Enable **TEXTOUTXY** Mode  
 `3: echo "010,10,1,Text Out" > /dev/ttyUSB0`  # Show "Text Out" with Font Type  1 at Position X=10,Y=10.  
-❗ The text starts at the bottom left of the pixel grid coordinates.  
-
+  
 *Format "xxx,yy,f,[Text]"*  
 | Parameter | Function |  
 |:---:|:---|  
 | xxx | 3 Digits X-Position 000..255 |  
 | yy | 2 Digits Y-Position 00..63 |  
-| f | Font Type,  see Font list |
+| f | 1 Digit Font Type,  see Font list |
 | [Text] | Text to write on the Display |  
   
+❗ The text starts at the bottom left of the pixel grid coordinates.  
   
 **Font list**  
 | Font Type No | Font Type | Font Size Width x Height, Size for Character A |
@@ -47,5 +47,5 @@ Show text (without using the tty2oled scripts) at Position X,Y
 ### Command "CONTRAST"  
 Set Display Contrast  
 `1: echo "att" > /dev/ttyUSB0`               # Is needed  
-`2: echo "CONTRAST" > /dev/ttyUSB0`          # Enable CONTRAST Mode  
+`2: echo "CONTRAST" > /dev/ttyUSB0`          # Enable **CONTRAST** Mode  
 `3: echo "200" > /dev/ttyUSB0`               # Send Display Contrast Value  
