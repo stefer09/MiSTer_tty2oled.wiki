@@ -3,29 +3,49 @@ If a value is send to the Display it's normally the **Corename**.
 To send special Data to the Display we added the "Command Mode".  
 The "Command Mode" can be used outside the tty2oled scripts as well.  
   
-The "Command Mode" starts by sending "att" to the Display.  
+The "Command Mode" starts by sending **"att"** to the Display, followed by the **"Command"**.   
 ..work in Progress  
   
 Assume Display Interface is **/dev/ttyUSB0**. 
   
-### CORECHANGE  
+### Command "CORECHANGE"  
+Send Picture Date to the Display  
 `1: echo "att" > /dev/ttyUSB0`   # Is needed  
 `2: echo "CORECHANGE" > /dev/ttyUSB0`  # Enable CORECHNAGE Mode  
 `3: tail -n +4 "/path/to/picture.xbm" | xxd -r -p > /dev/ttyUSB0`   # Transfer Picture Data  
   
-### TEXTOUTXY  
-Show text without using the tty2oled scripts  
-Format "xxx,yy,s,[Text]"  
-xxx = 3 Digits X-Position 000..255  
-yy  = 2 Digits Y-Position 00..63  
-s   = Text Size (0= 8 Pixel Font (u8g2_font_luBS08_tf), 1=10 , 2=14, 3=18, 4=24)  
-  
+### Command "TEXTOUTXY"  
+Show text (without using the tty2oled scripts) at Position X,Y  
 `1: echo "att" > /dev/ttyUSB0`                # Is needed  
 `2: echo "TEXTOUTXY" > /dev/ttyUSB0`          # Enable TEXTOUTXY Mode  
-`3: echo "010,10,1,Text Out" > /dev/ttyUSB0`  # Show "Text Out" in Size 1 at Position 10,10.  
+`3: echo "010,10,1,Text Out" > /dev/ttyUSB0`  # Show "Text Out" with Font Type  1 at Position X=10,Y=10.  
 ❗ The text starts at the bottom left of the pixel grid coordinates.  
+
+*Format "xxx,yy,f,[Text]"*  
+| Parameter | Function |  
+|:---:|:---|  
+| xxx | 3 Digits X-Position 000..255 |  
+| yy | 2 Digits Y-Position 00..63 |  
+| f | Font Type,  see Font list |
+| [Text] | Text to write on the Display |  
   
-### CONTRAST  
+  
+**Font list**  
+| Font Type No | Font Type | Font Size Width x Height, Size for Character A |
+|:---:|:---|:---|  
+| 0 | u8g2_font_luBS08_tf | 20x12, 8 Pixel A, Transparent |
+| 1 | u8g2_font_luBS10_tf | 26x15, 10 Pixel A, Transparent |
+| 2 | u8g2_font_luBS14_tf | 35x22, 14 Pixel A, Transparent |
+| 3 | u8g2_font_luBS18_tf | 44x28, 18 Pixel A, Transparent |
+| 4 | u8g2_font_luBS24_tf | 61x40, 24 Pixel A, Transparent |
+| 5 | u8g2_font_profont12_mf | 6x12, 8 Pixel A, Non-Transparent |
+| 6 | u8g2_font_profont17_mf | 9x17, 11 Pixel A, Non-Transparent |
+| 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, Non-Transparent |
+| 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, Non-Transparent |
+| 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
+| 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Font, Transparent |
+
+### Command "CONTRAST"  
 Set Display Contrast  
 `1: echo "att" > /dev/ttyUSB0`               # Is needed  
 `2: echo "CONTRAST" > /dev/ttyUSB0`          # Enable CONTRAST Mode  
