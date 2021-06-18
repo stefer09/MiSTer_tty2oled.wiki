@@ -11,21 +11,27 @@ It's assumed the MiSTer's tty2oled Interface is **/dev/ttyUSB0**.
   
 ### Command "CONTRAST"  
 Set Display Contrast  
-`1: echo "att" > /dev/ttyUSB0`               # Is needed  
-`2: echo "CONTRAST" > /dev/ttyUSB0`          # Enable **CONTRAST** Mode  
-`3: echo "200" > /dev/ttyUSB0`               # Send Display Contrast Value  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |
+| 2 | `echo "CONTRAST" > /dev/ttyUSB0` | Enable **CONTRAST** Mode |
+| 3 | `echo "200" > /dev/ttyUSB0` | Send Display Contrast Value to tty2oled |
   
 ### Command "CORECHANGE"  
 Send Picture Data to the Display  
-`1: echo "att" > /dev/ttyUSB0`   # Is needed  
-`2: echo "CORECHANGE" > /dev/ttyUSB0`  # Enable **CORECHANGE** Mode  
-`3: tail -n +4 "/path/to/picture.xbm" | xxd -r -p > /dev/ttyUSB0`   # Transfer Picture Data  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed | 
+| 2 | `echo "CORECHANGE" > /dev/ttyUSB0` | Enable **CORECHANGE** Mode | 
+| 3 | `tail -n +4 "/path/to/picture.xbm" \| xxd -r -p > /dev/ttyUSB0` | Transfer Picture Data to tty2oled |
   
 ### Command "TEXTOUTXY"  
 Show some Text,  without the need to use the tty2oled script, at Position X,Y.  
-`1: echo "att" > /dev/ttyUSB0`                # Is needed  
-`2: echo "TEXTOUTXY" > /dev/ttyUSB0`          # Enable **TEXTOUTXY** Mode  
-`3: echo "10,10,1,Text Out" > /dev/ttyUSB0`  # Show "Text Out" with Font Type 1 at Position X=10,Y=10.  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | echo "att" > /dev/ttyUSB0` | Is needed | 
+| 2 | echo "TEXTOUTXY" > /dev/ttyUSB0` | Enable **TEXTOUTXY** Mode | 
+| 3 | echo "10,10,1,Text Out" > /dev/ttyUSB0` | Show "Text Out" with Font Type 1 at Position X=10,Y=10. | 
   
 ***Format "x,y,f,[Text]"***  
 | Parameter | Function |  
@@ -52,4 +58,4 @@ Show some Text,  without the need to use the tty2oled script, at Position X,Y.
 | 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
 | 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
   
-All Data taken from the U8G2 Wiki at https://github.com/olikraus/u8g2/wiki
+All Data taken from the U8G2 Wiki at https://github.com/olikraus/u8g2/wiki/fntlistall
