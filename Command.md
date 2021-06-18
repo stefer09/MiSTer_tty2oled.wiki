@@ -21,17 +21,17 @@ Send Picture Data to the Display
 `3: tail -n +4 "/path/to/picture.xbm" | xxd -r -p > /dev/ttyUSB0`   # Transfer Picture Data  
   
 ### Command "TEXTOUTXY"  
-Show text (without using the tty2oled scripts) at Position X,Y  
+Show some Text,  without the need to use the tty2oled scripts, at Position X,Y.  
 `1: echo "att" > /dev/ttyUSB0`                # Is needed  
 `2: echo "TEXTOUTXY" > /dev/ttyUSB0`          # Enable **TEXTOUTXY** Mode  
-`3: echo "010,10,1,Text Out" > /dev/ttyUSB0`  # Show "Text Out" with Font Type  1 at Position X=10,Y=10.  
+`3: echo "10,10,1,Text Out" > /dev/ttyUSB0`  # Show "Text Out" with Font Type 1 at Position X=10,Y=10.  
   
-*Format "xxx,yy,f,[Text]"*  
+*Format "x,y,f,[Text]"*  
 | Parameter | Function |  
 |:---:|:---|  
-| xxx | 3 Digits X-Position 000..255 |  
-| yy | 2 Digits Y-Position 00..63 |  
-| f | 1 Digit Font Type,  see Font list |
+| x | X-Position 0..255 |  
+| y | Y-Position 0..63 |  
+| f | Font Type,  see Font list |
 | [Text] | Text to write on the Display |  
   
 ❗ The text starts at the bottom left of the pixel grid coordinates.  
