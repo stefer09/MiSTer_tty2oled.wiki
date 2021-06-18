@@ -1,6 +1,6 @@
 You will find more Pictures here https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
-Mellified's Deckitc V4 solderless & breakout solution.  
+Mellified's Devkitc V4 solderless & breakout solution.  
 His MiSTer_SAM has support for tty2oled.  
 See https://github.com/mrchrisster/MiSTer_SAM  
 ![Mellified](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Mellified_small.jpg)  
