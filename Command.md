@@ -26,7 +26,7 @@ Show some Text,  without the need to use the tty2oled scripts, at Position X,Y.
 `2: echo "TEXTOUTXY" > /dev/ttyUSB0`          # Enable **TEXTOUTXY** Mode  
 `3: echo "10,10,1,Text Out" > /dev/ttyUSB0`  # Show "Text Out" with Font Type 1 at Position X=10,Y=10.  
   
-*Format "x,y,f,[Text]"*  
+***Format "x,y,f,[Text]"***  
 | Parameter | Function |  
 |:---:|:---|  
 | x | X-Position 0..255 |  
