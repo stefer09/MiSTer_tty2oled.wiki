@@ -44,9 +44,10 @@ Show some Text,  without the need to use the tty2oled script, at Position X,Y.
 | 2 | u8g2_font_luBS14_tf | 35x22, 14 Pixel A, Transparent |
 | 3 | u8g2_font_luBS18_tf | 44x28, 18 Pixel A, Transparent |
 | 4 | u8g2_font_luBS24_tf | 61x40, 24 Pixel A, Transparent |
-| 5 | u8g2_font_profont12_mf | 6x12, 8 Pixel A, Non-Transparent |
-| 6 | u8g2_font_profont17_mf | 9x17, 11 Pixel A, Non-Transparent |
-| 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, Non-Transparent |
-| 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, Non-Transparent |
+| 5 | u8g2_font_profont12_mf | 6x12, 8 Pixel A, **Non-Transparent** |
+| 6 | u8g2_font_profont17_mf | 9x17, 11 Pixel A, **Non-Transparent** |
+| 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, **Non-Transparent** |
+| 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, **Non-Transparent** |
 | 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
-  
+| 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |
+Data are taken from the U8G2 Website.  
