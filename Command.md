@@ -8,6 +8,12 @@ The "Command Mode" starts by sending **"att"** to the Display, followed by the *
   
 Assume Display Interface is **/dev/ttyUSB0**. 
   
+### Command "CONTRAST"  
+Set Display Contrast  
+`1: echo "att" > /dev/ttyUSB0`               # Is needed  
+`2: echo "CONTRAST" > /dev/ttyUSB0`          # Enable **CONTRAST** Mode  
+`3: echo "200" > /dev/ttyUSB0`               # Send Display Contrast Value  
+  
 ### Command "CORECHANGE"  
 Send Picture Data to the Display  
 `1: echo "att" > /dev/ttyUSB0`   # Is needed  
@@ -44,8 +50,3 @@ Show text (without using the tty2oled scripts) at Position X,Y
 | 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, Non-Transparent |
 | 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
   
-### Command "CONTRAST"  
-Set Display Contrast  
-`1: echo "att" > /dev/ttyUSB0`               # Is needed  
-`2: echo "CONTRAST" > /dev/ttyUSB0`          # Enable **CONTRAST** Mode  
-`3: echo "200" > /dev/ttyUSB0`               # Send Display Contrast Value  
