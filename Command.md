@@ -36,8 +36,8 @@ Show some Text,  without the need to use the tty2oled script, at Position X,Y.
 ***Data-Format "x,y,f,[Text]"***  
 | Parameter | Function |  
 |:---:|:---|  
-| x | Text-Output X-Position 0..255 |  
-| y | Text-Output Y-Position 0..63 |  
+| x | Text-Output X-Position 0..255 (SSD1322 Display) |  
+| y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
 | f | Text-Output Font Type,  see Font list |
 | [Text] | Text to write on tty2oled |  
   
