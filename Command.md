@@ -1,12 +1,13 @@
 ## The Command Mode  
-If a value is send from the MiSTer to the Display it is normally the **Corename**.  
-To send special Data to the Display we added the "Command Mode".  
-The "Command Mode" Commands can be used from outside the tty2oled script as well.  
+If a value is normally sent from the MiSTer to the Display it's the **Corename**.  
+To send "other Data" to the Display we added the "Command Mode".  
+The "Command Mode" Commands can be used outside the tty2oled script as well.  
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
-The "Command Mode" starts by sending **"att"** to the Display, followed by the **"Command"** and the **"Command-Parameter"**.   
+The "Command Mode" starts by sending **"att"** (1) to the Display,  
+followed by the **"Command"** (2) and the **"Command-Parameter"** (3) if needed.  
   
-Assume Display Interface is **/dev/ttyUSB0**. 
+It's assumed the MiSTer's tty2oled Interface is **/dev/ttyUSB0**. 
   
 ### Command "CONTRAST"  
 Set Display Contrast  
