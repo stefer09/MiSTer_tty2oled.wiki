@@ -84,9 +84,9 @@ Clear Example
 | c | Clear Flag (0=Draw, 1= Clear) |  
 | x | X-Position 0..255 |  
 | y | Y-Position 0..63 |  
-| i | Parameter 1 (Depends on Geometric) |  
-| j | Parameter 2 (Depends on Geometric) |  
-| k | Parameter 3 (Depends on Geometric) |  
+| i | Variable Parameter 1 (Function depends on Geometric) |  
+| j | Variable Parameter 2 (Function depends on Geometric) |  
+| k | Variable Parameter 3 (Function depends on Geometric) |  
   
 Geometric Figure List  
 | No | Figure | Needed Parameter | Link |
