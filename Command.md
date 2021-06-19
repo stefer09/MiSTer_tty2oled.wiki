@@ -102,4 +102,15 @@ Geometric Figure List
 | 9 | Rounded Frame | x,y, i=width, j=height, k=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrframe |
 | 10 | Rounded Box | x,y, i=width, j=height, k=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrbox |
   
-...work in Progress
+Pixel:  
+x,y = Position of the Dot  
+Line:  
+x,y = x0,y0 Startposition, i,j = x1,y1 Endposition  
+Frame and Box:  
+x,y = left upper Edge of Frame/Box, i,j = Frame/Box width & height, k = Radius for Rounded Edge for Geometric 9/10  
+Circle and Disc:  
+x,y = center of Circle/Disc, i = Radius  
+Ellipse:  
+x,y = center of Ellipse, i,j = x,y Radius  
+  
+...work in Progress  
