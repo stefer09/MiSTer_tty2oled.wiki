@@ -105,12 +105,12 @@ Geometric Figure List
 **Pixel**  
 x,y = Position of the Dot  
 **Line**  
-x,y = x0,y0 Startposition, i,j = x1,y1 Endposition  
-**Frame and Box**  
-x,y = left upper Edge of Frame/Box, i,j = Frame/Box width & height, k = Edge Radius for Geometric 9/10  
+x,y = Line Startpoint, i,j = x1,y1 = Line Endpoint  
+**Frames and Boxs**  
+x,y = Left upper Edge of Frame/Box, i,j = Frame/Box width & height, k = Edge Radius for Geometric 9/10  
 **Circle and Disc**  
 x,y = Center of Circle/Disc, i = Radius  
-**Ellipse**  
+**Ellipses**  
 x,y = Center of  Ellipse, i,j = x,y Radius  
   
 ...work in Progress  
