@@ -33,7 +33,7 @@ Show some Text,  without the need to use the tty2oled script, at Position X,Y.
 | 2 | `echo "TEXTOUTXY" > /dev/ttyUSB0` | Enable **TEXTOUTXY** Mode | 
 | 3 | `echo "x,y,f,[Text]" > /dev/ttyUSB0` | Send [Text] with Font f and Position x,y to tty2oled | 
   
-***Data-Format "x,y,f,[Text]"***  
+***Command Parameter Format "x,y,f,[Text]"***  
 | Parameter | Function |  
 |:---:|:---|  
 | x | Text-Output X-Position 0..255 (SSD1322 Display) |  
