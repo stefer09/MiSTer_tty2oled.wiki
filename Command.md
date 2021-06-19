@@ -4,8 +4,8 @@ To send "other Data" to the Display we added the "Command Mode".
 The "Command Mode" Commands can be used outside the tty2oled script as well.  
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
-The "Command Mode" starts by sending **"att"** (1) to the Display,  
-followed by the **"Command"** (2) and the **"Command-Parameter"** (3) if needed.  
+The "Command Mode" starts by sending **"att"** (Step 1) to the Display,  
+followed by the **"Command"** (Step 2) and the **"Command-Parameter"** (Step 3) if needed.  
   
 It's assumed the MiSTer's tty2oled Interface is **/dev/ttyUSB0**. 
   
