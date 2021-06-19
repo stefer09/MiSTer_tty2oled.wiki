@@ -64,14 +64,14 @@ All Data taken from the U8G2 Wiki at https://github.com/olikraus/u8g2/wiki/fntli
 | No | Figure | Needed Parameter | Link |
 |:---:|:---|:---|:---|
 | 1 | Pixel | x,y | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawpixel |
-| 2 | Line | x,y,i=x1,j=y1 | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawline |
-| 3 | Frame | x,y,i=width,j=height | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawframe |
-| 4 | Box (Filled Frame) | x,y,i=width,j=height | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawbox |
-| 5 | Circle | need x,y,i=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawcircle |
-| 6 | Disc (Filled Circle) | x,y,i=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawdisc |
-| 7 | Ellipse | x,y,i=radiusx,j=radiusy | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawellipse |
-| 8 | Filled Ellipse | x,y,i=radiusx,j=radiusy | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawfilledellipse |
-| 9 | Rounded Frame | x,y,i=width,j=height,k=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrframe |
-| 10 | Rounded Box | x,y,i=width,j=height,k=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrbox |
+| 2 | Line | x,y, i=x1, j=y1 | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawline |
+| 3 | Frame | x,y, i=width, j=height | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawframe |
+| 4 | Box (Filled Frame) | x,y, i=width, j=height | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawbox |
+| 5 | Circle | need x,y, i=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawcircle |
+| 6 | Disc (Filled Circle) | x,y, i=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawdisc |
+| 7 | Ellipse | x,y, i=radiusx, j=radiusy | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawellipse |
+| 8 | Filled Ellipse | x,y, i=radiusx, j=radiusy | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawfilledellipse |
+| 9 | Rounded Frame | x,y, i=width, j=height, k=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrframe |
+| 10 | Rounded Box | x,y, i=width, j=height, k=radius | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrbox |
   
 ...work in Progress
