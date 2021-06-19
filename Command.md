@@ -63,6 +63,20 @@ All Data taken from the U8G2 Wiki at https://github.com/olikraus/u8g2/wiki/fntli
 ### Command "GEOOUTXY"  
 Draw/Clear Geometric Figures (Pixel, Line, Frame, Box (Filled Frame), Circle, Disc (Filled Circle), Ellipse, Filled Ellipse, Rounded Frame, Rounded Box)  
   
+Draw Example  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |  
+| 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
+| 3 | `echo "3,0,20,10,30,20,0" > /dev/ttyUSB0` | Draw Frame starting at x=20, y=10 with width 30 and height=20 |  
+  
+Clear Example  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |  
+| 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
+| 3 | `echo "4,1,20,10,30,20,0" > /dev/ttyUSB0` | Clear Box starting at x=20, y=10 with width 30 and height=20 |  
+  
 Geometric Figure List  
 | No | Figure | Needed Parameter | Link |
 |:---:|:---|:---|:---|
