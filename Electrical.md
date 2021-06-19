@@ -44,3 +44,6 @@ See also https://forum.arduino.cc/index.php?topic=500292.msg3414630#msg3414630
 ### Connection Scheme Lolin32 (Non Wemos) and SSD1322  
 ❗ This MCU uses an CH340 USB-Serial Chip which is currently not supported from the MiSTer.  
 ![Connection Scheme Lolin32 Non Wemos-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_ESP32-Lolin32-Non-Wemos-SSD1322.jpg)  
+  
+### Connection Scheme NodeMCU and SSD1322 (NewHaven)  
+![Connection Scheme NodeMCU-SSD1322NH](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_NodeMCU-SSD1322_NewHaven_Displays.jpg.png)
