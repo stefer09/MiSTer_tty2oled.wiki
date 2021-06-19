@@ -61,6 +61,9 @@ Show some Text,  without the need to use the tty2oled script, at Position X,Y.
 All Data taken from the U8G2 Wiki at https://github.com/olikraus/u8g2/wiki/fntlistall
   
 ### Command "GEOOUTXY"  
+Draw/Clear Geometric Figures (Pixel, Line, Frame, Box (Filled Frame), Circle, Disc (Filled Circle), Ellipse, Filled Ellipse, Rounded Frame, Rounded Box)  
+  
+Geometric Figure List  
 | No | Figure | Needed Parameter | Link |
 |:---:|:---|:---|:---|
 | 1 | Pixel | x,y | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawpixel |
