@@ -7,6 +7,9 @@ See https://github.com/mrchrisster/MiSTer_SAM
 Reg's Checkmate 1500 build  
 ![Reg](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Reg_small.JPG)  
   
+WiteWulf got it soldered and working in less than an hour     
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/WiteWulf_small.jpg
+  
 RealLarry's external Set-Top Case for an 3.12" OLED, see [Cases](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/Cases/ssd1322-high-version)  
 ![SetTop](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/ExtCase312_small.jpg)  
   
