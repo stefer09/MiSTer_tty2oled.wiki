@@ -60,5 +60,5 @@ Show some Text,  without the need to use the tty2oled script, at Position X,Y.
   
 All Data taken from the U8G2 Wiki at https://github.com/olikraus/u8g2/wiki/fntlistall
   
-### Command "TEXTOUTXY"  
+### Command "GEOOUTXY"  
 ...work in Progress
