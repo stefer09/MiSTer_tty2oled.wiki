@@ -77,6 +77,17 @@ Clear Example
 | 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
 | 3 | `echo "4,1,20,10,30,20,0" > /dev/ttyUSB0` | Clear Box starting at x=20, y=10 with width 30 and height=20 |  
   
+***Command-Parameter Format is "g,c,x,y,i,j,k"***  
+| Parameter | Function |  
+|:---:|:---|  
+| g | Geometric Type 1..10 see Geometric Type list |  
+| c | Clear Flag (0=Draw, 1= Clear) |  
+| x | X-Position 0..255 |  
+| y | Y-Position 0..63 |  
+| i | Parameter 1 (Depends on Geometric) |  
+| j | Parameter 2 (Depends on Geometric) |  
+| k | Parameter 3 (Depends on Geometric) |  
+  
 Geometric Figure List  
 | No | Figure | Needed Parameter | Link |
 |:---:|:---|:---|:---|
